@@ -1,0 +1,74 @@
+# Pragmatism & Blake Manuscript Configuration
+# Comprehensive interdisciplinary manuscript on Blake and American Pragmatism
+
+paper:
+  title: "Before Pragmatism Had a Name"
+  subtitle: "Blake's \\textit{America: A Prophecy} Anticipates American Anticipatory Epistemology"
+  version: "1.0"
+  date: ""
+
+authors:
+  - name: "Daniel Ari Friedman"
+    orcid: "0000-0001-6232-9096"
+    email: "daniel@activeinference.institute"
+    affiliation: "Active Inference Institute"
+    corresponding: true
+
+publication:
+  doi: "10.5281/zenodo.18807971"
+  journal: "Active Inference Journal"
+  volume: ""
+  pages: ""
+  year: "2026"
+
+keywords:
+  - "William Blake"
+  - "America a Prophecy"
+  - "American Pragmatism"
+  - "Charles Sanders Peirce"
+  - "William James"
+  - "John Dewey"
+  - "George Herbert Mead"
+  - "Richard Rorty"
+  - "Robert Brandom"
+  - "Hilary Putnam"
+  - "Buckminster Fuller"
+  - "Synergetics"
+  - "E.J. Applewhite"
+  - "Kirby Urner"
+  - "Active Inference"
+  - "Free Energy Principle"
+  - "Karl Friston"
+  - "Markov blanket"
+  - "generative model"
+  - "visionary epistemology"
+  - "pragmatic maxim"
+  - "operationalism"
+  - "Percy Bridgman"
+  - "embodied cognition"
+  - "4E cognition"
+  - "enactivism"
+  - "neopragmatism"
+  - "anti-representationalism"
+  - "illuminated printing"
+  - "Fourfold Vision"
+  - "Four Zoas"
+
+metadata:
+  license: "CC BY 4.0"
+  language: "en"
+
+llm:
+  reviews:
+    enabled: true
+    types:
+      - executive_summary
+      - quality_review
+      - methodology_review
+  translations:
+    enabled: false
+
+testing:
+  max_test_failures: 0
+  max_infra_test_failures: 0
+  max_project_test_failures: 0
