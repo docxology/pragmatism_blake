@@ -10,7 +10,7 @@ An interdisciplinary manuscript project synthesizing William Blake's visionary e
 
 ```
 projects/pragmatism_blake/
-├── manuscript/             # 18 modular manuscript sections
+├── manuscript/             # 17 modular manuscript sections
 │   ├── 00_abstract.md
 │   ├── 01_introduction.md
 │   ├── 02a_anti_lockean_revolution.md
@@ -42,15 +42,15 @@ projects/pragmatism_blake/
 │   ├── headings.py           # Heading update logic
 │   └── manuscript.py         # SECTIONS list, assembly, validation
 ├── tests/
-│   ├── test_analysis.py      # 26 tests: matrix, correspondences, citations, words
-│   ├── test_figures.py       # 7 tests: each figure type + generate_all
+│   ├── test_analysis.py      # 30 tests: matrix, correspondences, citations, words
+│   ├── test_figures.py       # 9 tests: each figure type + generate_all
 │   ├── test_headings.py      # 7 tests: heading mapping and update logic
-│   ├── test_manuscript.py    # 63 tests: existence, structure, quality, cross-refs
-│   └── test_manuscript_module.py  # 10 tests: validate, count, assemble, write
+│   ├── test_manuscript.py    # 60 tests: existence, structure, quality, cross-refs
+│   └── test_manuscript_module.py  # 12 tests: validate, count, assemble, write
 ├── docs/                     # Project documentation
 ├── assets/                   # Static resources (illuminated plates)
-├── figures/                  # Generated figure outputs (PNG)
-├── output/                   # Pipeline outputs (PDF, HTML, slides, logs)
+├── figures/                  # Committed illustration plates (PNG)
+├── output/                   # Pipeline outputs (PDF, assembled markdown, figures/, logs)
 ├── pyproject.toml
 ├── README.md
 └── AGENTS.md
@@ -59,9 +59,9 @@ projects/pragmatism_blake/
 ## Protocol for AI Agents
 
 1. **Manuscript sections are modular** — each file is self-contained with proper headers and cross-references
-2. **References use Pandoc citation format** (`[@key]`) with BibTeX entries in `references.bib` (111 entries, 77 cited)
+2. **References use Pandoc citation format** (`[@key]`) with BibTeX entries in `references.bib` (122 entries, 76 cited)
 3. **Blake quotations are verified** — sourced from Erdman's *Complete Poetry and Prose* with plate/page numbers
-4. **Pragmatism citations** follow the 77-citation corpus spanning Peirce, James, Dewey, Rorty, Brandom, and Putnam
+4. **Pragmatism citations** follow the 76-citation corpus spanning Peirce, James, Dewey, Rorty, Brandom, and Putnam
 5. **No mocks** — all analysis functions use real data and computations (Zero-Mock Policy)
 
 ## Key Intellectual Themes

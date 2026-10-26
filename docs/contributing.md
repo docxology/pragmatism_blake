@@ -2,7 +2,7 @@
 
 ## Project Standards
 
-This project follows the **template infrastructure** conventions. All contributions must pass the full test suite (113 tests, zero failures, zero mocks).
+This project follows the **template infrastructure** conventions. All contributions must pass the full test suite (118 tests, zero failures, zero mocks).
 
 ---
 
@@ -21,7 +21,7 @@ This project follows the **template infrastructure** conventions. All contributi
 2. Add a `# Heading {#sec:label}` as the first line
 3. Add the filename to the `SECTIONS` list in `src/manuscript.py` (in correct order)
 4. Add the filename to the `EXPECTED_SECTIONS` list in `tests/test_manuscript.py` (mirrors `SECTIONS` from `src/manuscript.py`)
-5. Add a heading mapping in `scripts/update_headings.py`
+5. Add a heading mapping to `HEADING_MAPPING` in `src/headings.py`
 6. Update the mermaid diagram in `docs/architecture.md`
 7. Run: `python -m pytest tests/ -v`
 
@@ -32,7 +32,7 @@ When a section grows too large, split it into sub-files (e.g., `02_blake.md` →
 1. Create the new sub-files
 2. Update `SECTIONS` in `src/manuscript.py`
 3. Update `EXPECTED_SECTIONS` in `tests/test_manuscript.py`
-4. Update `HEADING_MAPPING` in `scripts/update_headings.py`
+4. Update `HEADING_MAPPING` in `src/headings.py`
 5. Delete the original file
 6. Update `docs/architecture.md` diagram
 
@@ -76,13 +76,14 @@ All business logic lives in `src/`:
 
 - **Zero-Mock Policy**: No mocks, fakes, or stubs. Every test exercises real code.
 - **Coverage**: Project tests require ≥90% line coverage
-- All 113 tests must pass: `python -m pytest tests/ -v`
+- All 118 tests must pass: `python -m pytest tests/ -v`
 
 ---
 
 ## Pipeline
 
-Run the full pipeline via:
+From the host template workspace (this repository is the extracted project
+directory, so `run.sh` is not present in it), run:
 
 ```bash
 bash ../../run.sh --pipeline --project pragmatism_blake

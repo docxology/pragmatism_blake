@@ -9,7 +9,7 @@ Provides:
 - Publication-quality figure generation
 """
 
-__version__ = "1.1.0"
+__version__ = "1.0.0"  # Keep in sync with [project].version in pyproject.toml
 
 # Public API re-exports
 from .analysis import (AIF_THEMES, BLAKE_THEMES, PRAGMATISM_THEMES,

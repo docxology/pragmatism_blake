@@ -6,6 +6,8 @@ All figures are generated programmatically by `src/figures.py` and validated by 
 
 **Font floor**: All figures enforce a **16pt minimum font size** for accessibility, applied programmatically via `matplotlib.findobj()` discovery.
 
+**Where files live**: `scripts/generate_figures.py` writes every generated figure to `output/figures/` and copies the hand-authored plates from the committed `figures/` directory into the same output directory, so manuscript image references (`figures/…`) resolve against `output/` at render time. The paths below named `output/figures/…` are produced by generation; the rest are committed source plates in `figures/`.
+
 ---
 
 ## Figure Inventory
@@ -20,7 +22,7 @@ All figures are generated programmatically by `src/figures.py` and validated by 
 
 ### Fig. 2: Correspondence Heatmap
 
-- **File**: `figures/correspondence_heatmap.png`
+- **File**: `output/figures/correspondence_heatmap.png`
 - **Generator**: `generate_correspondence_heatmap()`
 - **Type**: Dendrogram-clustered heatmap
 - **Data**: 9×9 Blake↔Pragmatism correspondence matrix from `src/analysis.py`
@@ -37,7 +39,7 @@ All figures are generated programmatically by `src/figures.py` and validated by 
 
 ### Fig. 3: Intellectual Genealogy Pedigree
 
-- **File**: `figures/genealogy_pedigree.png`
+- **File**: `output/figures/genealogy_pedigree.png`
 - **Generator**: `generate_genealogy_pedigree()`
 - **Type**: Directed graph (networkx)
 - **Content**: Top-down pedigree of intellectual lineages: Blake era → Classical Pragmatism → Neopragmatism → Active Inference, with Synergetics lineage alongside
@@ -45,7 +47,7 @@ All figures are generated programmatically by `src/figures.py` and validated by 
 
 ### Fig. 5: Triadic Bridge Diagram
 
-- **File**: `figures/triadic_bridge.png`
+- **File**: `output/figures/triadic_bridge.png`
 - **Generator**: `generate_triadic_bridge()`
 - **Type**: Triangular synthesis diagram
 - **Content**: Blake ↔ Pragmatism ↔ Active Inference as three vertices with six convergence dimensions in inner ring

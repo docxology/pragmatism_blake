@@ -5,15 +5,23 @@ A comprehensive interdisciplinary manuscript exploring the structural affinities
 ## Quick Start
 
 ```bash
-# Generate publication figures
-python3 scripts/generate_figures.py
+# Install dependencies (uses the committed uv.lock)
+uv sync --extra dev
 
-# Build the assembled manuscript
-python3 scripts/build_manuscript.py
+# Generate publication figures (written to output/figures/)
+uv run python scripts/generate_figures.py
+
+# Build the assembled manuscript (written to output/)
+uv run python scripts/build_manuscript.py
 
 # Run tests
-pytest tests/ -v
+uv run pytest tests/ -q
 ```
+
+`src/` modules import the host template's logging helper
+(`infrastructure.core.logging.utils.get_logger`), so `infrastructure/` must be
+importable — it is present at the template workspace root, and is not part of a
+bare clone of this project.
 
 ## Thesis
 
@@ -35,8 +43,10 @@ Blake and the pragmatists—Peirce, James, Dewey, and the neopragmatists—share
 | `04f` | Synergetics & Operationalism | Fuller, Bridgman, Urner ↔ Blake's method |
 | `05` | Active Inference Bridge | FEP as formal unification |
 | `06` | Conclusion | Summary, implications, future directions |
-| `07` | References | Full bibliography with 77 cited references |
-| `08` | America Prophecy Text | Full plaintext of *America a Prophecy* |
+| `07` | America Prophecy Text | Full plaintext of *America a Prophecy* |
+
+The bibliography is not a manuscript section: it is `manuscript/references.bib`
+(122 entries, 76 cited), consumed by `--citeproc` at render time.
 
 ## Architecture
 
@@ -53,16 +63,16 @@ graph TD
 
 ## Key Features
 
-- **18 modular manuscript sections** with comprehensive scholarly content
+- **17 modular manuscript sections** with comprehensive scholarly content
 - **Publication-quality figure generation** (genealogy network, correspondence heatmap, triadic bridge, illuminated mosaic)
 - **Automated manuscript assembly** with logging and validation
-- **Full test suite** (113 tests, 92% coverage) for analysis utilities and manuscript integrity
-- **77 cited references** from 111 BibTeX entries spanning pragmatism, Blake studies, and Active Inference
+- **Full test suite** (118 tests) for analysis utilities and manuscript integrity
+- **76 cited references** from 122 BibTeX entries spanning pragmatism, Blake studies, and Active Inference
 
 ## Testing
 
 ```bash
-pytest tests/ -v
+uv run pytest tests/ -q
 ```
 
 ## See Also

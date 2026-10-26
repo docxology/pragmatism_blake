@@ -2,13 +2,11 @@
 
 from src.analysis import (AIF_THEMES, BLAKE_THEMES, PRAGMATISM_THEMES,
                           count_citations_by_section,
-                          count_footnote_references, count_pandoc_citations,
-                          count_words, get_all_citation_keys,
-                          get_correspondence_matrix,
+                          count_pandoc_citations, count_words,
+                          get_all_citation_keys, get_correspondence_matrix,
                           get_diagonal_correspondences,
                           get_strongest_correspondence, get_unique_citations,
-                          get_unique_footnotes, total_word_count,
-                          validate_citations_against_bib,
+                          total_word_count, validate_citations_against_bib,
                           word_counts_by_section)
 import sys
 from pathlib import Path
@@ -198,27 +196,6 @@ class TestPandocCitationAnalysis:
         missing, unused = validate_citations_against_bib(tmp_path, bib)
         assert len(missing) == 0
         assert len(unused) == 0
-
-
-# ============================================================================
-# Legacy Footnote Tests (backward compatibility)
-# ============================================================================
-
-class TestLegacyFootnotes:
-    """Tests for legacy [^key] footnote functions."""
-
-    def test_count_footnotes_basic(self):
-        """Should count footnote references."""
-        text = "Some text[^1] and more[^2] and again[^1]."
-        counts = count_footnote_references(text)
-        assert counts["1"] == 2
-        assert counts["2"] == 1
-
-    def test_unique_footnotes(self):
-        """Should return set of unique footnote IDs."""
-        text = "Ref[^1] and[^2] and[^1] and[^blake_mhh]."
-        unique = get_unique_footnotes(text)
-        assert unique == {"1", "2", "blake_mhh"}
 
 
 # ============================================================================

@@ -2,7 +2,7 @@
 
 ## Overview
 
-The manuscript draws on a corpus of **111 BibTeX entries** in `manuscript/references.bib`, spanning Blake primary sources, Blake secondary scholarship, pragmatist primary and secondary sources, Active Inference literature, and supplementary philosophical references.
+The manuscript draws on a corpus of **122 BibTeX entries** in `manuscript/references.bib`, spanning Blake primary sources, Blake secondary scholarship, pragmatist primary and secondary sources, Active Inference literature, and supplementary philosophical references.
 
 ---
 

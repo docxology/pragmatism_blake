@@ -13,7 +13,7 @@ It is designed as a thin orchestrator that directly modifies the file
 headers in place based on a predefined mapping dictionary.
 
 Usage:
-    python update_headings.py [--dir TARGET_DIR]
+    python scripts/update_headings.py [--dir TARGET_DIR]
 """
 
 import argparse

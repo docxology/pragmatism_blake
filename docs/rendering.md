@@ -10,7 +10,7 @@ The manuscript is rendered from Markdown to PDF via a **Pandoc + LaTeX** pipelin
 
 | Tool | Version | Purpose |
 |------|---------|---------|
-| **Python** | 3.12+ | Pipeline orchestration, figure generation |
+| **Python** | 3.10+ | Pipeline orchestration, figure generation (`requires-python = ">=3.10"`) |
 | **Pandoc** | 3.0+ | Markdown → LaTeX conversion, bibliography processing |
 | **LaTeX** | texlive-full | PDF typesetting (requires `amsmath`, `booktabs`, `hyperref`, etc.) |
 | **pandoc-crossref** | 0.3+ | Figure, table, and section cross-references |
@@ -33,7 +33,7 @@ manuscript/*.md → src/manuscript.py (assemble) → Pandoc → LaTeX → PDF
 
 ### Step-by-Step
 
-1. **Assembly**: `src/manuscript.py` reads the `SECTIONS` list and concatenates all 18 markdown files in order, inserting `\newpage` between sections
+1. **Assembly**: `src/manuscript.py` reads the `SECTIONS` list and concatenates all 17 markdown files in order, inserting `\newpage` between sections
 2. **Preamble injection**: `manuscript/preamble.md` provides LaTeX packages and commands via `--include-in-header`
 3. **Bibliography**: `references.bib` processed by Pandoc's `--citeproc` filter
 4. **Cross-references**: `pandoc-crossref` resolves `{#fig:...}`, `{#tbl:...}`, `{#sec:...}` identifiers
@@ -42,17 +42,16 @@ manuscript/*.md → src/manuscript.py (assemble) → Pandoc → LaTeX → PDF
 ### Running
 
 ```bash
-# Via the interactive menu (recommended)
-bash run.sh
-# Select project → option 3 (Render PDF)
+# Step 1: assemble markdown into output/assembled_manuscript.md
+uv run python scripts/build_manuscript.py
 
-# Via the pipeline
-bash run.sh --pipeline --project pragmatism_blake
-
-# Direct script invocation
-python scripts/build_manuscript.py   # Step 1: assemble markdown
-# Step 2: Pandoc rendering is handled by infrastructure
+# Figures referenced by the manuscript resolve against output/figures/
+uv run python scripts/generate_figures.py
 ```
+
+Pandoc/LaTeX rendering proper (Stage 5) is driven by the host template
+workspace (`run.sh` → `scripts/execute_pipeline.py`), which is not shipped in
+this repository.
 
 ---
 
@@ -116,7 +115,7 @@ authors:
 
 publication:
   doi: "10.5281/zenodo.18807971"
-  journal: "Interdisciplinary Studies in Philosophy and Literature"
+  journal: "Active Inference Journal"
 
 llm:
   reviews:
@@ -137,6 +136,7 @@ output/
 ├── pdf/
 │   └── pragmatism_blake_combined.pdf  # Final rendered PDF
 ├── assembled_manuscript.md       # Concatenated markdown
+├── figures/                      # Generated figures + copies of source plates
 ├── data/                         # Analysis outputs
 ├── logs/
 │   └── pipeline.log              # Full pipeline log

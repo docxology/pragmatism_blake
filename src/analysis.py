@@ -132,9 +132,6 @@ def get_strongest_correspondence(blake_theme: str) -> tuple[str, float]:
 # Regex for Pandoc-style citations: [@citekey] or [@citekey, p. 42]
 _PANDOC_CITE_RE = re.compile(r'\[@([\w_]+)(?:,\s*[^]]*)?\]')
 
-# Regex for legacy footnote-style references: [^key]
-_FOOTNOTE_RE = re.compile(r'\[\^(\w+)\]')
-
 
 def count_pandoc_citations(text: str) -> dict[str, int]:
     """
@@ -226,46 +223,6 @@ def validate_citations_against_bib(
                     sorted(unused))
 
     return missing, unused
-
-
-# --- Legacy footnote helpers (kept for backward compatibility) ---------------
-
-def count_footnote_references(text: str) -> dict[str, int]:
-    """
-    Count occurrences of each footnote reference ``[^key]`` in the text.
-
-    .. note::
-        The manuscript now uses Pandoc ``[@key]`` citations.
-        Prefer :func:`count_pandoc_citations` for new code.
-
-    Args:
-        text: Markdown text to analyze.
-
-    Returns:
-        Dictionary mapping footnote IDs to their occurrence counts.
-    """
-    refs = _FOOTNOTE_RE.findall(text)
-    counts: dict[str, int] = {}
-    for ref in refs:
-        counts[ref] = counts.get(ref, 0) + 1
-    return counts
-
-
-def get_unique_footnotes(text: str) -> set[str]:
-    """
-    Return the set of unique footnote IDs ``[^key]`` in the text.
-
-    .. note::
-        The manuscript now uses Pandoc ``[@key]`` citations.
-        Prefer :func:`get_unique_citations` for new code.
-
-    Args:
-        text: Markdown text to analyze.
-
-    Returns:
-        Set of unique footnote ID strings.
-    """
-    return set(_FOOTNOTE_RE.findall(text))
 
 
 def count_citations_by_section(manuscript_dir: Path) -> dict[str, int]:

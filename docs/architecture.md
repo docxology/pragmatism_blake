@@ -13,7 +13,7 @@ pragmatism_blake/
 ├── manuscript/              # Markdown sections + config
 │   ├── config.yaml          # Paper metadata, authors, keywords, LLM settings
 │   ├── preamble.md          # LaTeX preamble (title page, packages, geometry)
-│   ├── references.bib       # BibTeX (111 entries)
+│   ├── references.bib       # BibTeX (122 entries)
 │   ├── 00_abstract.md
 │   ├── 01_introduction.md
 │   ├── 02a–02e_*.md         # Blake's Epistemology (5 sub-chapters)
@@ -31,10 +31,11 @@ pragmatism_blake/
 │   ├── generate_figures.py  # Generates all figures → figures/
 │   └── update_headings.py   # Enforces consistent heading numbering
 ├── tests/
-│   ├── test_analysis.py     # 22 tests: matrix, correspondences, citations, words
-│   ├── test_figures.py      # 7 tests: each figure type + generate_all
-│   ├── test_manuscript.py   # 36 tests: existence, structure, quality, cross-refs
-│   └── test_manuscript_module.py  # 7 tests: validate, count, assemble, write
+│   ├── test_analysis.py     # 32 tests: matrix, correspondences, citations, words
+│   ├── test_figures.py      # 9 tests: each figure type + generate_all
+│   ├── test_headings.py     # 7 tests: heading mapping and update logic
+│   ├── test_manuscript.py   # 60 tests: existence, structure, quality, cross-refs
+│   └── test_manuscript_module.py  # 12 tests: validate, count, assemble, write
 ├── assets/                  # Static resources
 │   ├── america_blake_plaintext.md   # Source text of America a Prophecy
 │   └── america_pages/       # Individual PNG plates from the illuminated book
@@ -78,7 +79,7 @@ graph TD
 
         I2 --> J["05 Active Inference Bridge"]
         J --> K["06 Conclusion"]
-        K --> M["08 America Text"]
+        K --> M["07 America Text"]
     end
 ```
 
@@ -91,7 +92,7 @@ graph TD
 | **Pragmatism Background** | 03 | Peirce through Brandom, informed by Menand/Misak/Bernstein |
 | **Convergences** | 04a–04f | Six structural correspondence dimensions, each with Blake/Pragmatism/Active Inference triad |
 | **Formal Bridge** | 05 | Active Inference as mathematical unification |
-| **Back Matter** | 06, 08 | Conclusion, full *America* plaintext (bibliography auto-generated from `references.bib`) |
+| **Back Matter** | 06, 07 | Conclusion, full *America* plaintext (bibliography auto-generated from `references.bib`) |
 
 ---
 
@@ -102,9 +103,8 @@ graph TD
 - `get_correspondence_matrix()` → 9×9 numpy array of Blake↔Pragmatism correspondence strengths
 - `get_diagonal_correspondences()` → 9 tuples of (Blake theme, Pragmatism theme, strength)
 - `get_strongest_correspondence(theme)` → best match for a given Blake theme
-- `count_footnotes(text)` / `count_unique_footnotes(text)` → legacy footnote counting
 - `count_pandoc_citations(text)` / `get_unique_citations(text)` → Pandoc `[@key]` citation counting
-- `word_count(text)` → markdown-aware word counting
+- `count_words(text)` → markdown-aware word counting
 
 ### `src/figures.py`
 
@@ -117,7 +117,7 @@ graph TD
 
 - `SECTIONS` list → canonical ordering of all 17 manuscript files
 - `validate_sections()` → checks existence and non-emptiness
-- `count_words()` / `count_footnotes()` / `count_tables()` → content metrics
+- `count_citations()` / `count_figures()` / `count_tables()` → content metrics
 - `assemble_manuscript()` → concatenates sections with separators
 - `write_output()` → writes assembled markdown to disk
 
@@ -125,7 +125,7 @@ graph TD
 
 ## Build and Rendering Pipeline
 
-The project uses the **template infrastructure's 9-stage pipeline**, orchestrated by `run.sh` → `scripts/execute_pipeline.py`:
+The project uses the **template infrastructure's 9-stage pipeline**, orchestrated by `run.sh` → `scripts/execute_pipeline.py`. Those orchestrators, `tests/infra_tests/`, and `infrastructure/` belong to the host template workspace and are not part of this repository — only the project-local scripts in `scripts/` and `src/` ship here.
 
 ```mermaid
 graph LR
@@ -194,15 +194,15 @@ The rendering pipeline (Stage 5) works as follows:
 
 ## Testing Architecture
 
-**113 tests** across 5 test files, enforcing:
+**118 tests** across 5 test files, enforcing:
 
 | Test File | Tests | What It Validates |
 |-----------|-------|-------------------|
-| `test_analysis.py` | 26 | Matrix shape/values, correspondences, Pandoc citation counting, word counting |
-| `test_figures.py` | 7 | Each figure generates without error; `generate_all` orchestration |
+| `test_analysis.py` | 30 | Matrix shape/values, correspondences, Pandoc citation counting, word counting |
+| `test_figures.py` | 9 | Each figure generates without error; `generate_all` orchestration |
 | `test_headings.py` | 7 | Heading mapping consistency, section-heading alignment |
-| `test_manuscript.py` | 63 | Section existence, non-emptiness, H1 headers, word count >10k, bibliography entries ≥40, key thinkers mentioned |
-| `test_manuscript_module.py` | 10 | `validate_sections`, `count_words`, `count_citations`, `count_figures`, `count_tables`, `assemble_manuscript`, `write_output` |
+| `test_manuscript.py` | 60 | Section existence, non-emptiness, H1 headers, word count >10k, bibliography entries ≥40, key thinkers mentioned |
+| `test_manuscript_module.py` | 12 | `validate_sections`, `count_words`, `count_citations`, `count_figures`, `count_tables`, `assemble_manuscript`, `write_output` |
 
 All tests enforce the **Zero-Mock Policy**: no mocks, fakes, or stubs. Every test exercises real code against real data.
 
@@ -212,7 +212,7 @@ All tests enforce the **Zero-Mock Policy**: no mocks, fakes, or stubs. Every tes
 
 1. **Modularity**: Each manuscript section is a self-contained markdown file with its own `{#sec:label}`
 2. **Structural Correspondence**: Blake's epistemology (02a–02e) maps five focused sub-chapters; the six convergence chapters (04a–04f) map the six synthesis dimensions
-3. **Verified Sources**: All Blake quotations cite Erdman's standard edition with plate and page numbers; 111 BibTeX entries
+3. **Verified Sources**: All Blake quotations cite Erdman's standard edition with plate and page numbers; 122 BibTeX entries
 4. **Computational Support**: Analysis utilities in `src/` provide real data for figures and validation
 5. **Thin Orchestration**: Scripts delegate to `src/` modules; no business logic in scripts
 6. **Standalone Project**: All project-specific code lives under `projects/pragmatism_blake/`; infrastructure is shared
