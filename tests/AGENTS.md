@@ -21,5 +21,9 @@
   reviewed as a logic change.
 - **These suites are what make `scripts/` safe to keep thin.** If a behaviour has no test here, it is
   not yet a capability — put it in `src/` and cover it.
-- Run the suite through the project environment (`uv run python -m pytest tests/`), never a bare
-  `python`.
+- **The suite requires the host workspace, and cannot run in a bare checkout.** Every test module
+  imports `src/`, and `src/` imports `infrastructure.core.logging.utils.get_logger`, which lives
+  outside this repository (see the membership section of `../AGENTS.md`). Here, all five modules fail
+  at collection with `ModuleNotFoundError: No module named 'infrastructure'` and **zero tests
+  execute**. That is by design: do not "fix" it by editing tests or by vendoring the layer, and never
+  report a suite result you did not obtain — say which checks crossed the boundary and which did not.
