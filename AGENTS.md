@@ -9,7 +9,7 @@ An interdisciplinary manuscript project synthesizing William Blake's visionary e
 ## Directory Structure
 
 ```
-projects/pragmatism_blake/
+pragmatism_blake/
 ├── manuscript/             # 17 modular manuscript sections
 │   ├── 00_abstract.md
 │   ├── 01_introduction.md
