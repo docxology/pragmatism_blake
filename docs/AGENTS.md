@@ -22,3 +22,8 @@
   is the behaviour; say so in the commit that reconciles them.
 - **These documents describe; they do not instruct.** Run and build commands belong in `README.md` and
   `AGENTS.md`.
+- **The `infrastructure/` layer is external and required, and that is the design.** `src/` imports
+  `infrastructure.core.logging.utils.get_logger`; the layer belongs to the host template workspace and
+  is not part of this repository, so the test suite cannot collect in a bare checkout. Describe that
+  boundary as it is — naming the four `src/` modules that cross it — rather than restating the
+  repository as self-contained.
