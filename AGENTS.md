@@ -2,6 +2,40 @@
 
 **This is an active project** in the `projects/` directory.
 
+**This repository is a member of the host template workspace, not a standalone
+project — the difference is load-bearing, and it is stated here so nobody has
+to rediscover it from a collection error.**
+
+## Where this repository is not standalone
+
+`src/analysis.py`, `src/figures.py`, `src/headings.py` and `src/manuscript.py`
+all import the host template's logging helper:
+
+```python
+from infrastructure.core.logging.utils import get_logger
+```
+
+`infrastructure/` belongs to the host template workspace and is **not part of
+this repository**; `README.md` records the same requirement, and
+`docs/architecture.md` describes it as the Standalone Project Paradigm. The
+consequence is concrete and worth stating plainly:
+
+- **Every test module imports `src/`, so in a checkout that contains this
+  repository alone the suite cannot even be collected** — all five modules fail
+  with `ModuleNotFoundError: No module named 'infrastructure'`, and zero tests
+  execute.
+- That is the design, not a defect to repair by editing tests. Running the
+  suite requires the co-operating layer on the import path (the host workspace
+  root, or `PYTHONPATH` pointing at it).
+- **Vendoring `infrastructure/` into this repository is not the answer**: the
+  layer is shared by the whole workspace and copying it here would fork it and
+  then let the copy drift.
+
+So the rules that follow in this file describe a repository whose gate runs in
+its host workspace. A change made in a bare checkout can be verified by reading
+the diff and by running whatever of the pipeline does not cross the boundary —
+say which, rather than reporting a suite result that did not happen.
+
 ## Overview
 
 An interdisciplinary manuscript project synthesizing William Blake's visionary epistemology with American Pragmatism (Peirce, James, Dewey, Rorty, Brandom, Putnam), using Active Inference as a formal convergence point.
