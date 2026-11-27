@@ -2,7 +2,7 @@
 
 ## Overview
 
-The manuscript draws on a corpus of **122 BibTeX entries** in `manuscript/references.bib`, spanning Blake primary sources, Blake secondary scholarship, pragmatist primary and secondary sources, Active Inference literature, and supplementary philosophical references.
+The manuscript draws on a corpus of **122 BibTeX entries** in `docs/manuscript/references.bib`, spanning Blake primary sources, Blake secondary scholarship, pragmatist primary and secondary sources, Active Inference literature, and supplementary philosophical references.
 
 ---
 
@@ -89,7 +89,7 @@ The manuscript draws on a corpus of **122 BibTeX entries** in `manuscript/refere
 
 ## Adding New References
 
-1. Add the BibTeX entry to `manuscript/references.bib`
+1. Add the BibTeX entry to `docs/manuscript/references.bib`
 2. Use the citation key in manuscript markdown: `[@keyname]`
 3. Run tests to verify: `python -m pytest tests/ -v`
 4. The `test_blake_primary_sources_in_bibliography` and `test_active_inference_in_bibliography` tests verify that canonical sources are present

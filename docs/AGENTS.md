@@ -2,7 +2,7 @@
 
 | Document | What it holds |
 | --- | --- |
-| `architecture.md` | The **Standalone Project Paradigm** this repository follows: project-specific logic in `src/`, manuscript content in `manuscript/`, rendering and validation delegated to a shared `infrastructure/` layer that lives outside this repository |
+| `architecture.md` | The **Standalone Project Paradigm** this repository follows: project-specific logic in `src/`, manuscript content in `docs/manuscript/`, rendering and validation delegated to a shared `infrastructure/` layer that lives outside this repository |
 | `methodology.md` | The method the analysis implements |
 | `bibliography.md`, `citation_standards.md` | The bibliography and the citation rules, and the two files that own them |
 | `correspondence_matrix.md` | The correspondence between Blake's terms and the pragmatist ones |
@@ -13,7 +13,7 @@
 ## Rules
 
 - **`architecture.md` is the contract, not a description.** If a change puts project logic outside
-  `src/`, or manuscript content outside `manuscript/`, the architecture document is what says so —
+  `src/`, or manuscript content outside `docs/manuscript/`, the architecture document is what says so —
   update it in the same change or do not make the change.
 - **`citation_standards.md` and `bibliography.md` own the citation rules.** A new source goes through
   them, and a claim that cites a source the bibliography does not carry is a defect, not a style

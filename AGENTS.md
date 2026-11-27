@@ -1,40 +1,9 @@
 # Pragmatism & Blake — Agent Documentation
 
-**This is an active project** in the `projects/` directory.
-
-**This repository is a member of the host template workspace, not a standalone
-project — the difference is load-bearing, and it is stated here so nobody has
-to rediscover it from a collection error.**
-
-## Where this repository is not standalone
-
-`src/analysis.py`, `src/figures.py`, `src/headings.py` and `src/manuscript.py`
-all import the host template's logging helper:
-
-```python
-from infrastructure.core.logging.utils import get_logger
-```
-
-`infrastructure/` belongs to the host template workspace and is **not part of
-this repository**; `README.md` records the same requirement, and
-`docs/architecture.md` describes it as the Standalone Project Paradigm. The
-consequence is concrete and worth stating plainly:
-
-- **Every test module imports `src/`, so in a checkout that contains this
-  repository alone the suite cannot even be collected** — all five modules fail
-  with `ModuleNotFoundError: No module named 'infrastructure'`, and zero tests
-  execute.
-- That is the design, not a defect to repair by editing tests. Running the
-  suite requires the co-operating layer on the import path (the host workspace
-  root, or `PYTHONPATH` pointing at it).
-- **Vendoring `infrastructure/` into this repository is not the answer**: the
-  layer is shared by the whole workspace and copying it here would fork it and
-  then let the copy drift.
-
-So the rules that follow in this file describe a repository whose gate runs in
-its host workspace. A change made in a bare checkout can be verified by reading
-the diff and by running whatever of the pipeline does not cross the boundary —
-say which, rather than reporting a suite result that did not happen.
+This project uses the shared template logging, rendering, and validation modules.
+Set `TEMPLATE_REPO_ROOT` to the pinned checkout documented in the
+[reproduction guide](README.md#reproduce-the-manuscript) before importing
+`src/`, collecting tests, or preparing the paper.
 
 ## Overview
 
@@ -44,7 +13,7 @@ An interdisciplinary manuscript project synthesizing William Blake's visionary e
 
 ```
 pragmatism_blake/
-├── manuscript/             # 17 modular manuscript sections
+├── docs/manuscript/             # 17 modular manuscript sections
 │   ├── 00_abstract.md
 │   ├── 01_introduction.md
 │   ├── 02a_anti_lockean_revolution.md
@@ -93,9 +62,9 @@ pragmatism_blake/
 ## Protocol for AI Agents
 
 1. **Manuscript sections are modular** — each file is self-contained with proper headers and cross-references
-2. **References use Pandoc citation format** (`[@key]`) with BibTeX entries in `references.bib` (122 entries, 76 cited)
+2. **References use Pandoc citation format** (`[@key]`) with BibTeX entries in `references.bib`
 3. **Blake quotations are verified** — sourced from Erdman's *Complete Poetry and Prose* with plate/page numbers
-4. **Pragmatism citations** follow the 76-citation corpus spanning Peirce, James, Dewey, Rorty, Brandom, and Putnam
+4. **Pragmatism citations** follow the bibliography spanning Peirce, James, Dewey, Rorty, Brandom, and Putnam
 5. **No mocks** — all analysis functions use real data and computations (Zero-Mock Policy)
 
 ## Key Intellectual Themes

@@ -1,9 +1,10 @@
-# tests/ — the five suites behind the manuscript, under the zero-mock rule
+# tests/ — the suites behind the manuscript, under the zero-mock rule
 
 | Suite | Subject |
 | --- | --- |
 | `test_analysis.py` | The correspondence matrix, the correspondences themselves, citations, word counts |
 | `test_figures.py` | Each figure type, and the generate-all path |
+| `test_publication.py` | The actual volume table, figure metadata and author-score export |
 | `test_headings.py` | The heading mapping and the update logic |
 | `test_manuscript.py` | Section existence, structure, quality and cross-references |
 | `test_manuscript_module.py` | `validate`, `count`, `assemble` and `write` |
@@ -21,9 +22,6 @@
   reviewed as a logic change.
 - **These suites are what make `scripts/` safe to keep thin.** If a behaviour has no test here, it is
   not yet a capability — put it in `src/` and cover it.
-- **The suite requires the host workspace, and cannot run in a bare checkout.** Every test module
-  imports `src/`, and `src/` imports `infrastructure.core.logging.utils.get_logger`, which lives
-  outside this repository (see the membership section of `../AGENTS.md`). Here, all five modules fail
-  at collection with `ModuleNotFoundError: No module named 'infrastructure'` and **zero tests
-  execute**. That is by design: do not "fix" it by editing tests or by vendoring the layer, and never
-  report a suite result you did not obtain — say which checks crossed the boundary and which did not.
+- **Supply the template checkout.** Export `TEMPLATE_REPO_ROOT` using the
+  [reproduction guide](../README.md#reproduce-the-manuscript). The tests exercise
+  real project and figure data. Use the template stages to verify rendered outputs.

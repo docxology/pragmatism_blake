@@ -7,6 +7,10 @@ This file contains LaTeX packages and commands for the manuscript compilation pr
 \usepackage{amsmath}
 \usepackage{amssymb}
 \usepackage{amsfonts}
+\usepackage{listings}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{remark}{Remark}
+\newtheorem{example}{Example}
 
 
 % Document layout

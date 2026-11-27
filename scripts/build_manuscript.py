@@ -25,7 +25,9 @@ sys.path.insert(0, str(PROJECT_ROOT))
 from src.manuscript import (assemble_manuscript,  # noqa: E402
                             validate_sections, write_output)
 
-MANUSCRIPT_DIR = PROJECT_ROOT / "manuscript"
+from src.publication import resolve_manuscript_text  # noqa: E402
+
+MANUSCRIPT_DIR = PROJECT_ROOT / "docs/manuscript"
 OUTPUT_DIR = PROJECT_ROOT / "output"
 
 
@@ -36,7 +38,7 @@ def main():
     logger.info("=" * 60)
 
     section_paths = validate_sections(MANUSCRIPT_DIR)
-    combined = assemble_manuscript(section_paths)
+    combined = resolve_manuscript_text(PROJECT_ROOT, assemble_manuscript(section_paths))
     output_path = write_output(combined, OUTPUT_DIR)
 
     logger.info("=" * 60)
