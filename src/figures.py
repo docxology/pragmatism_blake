@@ -555,7 +555,7 @@ def generate_correspondence_heatmap(output_dir: Path) -> Path:
     # Note below the figure
     fig.text(
         0.50, 0.01,
-        "Values are quantitative structural estimates derived from "
+        "Values are author-assigned interpretive ratings based on "
         "close-reading analysis,\nnot empirical measurements. "
         "Dendrogram ordering clusters thematically similar "
         "dimensions.",
@@ -732,7 +732,7 @@ def generate_triadic_bridge(output_dir: Path) -> Path:
     # Formal sub-title
     fig.text(
         0.50, 0.95,
-        "Structural Isomorphism: \u03c6(Blake) ~= "
+        "Interpretive Correspondence: \u03c6(Blake) ~= "
         "\u03c8(Pragmatism) ~= F(Active Inference)",
         ha="center", va="top", fontsize=13, fontstyle="italic",
         color="#666666", fontfamily="serif",

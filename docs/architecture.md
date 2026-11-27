@@ -2,7 +2,7 @@
 
 ## Overview
 
-**Before Pragmatism Had a Name** is a scholarly manuscript arguing that William Blake's visionary epistemology and American Pragmatism share deep structural convergences, formalized through the Active Inference framework. The project lives within the `template` multi-project research infrastructure and follows the **Standalone Project Paradigm**: all project-specific logic in `src/`, all manuscript content in `manuscript/`, and rendering/validation delegated to the shared `infrastructure/` layer.
+**Before Pragmatism Had a Name** is a scholarly manuscript arguing that William Blake's visionary epistemology and American Pragmatism share deep structural convergences, formalized through the Active Inference framework. The project lives within the `template` multi-project research infrastructure and follows the **Standalone Project Paradigm**: all project-specific logic in `src/`, all manuscript content in `docs/manuscript/`, and rendering/validation delegated to the shared `infrastructure/` layer.
 
 ---
 
@@ -10,10 +10,10 @@
 
 ```
 pragmatism_blake/
-├── manuscript/              # Markdown sections + config
+├── docs/manuscript/              # Markdown sections + config
 │   ├── config.yaml          # Paper metadata, authors, keywords, LLM settings
 │   ├── preamble.md          # LaTeX preamble (title page, packages, geometry)
-│   ├── references.bib       # BibTeX (122 entries)
+│   ├── references.bib       # BibTeX bibliography
 │   ├── 00_abstract.md
 │   ├── 01_introduction.md
 │   ├── 02a–02e_*.md         # Blake's Epistemology (5 sub-chapters)
@@ -123,86 +123,27 @@ graph TD
 
 ---
 
-## Build and Rendering Pipeline
+## Build and rendering pipeline
 
-The project uses the **template infrastructure's 9-stage pipeline**, orchestrated by `run.sh` → `scripts/execute_pipeline.py`. Those orchestrators, `tests/infra_tests/`, and `infrastructure/` belong to the host template workspace and are not part of this repository — only the project-local scripts in `scripts/` and `src/` ship here.
-
-```mermaid
-graph LR
-    subgraph "Pipeline Stages"
-        S0["[0] Clean"] --> S1["[1] Setup"]
-        S1 --> S2["[2] Infra Tests"]
-        S2 --> S3["[3] Project Tests"]
-        S3 --> S4["[4] Analysis"]
-        S4 --> S5["[5] PDF Render"]
-        S5 --> S6["[6] Validation"]
-        S6 --> S7["[7] LLM Review ⚡"]
-        S7 --> S8["[8] LLM Translation ⚡"]
-        S8 --> S9["[9] Copy Outputs"]
-    end
-```
-
-| Stage | Script | What It Does |
-|-------|--------|-------------|
-| **0** | `clean_output_directories()` | Wipes `output/` for fresh run |
-| **1** | `00_setup_environment.py` | Installs dependencies, validates Python/uv |
-| **2** | `01_run_tests.py` (infra) | Runs `tests/infra_tests/` with ≥60% coverage |
-| **3** | `01_run_tests.py` (project) | Runs `tests/` with ≥90% coverage; Zero-Mock validated |
-| **4** | `02_run_analysis.py` | Executes project-specific analysis scripts |
-| **5** | `03_render_pdf.py` | Assembles markdown → Pandoc → LaTeX → PDF |
-| **6** | `04_validate_output.py` | Validates PDF integrity, word counts, structure |
-| **7** | `06_llm_review.py` | Ollama-powered scientific review (optional) |
-| **8** | `06_llm_review.py` | Ollama-powered translation (optional) |
-| **9** | `05_copy_outputs.py` | Copies final deliverables to `output/` |
-
-### Running
-
-```bash
-# Interactive menu — select project, then stage
-bash run.sh
-
-# Non-interactive: full pipeline for this project
-bash run.sh --pipeline --project pragmatism_blake
-
-# Core pipeline (no LLM stages)
-bash run.sh --core --project pragmatism_blake
-
-# Individual stages from the interactive menu:
-#   3 = Render PDF only
-#   1 = Run tests only
-#   345 = chain: render → validate → LLM review
-```
-
-### PDF Rendering Details
-
-The rendering pipeline (Stage 5) works as follows:
-
-1. **Assembly**: `src/manuscript.py` reads the `SECTIONS` list and concatenates all markdown files in order, inserting `\newpage` separators
-2. **LaTeX preamble**: `preamble.md` provides custom LaTeX via Pandoc's `--include-in-header`, setting:
-   - A4 paper geometry with 1-inch margins
-   - Cover page with title, author, and `america_page_07.png`
-   - Table of contents generation
-   - `fancyhdr` for running headers/footers
-3. **Pandoc conversion**: `infrastructure/rendering/` calls Pandoc with:
-   - `--citeproc` for BibTeX citation processing via `references.bib`
-   - `--number-sections` for auto-numbered headings
-   - `--toc` for table of contents
-   - Cross-reference filters for figures, tables, and equations
-4. **Output**: PDF written to `projects/pragmatism_blake/output/pdf/`
-
----
+The source assembler joins the ordered sections with blank lines. Native
+preparation binds the geometry table and actual figures to the prepared
+manuscript, and the pinned renderer consumes that staged tree. Stage 03
+produces PDF, HTML, and section slide decks. Stage 04 validates their structure,
+evidence and provenance. See the [rendering guide](rendering.md) for output paths.
 
 ## Testing Architecture
 
-**118 tests** across 5 test files, enforcing:
+The native suites cover these areas.
 
-| Test File | Tests | What It Validates |
-|-----------|-------|-------------------|
-| `test_analysis.py` | 30 | Matrix shape/values, correspondences, Pandoc citation counting, word counting |
-| `test_figures.py` | 9 | Each figure generates without error; `generate_all` orchestration |
-| `test_headings.py` | 7 | Heading mapping consistency, section-heading alignment |
-| `test_manuscript.py` | 60 | Section existence, non-emptiness, H1 headers, word count >10k, bibliography entries ≥40, key thinkers mentioned |
-| `test_manuscript_module.py` | 12 | `validate_sections`, `count_words`, `count_citations`, `count_figures`, `count_tables`, `assemble_manuscript`, `write_output` |
+| Test file | What it validates |
+| --- | --- |
+| `test_analysis.py` | Matrix shape/values, correspondences, Pandoc citation counting, word counting |
+| `test_figures.py` | Each figure generates without error; `generate_all` orchestration |
+| `test_headings.py` | Heading mapping consistency, section-heading alignment |
+| `test_manuscript.py` | Section existence, non-emptiness, H1 headers, word count >10k, bibliography entries ≥40, key thinkers mentioned |
+| `test_manuscript_module.py` | `validate_sections`, `count_words`, `count_citations`, `count_figures`, `count_tables`, `assemble_manuscript`, `write_output` |
+
+| `test_publication.py` | Source-bound geometry, figure registry, and matrix export |
 
 All tests enforce the **Zero-Mock Policy**: no mocks, fakes, or stubs. Every test exercises real code against real data.
 
@@ -212,7 +153,7 @@ All tests enforce the **Zero-Mock Policy**: no mocks, fakes, or stubs. Every tes
 
 1. **Modularity**: Each manuscript section is a self-contained markdown file with its own `{#sec:label}`
 2. **Structural Correspondence**: Blake's epistemology (02a–02e) maps five focused sub-chapters; the six convergence chapters (04a–04f) map the six synthesis dimensions
-3. **Verified Sources**: All Blake quotations cite Erdman's standard edition with plate and page numbers; 122 BibTeX entries
+3. **Source attribution**: The bibliography records the editions and sources used in the text
 4. **Computational Support**: Analysis utilities in `src/` provide real data for figures and validation
 5. **Thin Orchestration**: Scripts delegate to `src/` modules; no business logic in scripts
 6. **Standalone Project**: All project-specific code lives under `projects/pragmatism_blake/`; infrastructure is shared

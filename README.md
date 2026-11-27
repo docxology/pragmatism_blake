@@ -2,30 +2,45 @@
 
 A comprehensive interdisciplinary manuscript exploring the structural affinities between William Blake's visionary epistemology and American Pragmatism, with Active Inference as a contemporary convergence point.
 
-## Quick Start
+## Reproduce the manuscript
+
+Use Python 3.14 and uv for the project. Install Pandoc, pandoc-crossref, and
+XeLaTeX with the packages in the [pinned template setup guide](https://github.com/docxology/template/blob/87704feae0a4490ef7dad9c931d268e8c30273c2/docs/guides/startup-and-setup.md).
+
+From the project root, fetch a separate template checkout. The project uses
+its logging and manuscript preparation modules through `TEMPLATE_REPO_ROOT`.
 
 ```bash
-# Install dependencies (uses the committed uv.lock)
-uv sync --extra dev
-
-# Generate publication figures (written to output/figures/)
-uv run python scripts/generate_figures.py
-
-# Build the assembled manuscript (written to output/)
-uv run python scripts/build_manuscript.py
-
-# Run tests
-uv run pytest tests/ -q
+project_checkout="$(pwd -P)"
+render_parent="$(mktemp -d)"
+export TEMPLATE_REPO_ROOT="$render_parent/template"
+git clone https://github.com/docxology/template.git "$TEMPLATE_REPO_ROOT"
+git -C "$TEMPLATE_REPO_ROOT" checkout --detach 87704feae0a4490ef7dad9c931d268e8c30273c2
+uv sync --python 3.14 --frozen --extra dev
+uv run --no-sync pytest --cov=src
+uv run --no-sync python scripts/generate_figures.py
+uv run --no-sync python scripts/build_manuscript.py
+uv run --no-sync python scripts/prepare_render.py
 ```
 
-`src/` modules import the host template's logging helper
-(`infrastructure.core.logging.utils.get_logger`), so `infrastructure/` must be
-importable — it is present at the template workspace root, and is not part of a
-bare clone of this project.
+Register the prepared project and run the pinned render and validation stages.
+
+```bash
+cd "$TEMPLATE_REPO_ROOT"
+uv sync --locked
+mkdir -p projects/working
+ln -s "$project_checkout" projects/working/pragmatism_blake
+uv run --no-sync python scripts/pipeline/stage_03_render.py --project working/pragmatism_blake --skip-manuscript-hydration
+uv run --no-sync python scripts/pipeline/stage_04_validate.py --project working/pragmatism_blake
+```
+
+The renderer writes the combined PDF, HTML, section slides, and validation
+reports under the project checkout's `output/`. See the [rendering guide](docs/rendering.md)
+for the inputs, outputs and build dependencies.
 
 ## Thesis
 
-Blake and the pragmatists—Peirce, James, Dewey, and the neopragmatists—share deep structural commitments: the rejection of spectator epistemology, the primacy of active engagement over passive reception, fallibilism against dogmatic certainty, and the inseparability of perception and action. Active Inference provides the formal framework in which these convergences become mathematically precise.
+Blake and the pragmatists—Peirce, James, Dewey, and the neopragmatists—share deep structural commitments: the rejection of spectator epistemology, the primacy of active engagement over passive reception, fallibilism against dogmatic certainty, and the inseparability of perception and action. The manuscript uses Active Inference models as a vocabulary for comparing those positions with Blake's writing.
 
 ## Manuscript Structure
 
@@ -41,12 +56,11 @@ Blake and the pragmatists—Peirce, James, Dewey, and the neopragmatists—share
 | `04d` | Social Selves and Collectives | Mead's social self ↔ Blake's Albion |
 | `04e` | Neopragmatism and Blake | Rorty, Brandom, Putnam ↔ Blake's system-making |
 | `04f` | Synergetics & Operationalism | Fuller, Bridgman, Urner ↔ Blake's method |
-| `05` | Active Inference Bridge | FEP as formal unification |
+| `05` | Active Inference Bridge | Probabilistic models as an interpretive framework |
 | `06` | Conclusion | Summary, implications, future directions |
 | `07` | America Prophecy Text | Full plaintext of *America a Prophecy* |
 
-The bibliography is not a manuscript section: it is `manuscript/references.bib`
-(122 entries, 76 cited), consumed by `--citeproc` at render time.
+The renderer uses `docs/manuscript/references.bib` to resolve citations and produce the bibliography.
 
 ## Architecture
 
@@ -54,7 +68,7 @@ The bibliography is not a manuscript section: it is `manuscript/references.bib`
 graph TD
     A[scripts/generate_figures.py] --> B[src/analysis.py]
     A --> C[output/figures/]
-    D[scripts/build_manuscript.py] --> E[manuscript/*.md]
+    D[scripts/build_manuscript.py] --> E[docs/manuscript/*.md]
     D --> F[output/assembled_manuscript.md]
     B --> G[Correspondence Matrix]
     B --> H[Citation Analysis]
@@ -66,14 +80,8 @@ graph TD
 - **17 modular manuscript sections** with comprehensive scholarly content
 - **Publication-quality figure generation** (genealogy network, correspondence heatmap, triadic bridge, illuminated mosaic)
 - **Automated manuscript assembly** with logging and validation
-- **Full test suite** (118 tests) for analysis utilities and manuscript integrity
-- **76 cited references** from 122 BibTeX entries spanning pragmatism, Blake studies, and Active Inference
-
-## Testing
-
-```bash
-uv run pytest tests/ -q
-```
+- **Test suite** for analysis utilities and manuscript integrity
+- **Bibliography** spanning pragmatism, Blake studies, and Active Inference
 
 ## See Also
 

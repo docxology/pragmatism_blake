@@ -9,6 +9,14 @@ Provides:
 - Publication-quality figure generation
 """
 
+import os
+import sys
+
+# A standalone checkout can point at its separate template checkout.
+_template_checkout = os.environ.get("TEMPLATE_REPO_ROOT")
+if _template_checkout and _template_checkout not in sys.path:
+    sys.path.append(_template_checkout)
+
 __version__ = "1.0.0"  # Keep in sync with [project].version in pyproject.toml
 
 # Public API re-exports

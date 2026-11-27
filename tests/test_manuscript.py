@@ -11,7 +11,7 @@ from src.manuscript import SECTIONS as EXPECTED_SECTIONS
 # Paths
 # ---------------------------------------------------------------------------
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-MANUSCRIPT_DIR = PROJECT_ROOT / "manuscript"
+MANUSCRIPT_DIR = PROJECT_ROOT / "docs/manuscript"
 
 
 # ============================================================================
