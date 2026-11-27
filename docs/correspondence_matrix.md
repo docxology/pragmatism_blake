@@ -2,9 +2,11 @@
 
 ## Overview
 
-The **Blake ↔ Pragmatism correspondence matrix** is the manuscript's central analytical tool. It quantifies structural correspondence strengths between 9 Blake themes and 9 Pragmatism themes on a 0–1 scale, and maps each pair to a corresponding Active Inference formalism.
-
-These values are **structural estimates** derived from systematic close-reading analysis—not empirical measurements.
+The matrix records the author's ratings of correspondences between Blake
+and pragmatist themes on a 0–1 scale. Close reading motivates the ratings.
+The heatmap clusters those entered values, and the triadic diagram proposes
+connections with Active Inference concepts. The repository has no independent
+ratings or measurements of those correspondences.
 
 ---
 

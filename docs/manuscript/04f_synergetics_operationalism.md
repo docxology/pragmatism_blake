@@ -24,8 +24,8 @@ Fuller's alternative is the **tetrahedron**—the minimum structural system in n
 
 | Feature | Cartesian Geometry | Synergetics |
 |---------|-------------------|-------------|
-| Fundamental unit | Cube (right angles) | Tetrahedron (60-degree angles) |
-| Coordinate system | XYZ (3 axes, 90 degrees) | IVM (4 axes, 60 degrees) |
+| Fundamental unit | Cube (right angles) | Tetrahedron (equilateral triangular faces) |
+| Coordinate system | XYZ (3 axes, 90 degrees) | Tetrahedral directions in the Quadray formulation |
 | Starting point | Abstract point | Experienced event |
 | Space conception | Empty container | Network of relationships |
 | Zero reference | Origin point | Center of closest-packing |
@@ -35,7 +35,7 @@ This is not merely a technical preference. It is an epistemological claim: the g
 
 #### The Isotropic Vector Matrix
 
-Fuller's **Isotropic Vector Matrix (IVM)**—a closest-packed sphere arrangement where every vector has the same length and every angle is 60 degrees—provides an alternative coordinate system that is:
+Fuller's **Isotropic Vector Matrix (IVM)**—a closest-packed sphere arrangement whose nearest-neighbor vectors have equal length—provides an alternative coordinate system that is:
 
 - **Omni-symmetrical**: No privileged direction or axis
 - **Closest-packed**: Maximum efficiency, minimum waste
@@ -45,30 +45,11 @@ The IVM generates both the octahedron and the tetrahedron as its fundamental cel
 
 #### The Concentric Hierarchy of Polyhedral Volumes
 
-Fuller's most radical geometric claim is that the tetrahedron—not the cube—should serve as the unit of volumetric measure. Setting the regular tetrahedron's volume to 1, Fuller demonstrated a **concentric hierarchy** of nested polyhedra whose volumes are all whole numbers or simple fractions—a result impossible in Cartesian cubic measure:[@fuller1975]
+Fuller's most radical geometric claim is that the tetrahedron—not the cube—should serve as the unit of volumetric measure. Setting the regular tetrahedron's volume to 1, Fuller demonstrated a **concentric hierarchy** of nested polyhedra whose volumes have many whole-number or simple-fraction ratios in tetrahedral units. Expressing those volumes in cubic units rescales the values:[@fuller1975]
 
-| # | Shape | IVM Volume | XYZ Volume | Comments |
-|---|---|---|---|---|
-| 0 | A | 0.041667 | 0.039284 | 24 make a Tetra |
-| 1 | B | 0.041667 | 0.039284 | AAB = BAA = Mite |
-| 2 | T | 0.041667 | 0.039284 | 1/120 RT5 |
-| 3 | E | 0.041731 | 0.039345 | 1/120 RT5+ |
-| 4 | S | 0.045085 | 0.042507 | ($\varphi$\*\*-5) / 2 |
-| 5 | Tetra | 1.000000 | 0.942809 | edges D, from 4 IVM balls |
-| 6 | Cubocta | 2.500000 | 2.357023 | some faces flush with Octa 4 |
-| 7 | Icosa | 2.917961 | 2.751080 | some faces flush with Octa 4 |
-| 8 | Cube | 3.000000 | 2.828427 | Duo-Tet, face diagonals = D |
-| 9 | Octa | 4.000000 | 3.771236 | Dual of Cube, edges D |
-| 10 | RT5 | 5.000000 | 4.714045 | 120 T mods |
-| 11 | RT5+ | 5.007758 | 4.721360 | 120 E mods |
-| 12 | RD | 6.000000 | 5.656854 | long diagonals = D, sphere domain |
-| 13 | RT | 7.500000 | 7.071068 | some vertexes shared with RD |
-| 14 | Icosa | 18.512296 | 17.453560 | edges = D |
-| 15 | Cubocta | 20.000000 | 18.856181 | edges = D, 1F, 12-balls around nuclear ball |
-| 16 | SuperRT | 21.213203 | 20.000000 | icosa of edges D + dual |
-| 17 | Cube | 24.000000 | 22.627417 | face diagonals = 2D, 2F |
+{{SYNERGETICS_VOLUMES}}
 
-*Table source: Kirby Urner, [Flickr](https://flic.kr/p/2nas2eN) [@urner2010]*
+*Table transcribed from Kirby Urner's published volume table [@urner_volume_table]. The decimal places follow the source.*
 
 The whole-number ratios of the concentric hierarchy are not a coincidence but a consequence of the tetrahedron being nature's minimum structural system. Fuller regarded this as evidence that "nature is using a coordinate system" based on closest-packing and 60-degree coordination rather than the 90-degree Cartesian grid—a geometric operationalism that Peirce's pragmatic maxim would endorse: the meaning of "volume" is determined by the operations used to measure it, and different operational frameworks yield different (and differently illuminating) truths.[@fuller1975]
 

@@ -4,7 +4,7 @@
 
 All figures are generated programmatically by `src/figures.py` and validated by `tests/test_figures.py`. The pipeline function `generate_all_figures()` orchestrates generation; individual figures can also be generated standalone.
 
-**Font floor**: All figures enforce a **16pt minimum font size** for accessibility, applied programmatically via `matplotlib.findobj()` discovery.
+Text sizes vary by chart and annotation. The prepared figure registry supplies text alternatives for the manuscript figures.
 
 **Where files live**: `scripts/generate_figures.py` writes every generated figure to `output/figures/` and copies the hand-authored plates from the committed `figures/` directory into the same output directory, so manuscript image references (`figures/…`) resolve against `output/` at render time. The paths below named `output/figures/…` are produced by generation; the rest are committed source plates in `figures/`.
 
@@ -146,4 +146,4 @@ The `generate_all_figures()` pipeline returns a list of paths to all generated f
 2. Register it in `generate_all_figures()`
 3. Add a test in `tests/test_figures.py`
 4. Reference in manuscript with: `![Caption](figures/filename.png){#fig:label}`
-5. Enforce 16pt font floor via the existing `findobj()` pattern
+5. Check annotation legibility in the rendered PDF and HTML and provide alternative text.

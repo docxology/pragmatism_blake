@@ -1,0 +1,19 @@
+index,shape,ivm_volume,xyz_volume,notes
+0,A,0.041667,0.039284,24 make a Tetra
+1,B,0.041667,0.039284,AAB = BAA = Mite
+2,T,0.041667,0.039284,1/120 RT5
+3,E,0.041731,0.039345,1/120 RT5+
+4,S,0.045085,0.042507,($\varphi$\*\*-5) / 2
+5,Tetra,1.000000,0.942809,"edges D, from 4 IVM balls"
+6,Cubocta,2.500000,2.357023,some faces flush with Octa 4
+7,Icosa,2.917961,2.751080,some faces flush with Octa 4
+8,Cube,3.000000,2.828427,"Duo-Tet, face diagonals = D"
+9,Octa,4.000000,3.771236,"Dual of Cube, edges D"
+10,RT5,5.000000,4.714045,120 T mods
+11,RT5+,5.007758,4.721360,120 E mods
+12,RD,6.000000,5.656854,"long diagonals = D, sphere domain"
+13,RT,7.500000,7.071068,some vertexes shared with RD
+14,Icosa,18.512296,17.453560,edges = D
+15,Cubocta,20.000000,18.856181,"edges = D, 1F, 12-balls around nuclear ball"
+16,SuperRT,21.213203,20.000000,icosa of edges D + dual
+17,Cube,24.000000,22.627417,"face diagonals = 2D, 2F"

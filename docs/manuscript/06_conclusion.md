@@ -23,17 +23,17 @@ This manuscript has traced six deep structural convergences between William Blak
 
 6. **Synergetics and Pragmatic Geometry** (\autoref{sec:c6}): Fuller's substitution of the tetrahedron for the Cartesian cube parallels Blake's rejection of Newton's Sleep. Applewhite's editorial collaboration mirrors Peirce's communal inquiry. Urner's computational Synergetics extends Dewey's learning-by-doing into digital pedagogy. *America*'s vision of revolution spreading from the colonies to "France, Spain, and Italy" enacts synergy at the geopolitical scale.
 
-### The Active Inference Formalization as Unifying Framework (\autoref{sec:aif})
+### Active Inference as an Interpretive Framework (\autoref{sec:aif})
 
-Active Inference provides the mathematical framework in which these convergences become precise:
+The Active Inference vocabulary suggests models for aspects of these readings:
 
-- The **Markov blanket** formalizes Blake's doors and Dewey's organism-environment boundary
-- **Free energy minimization** formalizes Peirce's inquiry and Blake's cleansing
-- The **generative model** formalizes James's ideas-as-tools and Blake's imagination-as-existence
-- **Precision weighting** formalizes the Four Zoas' functional roles
-- **Multi-agent inference** formalizes the community of inquirers and Building Jerusalem
-- **Synergy** (behavior of wholes unpredicted by parts) formalizes both Fuller's Synergetics and Blake's Fourfold Vision as emergent integration
-- **Orc as elevated free energy** and **Urizen's "storèd snows" as pathological prior dominance** formalize *America*'s central conflict as the dialectic between surprise-driven model updating and rigid prior maintenance
+- The **Markov blanket** offers a formal boundary to compare with Blake's doors and Dewey's organism–environment transaction.
+- **Free energy minimization** gives a model of belief updating and action to compare with pragmatist inquiry.
+- The **generative model** offers an account of expectations that suggests links to James's ideas as tools and Blake's imagination.
+- **Precision weighting** and **factorization** motivate questions about how Blake's Zoas coordinate and compete in the poetry.
+- **Multi-agent models** can explore how agreement develops among agents, an aspect of Peirce's community of inquirers and Blake's Building Jerusalem.
+
+These parallels specify what to compare. A mathematical model of literary interpretation would need operational definitions and evidence of its own.
 
 ### Implications Across the Disciplines
 

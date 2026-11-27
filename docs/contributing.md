@@ -10,14 +10,14 @@ This project follows the **template infrastructure** conventions. All contributi
 
 ### Editing an Existing Section
 
-1. Edit the markdown file directly in `manuscript/`
+1. Edit the markdown file directly in `docs/manuscript/`
 2. Follow the [Citation Standards](citation_standards.md) — especially the Erdman dual-citation convention for Blake quotes
 3. Run tests: `python -m pytest tests/ -v`
 4. All tests must pass before committing
 
 ### Adding a New Section
 
-1. Create the markdown file in `manuscript/` with a descriptive name following the numbering convention
+1. Create the markdown file in `docs/manuscript/` with a descriptive name following the numbering convention
 2. Add a `# Heading {#sec:label}` as the first line
 3. Add the filename to the `SECTIONS` list in `src/manuscript.py` (in correct order)
 4. Add the filename to the `EXPECTED_SECTIONS` list in `tests/test_manuscript.py` (mirrors `SECTIONS` from `src/manuscript.py`)
@@ -40,7 +40,7 @@ When a section grows too large, split it into sub-files (e.g., `02_blake.md` →
 
 ## Adding References
 
-1. Add the BibTeX entry to `manuscript/references.bib`
+1. Add the BibTeX entry to `docs/manuscript/references.bib`
 2. Follow the existing formatting conventions (see similar entries)
 3. Use the citation key in manuscript text: `[@keyname]`
 4. If adding a Blake primary source, also update `docs/bibliography.md`

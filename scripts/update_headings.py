@@ -43,7 +43,7 @@ def main():
     )
     parser.add_argument(
         "--dir", type=str,
-        default=str(PROJECT_ROOT / "manuscript"),
+        default=str(PROJECT_ROOT / "docs/manuscript"),
         help="Target directory containing manuscript markdown files"
     )
     args = parser.parse_args()
