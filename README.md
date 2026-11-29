@@ -85,6 +85,6 @@ graph TD
 
 ## See Also
 
-- [AGENTS.md](AGENTS.md) — Technical documentation
-- [docs/methodology.md](docs/methodology.md) — Scholarly methodology
-- [docs/architecture.md](docs/architecture.md) — Full architecture guide
+- [Project documentation](docs/README.md)
+- [Manuscript sources](docs/manuscript/README.md)
+- [Agent guidance](AGENTS.md)
