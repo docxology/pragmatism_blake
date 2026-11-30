@@ -1,0 +1,42 @@
+name: tests
+
+# Offline tests only. The suite imports the logging module of a separate template
+# checkout (README, "Reproduce the manuscript"), so the pinned template commit is
+# checked out as a read-only source tree. Pandoc, XeLaTeX and the render stages are
+# not run. No secrets, no deploy, no schedule.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the project
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check out the pinned template
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: docxology/template
+          ref: 87704feae0a4490ef7dad9c931d268e8c30273c2
+          path: template
+          persist-credentials: false
+      - name: Install uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - name: Install dependencies
+        run: uv sync --python 3.14 --frozen --extra dev
+      - name: Run tests
+        env:
+          TEMPLATE_REPO_ROOT: ${{ github.workspace }}/template
+          MPLBACKEND: Agg
+        run: uv run --no-sync pytest --cov=src
