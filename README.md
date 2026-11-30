@@ -9,6 +9,7 @@
 [danielarifriedman.com/papers/2026_BeforePragmatism](https://danielarifriedman.com/papers/2026_BeforePragmatism/).
 This repository holds the source that builds the paper. It was created after
 that version was published, so its text may differ from the published record. See [CITATION.cff](CITATION.cff) to cite it.
+License: [CC BY 4.0](LICENSE).
 
 A comprehensive interdisciplinary manuscript exploring the structural affinities between William Blake's visionary epistemology and American Pragmatism, with Active Inference as a contemporary convergence point.
 
