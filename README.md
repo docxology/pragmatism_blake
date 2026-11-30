@@ -7,8 +7,8 @@
 [10.5281/zenodo.18984939](https://doi.org/10.5281/zenodo.18984939); all versions:
 [10.5281/zenodo.18807970](https://doi.org/10.5281/zenodo.18807970). Read it online at
 [danielarifriedman.com/papers/2026_BeforePragmatism](https://danielarifriedman.com/papers/2026_BeforePragmatism/).
-This repository holds the source that builds the paper, and its manuscript has
-been revised since that version. See [CITATION.cff](CITATION.cff) to cite it.
+This repository holds the source that builds the paper. It was created after
+that version was published, so its text may differ from the published record. See [CITATION.cff](CITATION.cff) to cite it.
 
 A comprehensive interdisciplinary manuscript exploring the structural affinities between William Blake's visionary epistemology and American Pragmatism, with Active Inference as a contemporary convergence point.
 
