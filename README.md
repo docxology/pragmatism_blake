@@ -1,5 +1,15 @@
 # William Blake and American Pragmatism
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18807970.svg)](https://doi.org/10.5281/zenodo.18807970)
+
+**Published paper:** *Before Pragmatism Had a Name: Blake's* America a Prophecy
+*Anticipates American Anticipatory Epistemology* (2026-03-12),
+[10.5281/zenodo.18984939](https://doi.org/10.5281/zenodo.18984939); all versions:
+[10.5281/zenodo.18807970](https://doi.org/10.5281/zenodo.18807970). Read it online at
+[danielarifriedman.com/papers/2026_BeforePragmatism](https://danielarifriedman.com/papers/2026_BeforePragmatism/).
+This repository holds the source that builds the paper, and its manuscript has
+been revised since that version. See [CITATION.cff](CITATION.cff) to cite it.
+
 A comprehensive interdisciplinary manuscript exploring the structural affinities between William Blake's visionary epistemology and American Pragmatism, with Active Inference as a contemporary convergence point.
 
 ## Reproduce the manuscript
