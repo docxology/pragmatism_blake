@@ -2,7 +2,7 @@
 
 ## Project Standards
 
-This project follows the **template infrastructure** conventions. All contributions must pass the full test suite (118 tests, zero failures, zero mocks).
+This project follows the **template infrastructure** conventions. All contributions must pass the full test suite with zero failures and zero mocks.
 
 ---
 
@@ -12,7 +12,7 @@ This project follows the **template infrastructure** conventions. All contributi
 
 1. Edit the markdown file directly in `docs/manuscript/`
 2. Follow the [Citation Standards](citation_standards.md) — especially the Erdman dual-citation convention for Blake quotes
-3. Run tests: `python -m pytest tests/ -v`
+3. Run the [locked project tests](#testing).
 4. All tests must pass before committing
 
 ### Adding a New Section
@@ -23,7 +23,7 @@ This project follows the **template infrastructure** conventions. All contributi
 4. Add the filename to the `EXPECTED_SECTIONS` list in `tests/test_manuscript.py` (mirrors `SECTIONS` from `src/manuscript.py`)
 5. Add a heading mapping to `HEADING_MAPPING` in `src/headings.py`
 6. Update the mermaid diagram in `docs/architecture.md`
-7. Run: `python -m pytest tests/ -v`
+7. Run the [locked project tests](#testing).
 
 ### Splitting a Section
 
@@ -75,26 +75,18 @@ All business logic lives in `src/`:
 ### Testing
 
 - **Zero-Mock Policy**: No mocks, fakes, or stubs. Every test exercises real code.
-- **Coverage**: Project tests require ≥90% line coverage
-- All 118 tests must pass: `python -m pytest tests/ -v`
+- **Coverage**: Project tests require at least 90% combined line and branch coverage.
+- Follow the [reproduction guide](../README.md#reproduce-the-manuscript) to
+  prepare the locked environment and run the complete test suite.
 
 ---
 
 ## Pipeline
 
-From the host template workspace (this repository is the extracted project
-directory, so `run.sh` is not present in it), run:
-
-```bash
-bash ../../run.sh --pipeline --project pragmatism_blake
-```
-
-Or individual stages from the interactive menu (`bash ../../run.sh`):
-
-- **1**: Tests
-- **3**: Render PDF
-- **4**: Validate
-- **7**: Core pipeline (no LLM)
+Follow the [pinned Template workflow](../README.md#reproduce-the-manuscript)
+from a standalone checkout. Prepare the project, register it as
+`working/pragmatism_blake`, then run Template Stage 03 and Stage 04 from the
+pinned Template checkout.
 
 ---
 
