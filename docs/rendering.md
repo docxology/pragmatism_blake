@@ -10,11 +10,11 @@ and preparation calls the template's manuscript injection helper.
 
 | Input | Result |
 | --- | --- |
-| Ordered sections under `docs/manuscript/` | Assembled Markdown and prepared source in `output/manuscript/` |
+| Ordered sections under `docs/manuscript/` | Standalone assembly at `output/assembled_manuscript.md` and prepared sections in `output/manuscript/` |
 | Author-assigned ratings in `src/analysis.py` | Correspondence heatmap and `output/data/correspondence_scores.json` |
 | Illuminated plates and illustrations under `assets/` and `figures/` | Generated assets and figure registry in `output/figures/` |
-| Urner's transcribed geometry table and the manuscript bibliography | Resolved volume table and claim ledger in `output/data/` |
-| Prepared sections, `preamble.md`, `config.yaml`, figures and bibliography | Combined PDF, combined and section HTML, and section slide decks |
+| Urner's transcribed geometry table in `assets/synergetics_volumes.csv` and the manuscript bibliography | Resolved volume table in the prepared sections and `output/data/pragmatism_claim_ledger.json` |
+| Prepared sections, `preamble.md`, `config.yaml`, figures and bibliography | `output/pdf/pragmatism_blake_combined.pdf`, the combined reader at `output/web/index.html`, section HTML in `output/web/`, and slide decks in `output/slides/` |
 | Render outputs and their inventory | Validation reports and rendered provenance under `output/reports/` |
 
 The local assembler joins sections with blank lines. Stage 03 consumes the
@@ -25,6 +25,10 @@ minutes because XeLaTeX processes the full-resolution plates on multiple passes.
 The native analysis outputs identify the matrix values as author estimates and
 the geometry values as a transcription of a cited table. Figure records give a
 source location and alternative text for each manuscript image.
+
+The pinned renderer builds the PDF title page from the [publication settings](manuscript/config.yaml). Keep `paper.subtitle` in plain text. `paper.cover.image` names the tracked illuminated title plate, and `paper.cover.alt` describes the image.
+
+The source-built PDF prints `publication.doi` (`10.5281/zenodo.18807971`). The March 12, 2026 deposit is registered as `10.5281/zenodo.18984939`, which [CITATION.cff](../CITATION.cff) lists as the published version. The archived PDF also prints `10.5281/zenodo.18807971` on its title page.
 
 ## Troubleshooting
 
