@@ -3,9 +3,12 @@
 
 paper:
   title: "Before Pragmatism Had a Name"
-  subtitle: "Blake's \\textit{America: A Prophecy} Anticipates American Anticipatory Epistemology"
+  subtitle: "Blake's America: A Prophecy Anticipates American Anticipatory Epistemology"
   version: "1.0"
   date: ""
+  cover:
+    image: "assets/america_pages/america_page_07.png"
+    alt: "Blake's illuminated title plate for America a Prophecy, with figures above the sea and a reclining figure below."
 
 authors:
   - name: "Daniel Ari Friedman"
@@ -57,6 +60,9 @@ keywords:
 metadata:
   license: "CC BY 4.0"
   language: "en"
+
+rendering:
+  cover_height_fraction: 0.45
 
 llm:
   reviews:

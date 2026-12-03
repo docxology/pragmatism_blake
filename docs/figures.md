@@ -2,17 +2,17 @@
 
 ## Overview
 
-All figures are generated programmatically by `src/figures.py` and validated by `tests/test_figures.py`. The pipeline function `generate_all_figures()` orchestrates generation; individual figures can also be generated standalone.
+The [figure pipeline](../src/figures.py) draws three analytical figures, builds a mosaic from Blake’s illuminated plates, and copies tracked plates and illustrations to `output/figures/`.
 
-Text sizes vary by chart and annotation. The prepared figure registry supplies text alternatives for the manuscript figures.
+Text sizes vary by chart and annotation. The prepared `output/figures/figure_registry.json` records the caption, text alternative, and source for each figure referenced in the manuscript body.
 
-**Where files live**: `scripts/generate_figures.py` writes every generated figure to `output/figures/` and copies the hand-authored plates from the committed `figures/` directory into the same output directory, so manuscript image references (`figures/…`) resolve against `output/` at render time. The paths below named `output/figures/…` are produced by generation; the rest are committed source plates in `figures/`.
+Manuscript image references such as `figures/…` resolve against `output/` at render time. Paths below under `output/figures/` identify generated figures. Paths under `figures/` or `assets/` identify tracked inputs.
 
 ---
 
 ## Figure Inventory
 
-### Fig. 1: Shores of Revolution
+### Shores of Revolution
 
 - **File**: `figures/shores_of_revolution.png`
 - **Type**: AI-generated illustration
@@ -20,7 +20,7 @@ Text sizes vary by chart and annotation. The prepared figure registry supplies t
 - **Content**: Washington, Paine, and Warren as "terrible men" confronting the storm of Urizenic law
 - **Used in**: `01_introduction.md`
 
-### Fig. 2: Correspondence Heatmap
+### Correspondence Heatmap
 
 - **File**: `output/figures/correspondence_heatmap.png`
 - **Generator**: `generate_correspondence_heatmap()`
@@ -29,7 +29,7 @@ Text sizes vary by chart and annotation. The prepared figure registry supplies t
 - **Content**: Hierarchically clustered structural correspondence strengths; darker = stronger convergence
 - **Used in**: `01_introduction.md`
 
-### Fig. 2b: Urizen Descends
+### Urizen Descends
 
 - **File**: `figures/urizen_descends.png`
 - **Type**: AI-generated illustration
@@ -37,7 +37,7 @@ Text sizes vary by chart and annotation. The prepared figure registry supplies t
 - **Content**: Urizen descending "leprous" to pour "storèd snows" on the Atlantic
 - **Used in**: `02c_four_zoas.md`
 
-### Fig. 3: Intellectual Genealogy Pedigree
+### Intellectual Genealogy Pedigree
 
 - **File**: `output/figures/genealogy_pedigree.png`
 - **Generator**: `generate_genealogy_pedigree()`
@@ -45,7 +45,7 @@ Text sizes vary by chart and annotation. The prepared figure registry supplies t
 - **Content**: Top-down pedigree of intellectual lineages: Blake era → Classical Pragmatism → Neopragmatism → Active Inference, with Synergetics lineage alongside
 - **Used in**: `03_pragmatism_foundations.md`
 
-### Fig. 5: Triadic Bridge Diagram
+### Triadic Bridge Diagram
 
 - **File**: `output/figures/triadic_bridge.png`
 - **Generator**: `generate_triadic_bridge()`
@@ -53,21 +53,13 @@ Text sizes vary by chart and annotation. The prepared figure registry supplies t
 - **Content**: Blake ↔ Pragmatism ↔ Active Inference as three vertices with six convergence dimensions in inner ring
 - **Used in**: `05_active_inference_bridge.md`
 
-### Fig. 7: America Illuminated Mosaic
+### America Illuminated Mosaic
 
-- **File**: `figures/america_illuminated_mosaic.png`
+- **File**: `output/figures/america_illuminated_mosaic.png`
 - **Generator**: `generate_mosaic()`
 - **Type**: 5×4 image grid
 - **Source**: `assets/america_pages/*.png` (20 illuminated plates)
 - **Content**: Composite view of Blake's illuminated *America a Prophecy* plates
-- **Used in**: `01_introduction.md`
-
-### Frontispiece
-
-- **File**: `figures/america_frontispiece.png`
-- **Type**: AI-generated illustration
-- **Source**: *America a Prophecy*, Plate 1
-- **Content**: Frontispiece depicting Orc chained between pillars
 - **Used in**: `01_introduction.md`
 
 ### Shaking Mental Chains
@@ -105,38 +97,30 @@ Text sizes vary by chart and annotation. The prepared figure registry supplies t
 ### America Final Plate
 
 - **File**: `figures/america_final_plate.png`
-- **Type**: AI-generated illustration
-- **Source**: *America a Prophecy*, Plate 18
-- **Content**: Final plate showing the consummation of revolutionary energy
+- **Type**: Illuminated manuscript plate
+- **Source**: The tracked plate `assets/america_pages/america_page_41.png`
+- **Content**: The closing image of *America a Prophecy*
 - **Used in**: `06_conclusion.md`
 
-### America Page 07
+### America Page 07 Cover Source
 
 - **File**: `assets/america_pages/america_page_07.png`
 - **Type**: Illuminated manuscript plate
 - **Content**: Plate 7 of *America a Prophecy*
-- **Used in**: Cover page via `preamble.md` LaTeX injection
+- **Cover route**: The pinned renderer reads `paper.cover.image` and `paper.cover.alt` from the [publication settings](manuscript/config.yaml) and places this plate on the PDF title page.
 
-### America Page 09
+### America Page 09 Frontispiece
 
 - **File**: `figures/america_page_09.png`
 - **Type**: Illuminated manuscript plate
-- **Content**: Plate 9 — chained figures and revolutionary text
+- **Content**: Blake’s illuminated frontispiece with a chained figure between stone pillars
 - **Used in**: `01_introduction.md`
 
 ---
 
 ## Generation
 
-```bash
-# Generate all figures
-python scripts/generate_figures.py
-
-# Test figure generation
-python -m pytest tests/test_figures.py -v
-```
-
-The `generate_all_figures()` pipeline returns a list of paths to all generated files. Each generator sets `dpi=300` and `bbox_inches="tight"` for publication quality.
+Follow the [pinned reproduction instructions](../README.md#reproduce-the-manuscript) to set `TEMPLATE_REPO_ROOT`, run the locked tests, generate figures, and prepare the figure registry. The three analytical plot generators save at 300 dpi. The mosaic builder tiles the source plates into a composite PNG.
 
 ---
 
@@ -146,4 +130,5 @@ The `generate_all_figures()` pipeline returns a list of paths to all generated f
 2. Register it in `generate_all_figures()`
 3. Add a test in `tests/test_figures.py`
 4. Reference in manuscript with: `![Caption](figures/filename.png){#fig:label}`
-5. Check annotation legibility in the rendered PDF and HTML and provide alternative text.
+5. Add the source path and alternative text to `FIGURE_SOURCES` in [publication preparation](../src/publication.py).
+6. Check annotation legibility in the rendered PDF and HTML.
