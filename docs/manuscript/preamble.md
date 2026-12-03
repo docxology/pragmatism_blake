@@ -43,16 +43,4 @@ This file contains LaTeX packages and commands for the manuscript compilation pr
 \hfuzz=4pt
 \setlength{\tabcolsep}{4pt}
 
-% Inject America Page 07 onto the cover page
-\let\oldmaketitle\maketitle
-\renewcommand{\maketitle}{%
-  \oldmaketitle
-  \vspace{0.5cm}
-  \begin{figure}[H]
-  \centering
-  \includegraphics[height=0.45\textheight, keepaspectratio]{../../assets/america_pages/america_page_07.png}
-  \end{figure}
-  \thispagestyle{empty}
-  \newpage
-}
 ```
