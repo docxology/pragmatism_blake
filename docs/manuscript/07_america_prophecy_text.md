@@ -2,7 +2,7 @@
 
 *William Blake (1793)*
 
-This excerpt follows the [Blackmask Online transcription (2001)](../../assets/america_blake_plaintext.pdf), printed *A Prophecy* pages 4–7 (PDF pages 6–9). Its opening and closing correspond to plate 9, line 7, through plate 16, line 23 (Erdman 54–58).[@blake_america][@erdman1988]
+This excerpt follows the [Blackmask Online transcription (2001)](https://github.com/docxology/pragmatism_blake/blob/ebf081d998a5a6c055fee4bc0df076b5612f55e5/assets/america_blake_plaintext.pdf), printed *A Prophecy* pages 4–7 (PDF pages 6–9). Its opening and closing correspond to plate 9, line 7, through plate 16, line 23 (Erdman 54–58).[@blake_america][@erdman1988]
 
 They cannot wall the city, nor moat round the castle of princes;
 They cannot bring the stubbèd oak to overgrow the hills;
