@@ -5,7 +5,7 @@
 
 > "But the five gates were consum'd, and their bolts and hinges melted;
 > And the fierce flames burnt round the heavens, and round the abodes of men."
-> — William Blake, *America a Prophecy*, lines 150–151[@blake_america]
+> — William Blake, *America a Prophecy*, plate 16, lines 22–23 (Erdman 58)[@blake_america][@erdman1988]
 
 ### Summary of the Convergences
 
