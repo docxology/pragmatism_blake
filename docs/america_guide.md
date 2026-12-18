@@ -14,7 +14,7 @@
 | **Preludium** | 2–4 | 50 | Orc breaks free from chains; shadowy daughter of Urthona |
 | **Prophecy** | 5–18 | 51–58 | Revolutionary narrative: American Revolution as mythological event |
 
-The full plaintext of the Prophecy section is included in the manuscript as **Section 07** (`07_america_prophecy_text.md`) and as a research resource in `assets/america_blake_plaintext.md`.
+[Section 07](manuscript/07_america_prophecy_text.md) is an excerpt from the [Blackmask Online transcription (2001)](../assets/america_blake_plaintext.pdf). It corresponds to plate 9, line 7, through plate 16, line 23 in the Erdman edition (pp. 54–58). A [separate plaintext research asset](../assets/america_blake_plaintext.md) is also available.
 
 ---
 
