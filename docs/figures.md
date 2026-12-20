@@ -92,11 +92,21 @@ The project records identify the illustration as AI-generated. Its generator, pr
 
 ### Orc-Urizen Dynamics
 
-- **File**: `figures/orc_urizen_dynamics.png`
+- **File**: [`figures/orc_urizen_dynamics.png`](../figures/orc_urizen_dynamics.png)
 - **Type**: AI-generated illustration
 - **Source**: *America a Prophecy*, cosmic duality
 - **Content**: Visual dialectic of revolutionary energy (Orc) vs. rational law (Urizen)
-- **Used in**: `05_active_inference_bridge.md`
+- **Used in**: [Active Inference bridge](manuscript/05_active_inference_bridge.md)
+
+The [March 5, 2026 deposit](https://zenodo.org/records/18807971) and the
+[March 12, 2026 deposit](https://zenodo.org/records/18984939) each contain the
+tracked PNG as both `figures/orc_urizen_dynamics.png` and
+`output/figures/orc_urizen_dynamics.png` within the archived project directory.
+All four archive entries are byte-identical to the tracked PNG
+(1,013,275 bytes, SHA-256
+`90602fb6e2a14b187189b2cdc56e786b679f90a60969536e8835fc3e8888223c`).
+The Zenodo records list CC BY 4.0 for the deposits. The generation tool,
+prompt, input assets, and any image-specific reuse terms remain unverified.
 
 ### America Final Plate
 
