@@ -1,120 +1,82 @@
 ## Convergence 3: Experience as Transaction—Dewey's Organism and Blake's Doors of Perception, and the Destruction of the Five Gates {#sec:c3}
 
-> "Life goes on in an environment; not merely in it but because of it, through interaction with it."
-> — John Dewey, *Art as Experience* [1934: 19][@dewey1934]
+> “[L]ife goes on in an environment; not merely in it but because of it, through interaction with it.”
+> — John Dewey, *Art as Experience* (1934) [@dewey1934_lw, p. 19]
 
-> "If the doors of perception were cleansed every thing would appear to man as it is: Infinite."
-> — William Blake, *The Marriage of Heaven and Hell*, Plate 14[@blake_mhh; @erdman1988]
+> “If the doors of perception were cleansed every thing would appear to man as it is: infinite.”
+> — William Blake, *The Marriage of Heaven and Hell* (plate 14; Erdman 39) [@blake_mhh; @erdman1988].
 
 ### The Rejection of the Inner Theater and the Rise of Transactional Ecology
 
-Both Dewey and Blake reject the same ancient picture: the mind as an enclosed theater in which representations of the external world are projected for a spectating homunculus. For Dewey, this "spectator theory of knowledge" is the root error of Western epistemology—it generates the pseudo-problems of skepticism, the problem of other minds, and the mind-body dualism. For Blake, it is the architecture of Urizen's "cavern"—the contracted space of single vision where the perceiver is isolated from the world.
+In *The Quest for Certainty*, Dewey calls the view of the knower as an observer of a fixed reality the “spectator theory of knowledge.” He traces it to the separation of inquiry from action [@dewey1929, ch. 1]. Blake's image of a person seeing through the narrow openings of a self-enclosed cavern gives that problem a literary counterpart. The cavern belongs to the unnamed human figure in the *Marriage* (plate 14; Erdman 39). The comparison with Urizen's narrowing of vision is a reading across Blake's works [@blake_mhh; @erdman1988].
 
 #### Dewey's Alternative: Transactional Experience
 
-Dewey insisted that experience is not a private subjective event but a **transaction** between organism and environment. It includes "what men do and suffer"—action and passion, agency and receptivity, in continuous interchange. There is no gap between the experiencing subject and the experienced world that needs to be bridged by epistemological machinery; the bridge *is* the experience.[@dewey1934; @dewey1896]
+In *Experience and Nature*, Dewey describes experience through “what men do and suffer” [@dewey1925, ch. 1]. His account includes what people undergo as well as what they do in their surroundings. In *Knowing and the Known*, Dewey and Arthur F. Bentley later distinguish transaction from interaction as an approach to inquiry that studies the activity as a whole before treating its parts as independently defined [@dewey_bentley1949, ch. 4, § 3].
 
-That "experience" is the conceptual bridge connecting Blake to Dewey is not merely this manuscript's claim. Martin Jay's intellectual history *Songs of Experience* (2005)—whose title is an "act of homage" to Blake—traces how the concept of experience has been contested across Western philosophy from Montaigne to poststructuralism, treating the pragmatist tradition (Dewey's *Experience and Nature*, James's radical empiricism) as a major thread in the ongoing attempt to overcome the "dehydration" of experience produced by modern physics and post-Kantian philosophy.[@jay2005] Jay's work is the essential scholarly bridge linking Blake's titular concept to the full genealogy of pragmatist and empiricist thought about experience.
+Martin Jay invokes Blake in the opening of *Songs of Experience*. His separate discussions of aesthetic experience and the American pragmatists place Dewey and James within a longer debate over what counts as experience. This history gives the comparison a context [@jay2005, introduction and chs. 4 and 7].
 
-This transactionalism has three crucial consequences:
-
-1. **Perception is active**: To perceive is not to passively register but to selectively attend, guided by interest and expectation. "To observe is to select," as both James and Dewey insisted.
-2. **The environment is not raw data**: What counts as "the environment" for an organism is constituted in part by the organism's capacities and concerns.
-3. **Knowledge is transformative**: Genuine knowing changes both the knower and the known—the situation is "reconstructed" through inquiry.[@dewey1920]
+1. **Perception is active.** James describes attention as selective and guided by interest [@james1890, vol. 1, p. 402]. Dewey describes observation as an active search prompted by a problem [@dewey1910_how, p. 193].
+2. **Organism and environment are studied together.** Dewey's live creature depends on and acts within its surroundings [@dewey1934_lw, pp. 19–20].
+3. **Inquiry changes the situation.** In Dewey's experimental account, directed action helps produce the conditions under which inquiry can settle a question [@dewey1929, ch. 8].
 
 #### Blake's Alternative: The Cleansed Doors
 
-Blake's Doors of Perception passage makes structurally identical claims:
-
-1. **Perception can be cleansed**: The state of contraction is not given by nature but self-imposed. "Man has closed himself up"—the limitation is in the organism's cognitive habits, not in reality.
-2. **Reality is Infinite**: What appears after cleansing is not a different world but the *same* world seen without the contracting filters. The Infinite is already present; it is the doors that are dirty.
-3. **Cleansing is practice**: It requires the active labor of Los (Imagination), not passive waiting. Blake's illuminated printing—where every plate is hand-colored, every text hand-engraved—*embodies* this principle.
+The *Marriage* depicts limits on perception through a person who has shut himself in. Cleansing the doors reveals the infinite in what had appeared finite. The passage gives that transformation a material image through Blake's description of corrosive printing as a way to dissolve apparent surfaces and disclose what lies underneath (plate 14; Erdman 39) [@blake_mhh; @erdman1988]. Relief etching gives this passage a link to Blake's practice of arranging words and images on the same plate [@viscomi1993].
 
 #### *America a Prophecy*: Experience Hoarded and Liberated
 
-Blake's *America a Prophecy* (1793) provides the most direct connection between his epistemology of perception and Dewey's transactionalism.[@blake_america] Boston's Angel articulates the political economy of experience with striking precision:
+Boston's Angel asks who commanded anyone “To keep the gen'rous from experience” (*America*, plate 11, lines 19–23; Erdman 55). He connects that restriction to a society that turns pity into a trade and enriches the ungenerous [@blake_america; @erdman1988]. Read alongside Dewey, the speech gives the conditions of participation a political dimension. The poem asks who can act and who profits when others are held back.
 
-> "Who commanded this? What God? What Angel? / To keep the gen'rous from experience till the ungenerous / Are unrestrain'd performers of the energies of nature; / Till pity is become a trade, and generosity a science / That men get rich by."
-> — *America a Prophecy*, lines 43–47
-
-This is a Deweyan critique *avant la lettre*: experience is not merely a private cognitive event but a shared resource whose distribution is a political question. To "keep the gen'rous from experience" is to enforce the spectator theory at the social level—to deny transactional engagement with the environment to those who would use it generously, while allowing the "ungenerous" (those who exploit experience for private gain) free rein.
-
-The poem's culmination makes the perceptual stakes explicit: the European powers attempt to "shut the five gates of their law−built Heaven," but "the five gates were consum'd, and their bolts and hinges melted" (*America*, lines 147–151). The "five gates" are the senses as imprisoned by Urizen's law—perception reduced to passive registration. Their consumption by Orc's fires is Blake's most powerful image of what Dewey would call the restoration of transactional experience: the barriers between organism and environment destroyed, perception restored to its full, active, participatory character.
+At the close of the poem, the European kings try to shut the gates of their heaven. Blake writes that “the five gates were consum'd, & their bolts and hinges melted” (*America*, plate 16, lines 19–23; Erdman 58) [@blake_america; @erdman1988]. The gates can be read as an image of constrained perception, with their destruction dramatizing the removal of those constraints.
 
 ### Experience as Aesthetic Production: Making the World Visible
 
-In the visualization of the five gates, Urizen's "law-built Heaven" melts in fierce supernatural flames. This is Blake's ultimate image of the transactional destruction of the artificial boundary separating organism from environment. As the "doors of perception" are cleansed by the heat of pragmatic inquiry, human figures emerge from the collapsing architecture of spectator knowledge, realizing Dewey's claim that experience is not what happens *to* us, but what we do *with* the world.
+The illustration in @fig:five_gates interprets the burning gates as a barrier between perceiver and world. The figures emerging from the ruins give the poem's ending a visual counterpart.
 
-![*The Five Gates Consumed.* Urizen's law-built Heaven melts in flames. *America a Prophecy*, lines 147–151; AI-generated illustration.](figures/five_gates_consumed.png){#fig:five_gates}
+![*The Five Gates Consumed.* The gates of the kings' heaven burn in *America a Prophecy* (plate 16, lines 19–23; Erdman 58). AI-generated illustration.](figures/five_gates_consumed.png){#fig:five_gates}
 
-The poem also shows what the *contraction* of experience looks like. When Albion's Angel deploys his plagues against America, the immediate effect is the shutting down of transactional engagement:
+Earlier, Albion's plagues interrupt ordinary occupations. New Yorkers close their books and lock their chests, Boston's mariners drop anchor, the Pennsylvania scribe throws down his pen, and the Virginia builder drops his hammer (*America*, plate 14, lines 28–31; Erdman 56) [@blake_america; @erdman1988]. The passage depicts people losing the means to act. It gives the contrast with Dewey's account of participation a set of concrete images.
 
-> "The citizens of New York close their books and lock their chests;
-> The mariners of Boston drop their anchors and unlade;
-> The scribe of Pennsylvania casts his pen upon the earth;
-> The builder of Virginia throws his hammer down in fear."
-> — *America a Prophecy*, lines 93–96
+James's radical empiricism offers a different comparison. In the preface to *The Meaning of Truth* he argues that connections and disconnections are experienced along with the things they relate [@james1909_meaning, pp. xii–xiii]. Blake's *Auguries of Innocence* opens with an image of the world seen within a small object:
 
-This is Dewey's spectator theory enacted as social catastrophe: books closed, pens cast down, hammers thrown away—every instrument of active engagement with the world abandoned. The citizens, mariners, scribes, and builders are reduced from *agents* to *spectators*, paralyzed by the plagues of authoritarian reason. Blake captures in four lines what Dewey's entire philosophical project was designed to diagnose: the pathology of a culture that replaces doing with receiving, transaction with submission.
+> | To see a World in a Grain of Sand
+> | And a Heaven in a Wild Flower
+>
+> — *Auguries of Innocence*, lines 1–2 (Erdman 490) [@blake_auguries; @erdman1988].
 
-James's **radical empiricism** provides a further bridge. James's claim that "relations between things, conjunctive as well as disjunctive, are just as much matters of direct particular experience as the things themselves" overcomes the atomistic empiricism that Blake attacked.[@james1912] Traditional empiricism (Locke, Hume) reduces experience to discrete sense-data—isolated "atoms" of color, sound, pressure—and then faces the problem of how these atoms are connected. James's radical move is to say that the connections themselves are experienced.
-
-Blake says the same thing, poetically, in *Auguries of Innocence*:
-
-> "To see a World in a Grain of Sand
-> And a Heaven in a Wild Flower,
-> Hold Infinity in the palm of your hand
-> And Eternity in an hour."
-
-This is not mystical hyperbole but a claim about the *structure of experience*: in genuine (cleansed, fourfold) perception, the particular *is* the universal. The grain of sand is not an isolated datum but a node in an infinite web of relations—geological, optical, tactile, metaphorical—all of which are directly experienced by the attentive perceiver. James's radical empiricism and Blake's visionary perception both insist that experience, properly attended to, is richer than any theory about it.
+The quatrain invites the reader to see the particular in a relation to the infinite. James's philosophical claim concerns the relations we experience. Read together, the passages suggest different ways of moving beyond an isolated impression.
 
 ### Art as Experience in Dewey and Blake's Workshop
 
-Dewey's *Art as Experience* (1934) provides the most direct philosophical counterpart to Blake's artistic practice.[@dewey1934]
-
 #### The Continuity of Art and Life
 
-Dewey argued that aesthetic experience is not a separate, elevated realm ("Art" with a capital A, housed in museums) but the *consummation* of ordinary experience—the moment when the organism-environment transaction reaches its fullest, most unified expression. "The function of the fine arts is not to provide an escape from ordinary life. Rather, it is the enhancement of qualities that make ordinary experiences appealing."[@dewey1934]
+Dewey starts *Art as Experience* from continuity between the experience of artworks and ordinary activity. He argues that aesthetic experience develops out of how living creatures act within their surroundings and how those activities acquire form and reach fulfillment [@dewey1934_lw, chs. 1 and 3].
 
-Blake's illuminated printing makes this continuity literal. In conventional publishing, the division of labor is total: the author writes, the typesetter sets, the printer prints, the binder binds. Blake collapsed all these roles: he invented, engraved, printed, and hand-colored each plate himself. The result is an artifact in which artistic conception and physical execution are indistinguishable—text *is* image, meaning *is* material form.
+Blake's relief etching places artistic conception and material execution in close relation. In illuminated books, words and images could be printed from the same etched plate. The printing and finishing varied by copy. The hand-colored impressions in *Songs of Innocence and of Experience*, Copy Y, for example, are one documented outcome of the process. Workshop labor, including Catherine Blake's assistance, contributed to production [@viscomi1993].
 
 #### The Aesthetic as Epistemic
 
-For Dewey, aesthetic experience is not merely pleasurable but *cognitive*: it is the mode of experience in which perception achieves its highest integration. The artist does not merely represent the world but *reorganizes* it—bringing elements into new relations that reveal structure invisible to habitual perception.
+Dewey describes aesthetic perception as an activity of the beholder. In taking in a work, the beholder selects and brings details together from a particular point of view [@dewey1934_lw, ch. 3]. In Blake's illuminated books, the placement of words and images invites a reader to move between reading and looking. That is one way to understand the creative work of perception in the poem and in Dewey's aesthetics.
 
-This is precisely Blake's claim for prophetic vision. The prophetic books are not descriptions of supernatural events but *reorganizations* of perception—attempts to show the reader what the world looks like when the Zoas are integrated, when single vision gives way to fourfold. The experience of reading Blake—struggling with the dense, allusive text while simultaneously engaging the swirling visual imagery—is itself a training in integrated perception.
-
-| Dewey's Aesthetics | Blake's Practice | Shared Principle |
-|-------------------|-----------------|-----------------|
-| Art as consummation of experience | Illuminated printing | Unity of conception and execution |
-| Aesthetic as cognitive | Prophetic vision as perception | Seeing as knowing |
-| Organism-environment transaction | Creator-medium-audience unity | No spectator; all participants |
-| "Continuous interchange" | Text-image integration | Form and content inseparable |
+| Dewey's Aesthetics | Blake's Practice | Point of Comparison |
+|-------------------|-----------------|---------------------|
+| Art develops from ordinary experience | Illuminated printing | Conception and execution meet in a material practice |
+| A beholder actively composes an experience | Prophetic texts invite readers to reconsider familiar images | Perception involves interpretive work |
+| Attention gathers details into a whole | Words and images are arranged on the same plate | Form shapes what a reader or beholder can notice |
 
 ### The Pedagogy of Perception and Learning to See
 
-Both traditions imply a pedagogy—a practice of learning to perceive more fully.
+In *Democracy and Education*, Dewey links learning to doing and undergoing the consequences of an activity. He argues for giving students a genuine problem, the information to develop possible solutions, and an opportunity to test their ideas [@dewey1916, chs. 11–12].
 
-Dewey's educational philosophy, grounded in the pragmatist primacy of practice, insists that students learn by doing: "Education is not preparation for life but is life itself."[@dewey1916] The classroom should be a workshop where students engage in genuine inquiry—encountering real problems, formulating hypotheses, testing them through action, and reflecting on the results.[@dewey1916]
+Blake's *Songs of Innocence and of Experience* invites comparison across the two states named in its title [@blake_songs]. For example, the two poems called “The Chimney Sweeper” present children in the same occupation through different speakers and situations. Both are visible in Copy Y (plates 12 and 37, Metropolitan Museum of Art 17.10.12 and 17.10.37). Reading these versions together makes the collection's shifts of perspective concrete.
 
-Blake's pedagogical vision is wilder but structurally similar. His Songs of Innocence and Experience are educational texts—they train the reader to see the same situations (chimney sweeps, lambs, tygers) through different perceptual frameworks (innocence and experience) and thereby to develop the capacity for twofold, threefold, and ultimately fourfold vision. The *method* is the message: learning to see multiply is learning to think pragmatically.
-
-*America a Prophecy* offers a vivid image of what perceptual liberation looks and feels like—what it means for experience to be *restored* after institutional contraction:
-
-> "The doors of marriage are open, and the Priests, in rustling scales,
-> Rush into reptile coverts, hiding from the fires of Orc....
-> For the Female Spirits of the dead, pining in bonds of religion,
-> Run from their fetters; reddening, and in long-drawn arches sitting,
-> They feel the nerves of youth renew, and desires of ancient times
-> Over their pale limbs, as a vine when the tender grape appears."
-> — *America a Prophecy*, lines 120–127
-
-The "Female Spirits" who run from their fetters are Blake's image of embodied experience reawakened. They "feel the nerves of youth renew"—perception is literally re-embodied, sensation restored. The simile—"as a vine when the tender grape appears"—is organic, developmental, Deweyan: growth is not the imposition of external form but the emergence of capacity from within the organism-environment transaction. This passage is the pedagogical counterpart to the five gates' destruction: not merely the removal of barriers to perception but the positive restoration of the organism's capacity for rich, transactional experience.
+*America a Prophecy* gives the comparison a bodily image. The priests flee from Orc's fires. The spirits, previously bound by religion, escape and “feel the nerves of youth renew” (*America*, plate 15, lines 19–26; Erdman 57) [@blake_america; @erdman1988]. Blake likens the return of desire to a vine when its grapes appear. The image gives liberation a felt quality and complements the destruction of the gates.
 
 ### The Phenomenological and Enactivist Connection
 
-The convergence of Dewey and Blake on experience connects both to the phenomenological tradition. Merleau-Ponty's claim that the body is the "condition of objecthood, not an object itself" parallels both Dewey's transactionalism and Blake's rejection of Cartesian dualism: "Man has no Body distinct from his Soul."
+In the chapter on bodily spatiality and motility, Merleau-Ponty writes that “The body is our general medium for having a world” [@merleau_ponty1962, p. 146]. Blake disputes the division between body and soul in the *Marriage* (plate 4; Erdman 34) [@blake_mhh; @erdman1988]. The juxtaposition puts Blake's challenge to a theological dualism alongside a phenomenological account of embodied experience.
 
-The enactivist tradition (Varela, Thompson, and Rosch)—which holds that cognition is inseparable from sensorimotor engagement—provides yet another crucial bridge. Blake's "Energy is Eternal Delight" and Dewey's emphasis on the active organism both anticipate the enactivist rejection of cognition as internal computation performed on external inputs, directly setting the stage for the "pragmatic turn" in 4E cognitive science that Active Inference formalizes.
+Varela, Thompson, and Rosch describe enaction in terms of perceptually guided action and recurring sensorimotor patterns [@varela1991, p. 173]. This offers a modern comparison with Dewey's active organism. Active Inference addresses perception and action within a particular model [@parr2022]. Here the connection to that framework is an analogy. Blake supplies images of constrained and renewed perception, Dewey examines action and experience, and phenomenology and enactivism address the role of the body in distinct ways.
 
-Dewey's pragmatist body, Blake's visionary body, and Merleau-Ponty's phenomenological body are three descriptions of the same thing: the perceiving-acting organism for whom knowing and doing are one.
+The [next section](#sec:c4) takes up the social conditions of participation through Mead and Blake.
