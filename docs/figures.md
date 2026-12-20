@@ -97,9 +97,9 @@ Manuscript image references such as `figures/…` resolve against `output/` at r
 ### America Final Plate
 
 - **File**: `figures/america_final_plate.png`
-- **Type**: Illuminated manuscript plate
-- **Source**: The tracked plate `assets/america_pages/america_page_41.png`
-- **Content**: The closing image of *America a Prophecy*
+- **Type**: Digital reproduction of an illuminated plate
+- **Source**: [PDF page 41 of the Internet Archive scan](https://archive.org/download/americaprophecy00blakuoft/americaprophecy00blakuoft.pdf#page=41). The matching tracked image is `assets/america_pages/america_page_41.png`.
+- **Content**: The closing verse of *America a Prophecy* beneath an illustration of figures among branches. The text corresponds to Erdman’s Am16.1–24, pp. 57–58.
 - **Used in**: `06_conclusion.md`
 
 ### America Page 07 Cover Source
