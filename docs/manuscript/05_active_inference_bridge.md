@@ -81,7 +81,7 @@ Peirce's four methods of fixing belief correspond to different strategies for mi
 
 : Free Energy Strategies for Fixing Belief: Peirce's four methods mapped onto Active Inference strategies for managing precision and reducing model-evidence divergence. {#tbl:fe_strategies}
 
-Pietarinen and Beni sharpen this mapping further in their "Beyond Bayesian Accuracy" programme, arguing that rationality under the FEP should be assessed not by abstract accuracy metrics (such as KL-divergence from a "true" posterior) but by Peirce's *skill scores*—context-sensitive measures of forecasting success in maintaining organismic viability.[@beni2024] On this reading, free energy minimization is not a pursuit of veridical representation but a pragmatic optimization of *skillful coping*: the agent that minimizes free energy most effectively is not the one with the most "accurate" model, but the one whose model enables the most adaptive action. This is precisely the pragmatist redefinition of truth as "what works"—now given formal mathematical expression.
+Pietarinen and Beni propose using Peirce’s skill score to assess forecasts of rare events [@beni2024, sec. 6.2]. The score compares forecasts with observed outcomes. They bring this account of forecasting skill and abductive inquiry into a pragmatist account of rationality informed by the free energy principle [@beni2024, secs. 6.3 and 7]. The variational objective above concerns inference under a specified generative model. The comparison here concerns how forecasters use and assess predictions in a particular context.
 
 #### 3. Abduction as Active Inference: Hypothesis Testing in the Active Organism
 
@@ -142,9 +142,9 @@ These proposals give us a contemporary vocabulary for exploring how expectations
 
 The convergence we have traced is not merely a retrospective reconstruction; it reflects a living trajectory in contemporary cognitive science. The **pragmatic turn** in philosophy of mind—named and documented by Engel, Friston, and Kragic—marks the shift from representationalist to action-oriented cognitive science, with active inference as its formal backbone.[@engel2016] Gallagher's *Enactivist Interventions* situates active inference and predictive processing as candidates for the mechanistic backdrop to pragmatist theories of perception, action, and social understanding—while cautioning that internalist readings of predictive processing risk betraying the classical pragmatists' emphasis on embodied, situated practice.[@gallagher2017] Clark's foundational review of predictive brains and situated agents provides the computational neuroscience connecting these philosophical traditions to empirical research on neural prediction and active sensing.[@clark2013]
 
-At the frontier of this programme stands Pietarinen's **Synechism 2.0**—a bold extension of Peirce's doctrine of continuity (*synechism*) into bioelectricity, morphogenesis, and emergence under the FEP.[@pietarinen2025] Where Peirce argued that all phenomena are continuous—that mind and matter, self and world, sign and object form an unbroken continuum—Pietarinen and Shumilina propose that the FEP provides the formal apparatus for making this continuity precise: the same variational principles that govern neural inference also govern cellular signaling, developmental morphogenesis, and ecosystem-level coordination. This is synechism given mathematical teeth—and it vindicates Blake's own intuition that "every thing that lives is Holy" not as mystical obscurantism but as a statement about the universal scope of self-organizing, free-energy-minimizing processes.
+In *Synechism 2.0*, Pietarinen and Shumilina revisit Peirce’s doctrine of continuity as a guide for research on agency and development across scales. Their review discusses the free energy principle as one modeling approach [@pietarinen2025, p. 8]. They present synechism as a principle that can guide how researchers frame questions [@pietarinen2025, p. 12]. This chapter reads it alongside Blake’s chorus, “For every thing that lives is Holy” (*The Marriage of Heaven and Hell*, plate 27) [@blake_mhh; @erdman1988, p. 45]. The comparison is literary and concerns continuity across forms of life.
 
-The pragmatist–enactivist–active inference pipeline thus runs from Peirce's Pragmatic Maxim and doubt–belief dynamics, through Dewey's transactional theory of experience, through Merleau-Ponty's phenomenology of perception, through Varela, Thompson, and Rosch's enactivism, to the contemporary FEP—with Blake's visionary epistemology as an independent, parallel articulation of the same deep structure at every stage.
+The pragmatist–enactivist–active inference pipeline thus runs from Peirce's Pragmatic Maxim and doubt–belief dynamics, through Dewey's transactional theory of experience, through Merleau-Ponty's phenomenology of perception, through Varela, Thompson, and Rosch's enactivism, to the contemporary FEP—with Blake’s visionary writing supplying this chapter’s literary comparison.
 
 ### The Enduring Memes: A Triple Convergence of Thought
 
@@ -153,7 +153,7 @@ The "enduring memes" of pragmatism—those transmissible intellectual patterns t
 | Meme | Pragmatist Origin | Blake | Active Inference |
 |---------|----------------|-------|-----------------|
 | "Ideas are tools, not mirrors" | James, Dewey | "My business is to Create" | Generative models as instruments |
-| "Truth is what works" | James | "Proved was once imagined" | Successful free energy minimization |
+| Practical consequences of belief | James | Imagining before proof (*The Marriage of Heaven and Hell*, plate 8) [@blake_mhh; @erdman1988, p. 36] | Forecasting skill as a proposed comparison [@beni2024, sec. 6.2] |
 | "The end of inquiry" | Peirce | Building Jerusalem | Multi-agent convergence |
 | "Learning by doing" | Dewey | Illuminated printing | Perception-action loop |
 | "The cable, not the chain" | Peirce | The Four Zoas' integration | Distributed inference |
