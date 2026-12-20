@@ -21,32 +21,23 @@ where:
 - $q(x)$ is the approximate posterior (the agent's beliefs)
 - $D_{KL}(q(x) \| p(x\mid y,m))$ is the Kullback–Leibler divergence from the approximate posterior $q(x)$ to the model posterior $p(x\mid y,m)$
 
-Free energy minimization is achieved through two complementary processes:
-
-1. **Perception** — updating beliefs $q(x)$ to better match sensory evidence (reducing $D_{KL}$)
-2. **Action** — changing the environment to make sensory evidence match predictions (reducing surprisal)
-
-This dual process is the formal expression of the pragmatist rejection of the spectator theory: the agent does not passively observe but actively intervenes to bring world and model into alignment.
+For fixed observations and a fixed model, updating $q(x)$ to minimize $F$ reduces the divergence from the model posterior. In discrete-state models with planning, policy selection instead favors policies $\pi$ with lower expected free energy $G(\pi)$, evaluated over possible future observations. The model uses $G$ to evaluate policies based on predicted consequences [@ramstead2020, §2.5]. We use the distinction between revising beliefs and choosing interventions to compare Active Inference with the pragmatist rejection of the spectator theory.
 
 #### *America a Prophecy* as a Case Study in Free Energy Dynamics
 
 Blake's *America a Prophecy* (1793) can be read alongside a model of free energy dynamics.[@blake_america] The poem's central conflict—between Orc (revolutionary energy) and Urizen (repressive reason)—provides material for an Active Inference reading:
 
-**Orc as elevated free energy**: Orc embodies the state in which prediction error is high and the agent's model of the world no longer fits the sensory evidence. His "red flames" are the phenomenological experience of surprise—the organism encountering a world that defies its current generative model. The American revolutionaries, animated by Orc's energy, respond not by updating their beliefs to accommodate the old order but by *active inference*: changing the world to match their new model of how it should be.
+**Orc and model revision.** Orc's red flames suggest the disruption that can prompt a revision of settled expectations. The poem provides an analogy for encountering evidence an existing model handles poorly.
 
-**Urizen's "storèd snows" as pathological prior dominance**: In the poem's climax, Urizen descends and pours forth "storèd snows" and opens "his icy magazine" upon the Atlantic (*America*, plate 16, lines 9–10; Erdman 57).[@blake_america][@erdman1988] One model analogue is the condition $\pi_{prior} \gg \pi_{sensory}$—the state in which priors so dominate sensory precision that no prediction error can drive belief updating. Urizen's frozen intervention is the Active Inference analogue of Newton's Sleep: a generative model so rigid that it suppresses all evidence of the Infinite.
+**Urizen and rigid expectations.** Albion's Angel sends out plagues, which recoil before Urizen appears (*America*, plate 14, lines 18–20 and 35; Erdman 56). Urizen later opens his stores of ice and snow (*America*, plate 16, lines 9–10; Erdman 57) [@blake_america; @erdman1988]. This second image suggests a model that gives prior beliefs greater weight than incoming observations.
 
-The plagues' recoiling—"The red fires rag'd! The plagues recoil'd!" (*America*, plate 14, line 35; Erdman 56)[@blake_america][@erdman1988]—represents the failure of this strategy. Rigid priors, when confronted with agents who actively engage with their environment rather than passively submitting, cannot maintain their dominance. The "five gates" of Urizen's law-built Heaven are consumed because active agents generate sufficient free energy to overwhelm the prior constraints.
-
-The dialectic of fire and ice is visualized as the mechanics of Active Inference: Orc (left), wreathed in red flames, embodies high-precision prediction error and model-updating force. He confronts Urizen (right), enthroned amid stored snows, representing overly rigid, dominant priors refusing to learn from sensory data. The plagues recoiling across the Atlantic dramatize the system's struggle to minimize free energy through competing strategies of active inference versus rigid perceptual control.
-
-![*Orc and Urizen — Free Energy Dynamics.* Orc (left), wreathed in crimson flames of prediction error, embodies the revolutionary force of model updating — the agent who actively engages with sensory evidence. Urizen (right), enthroned amid "storèd snows" of rigid prior beliefs, represents pathological prior dominance ($\pi_{prior} \gg \pi_{sensory}$). Between them, fire meets ice: the dialectic of Active Inference enacted as mythological confrontation. *America a Prophecy*, lines 91–137; AI-generated illustration.](figures/orc_urizen_dynamics.png){#fig:orc_urizen}
+![*Orc and Urizen.* An AI-generated illustration contrasting Orc's red flames with Urizen's stores of ice and snow. The juxtaposition illustrates a proposed comparison between model revision and rigid expectations.](figures/orc_urizen_dynamics.png){#fig:orc_urizen}
 
 ### Nine Interpretive Correspondences
 
 Building on the Blake–Active Inference synthesis, we can now place pragmatism as the third vertex of a triangular correspondence:
 
-The triadic synthesis diagram illustrates the three-way conceptual mapping structuring this manuscript. Blake's dynamic, mythological vocabulary (e.g., "Cleansing the Doors of Perception") maps onto Pragmatism's action-oriented epistemology (e.g., "Inquiry as Active Engagement"), which in turn maps onto the formal mathematical constructs of Active Inference (e.g., "Free Energy Minimization"). The synthesis demonstrates structural isomorphism across three registers: prophetic poetry, democratic philosophy, and Bayesian neuroscience.
+The triadic synthesis diagram illustrates the three-way conceptual mapping structuring this manuscript. Blake's dynamic, mythological vocabulary (e.g., "Cleansing the Doors of Perception") maps onto Pragmatism's action-oriented epistemology (e.g., "Inquiry as Active Engagement"), which in turn maps onto the formal mathematical constructs of Active Inference (e.g., "Free Energy Minimization"). The diagram organizes proposed parallels among prophetic poetry, democratic philosophy, and Bayesian neuroscience.
 
 ![*The Triadic Synthesis: Blake × Pragmatism × Active Inference.* Three-way conceptual mapping showing proposed connections across Blake's prophetic vocabulary, the pragmatist tradition of action-oriented epistemology, and the formal mathematics of Active Inference. Six convergence nodes mediate the triangle. Edge annotations detail specific correspondences: Doors $\leftrightarrow$ Transaction, Imagination $\leftrightarrow$ Tools, Inquiry $\leftrightarrow$ Free Energy Minimization, Markov Blanket $\leftrightarrow$ Doors of Perception, among others.](figures/triadic_bridge.png){#fig:triadic_bridge}
 
@@ -56,11 +47,11 @@ The triadic synthesis diagram illustrates the three-way conceptual mapping struc
 | **Vision** | Fourfold Vision | Pluralism and fallibilism (James, Peirce) | Hierarchical depth of generative model |
 | **States** | Newton's Sleep | Dogmatism / Tenacity (Peirce) | Prior dominance: $\pi_{prior} \gg \pi_{sensory}$ |
 | **Imagination** | "Human Existence itself" | Ideas as tools (James, Dewey) | Generative model $p(o, \theta)$ |
-| **Time** | "Eternity in an Hour" | Temporal horizon of inquiry (Peirce) | Deep temporal modeling $\tau_i = \tau_0 \cdot \gamma^i$ |
-| **Space** | "World in a Grain of Sand" | Radical empiricism—relations as experienced (James) | Scale invariance via deep evidence |
-| **Action** | Cleansing the Doors | Method of Science / experimental inquiry (Peirce, Dewey) | Free energy minimization $\arg\min_q F$ |
+| **Time** | "Eternity in an Hour" | Temporal horizon of inquiry (Peirce) | Planning over multiple time horizons |
+| **Space** | "World in a Grain of Sand" | Radical empiricism—relations as experienced (James) | Generative models at multiple scales |
+| **Action** | Cleansing the Doors | Method of Science / experimental inquiry (Peirce, Dewey) | Policy selection using expected free energy $G(\pi)$ |
 | **Collectives** | Building Jerusalem | Community of inquirers (Peirce) / Democracy (Dewey) | Shared generative models / TTOM |
-| **Architecture** | Four Zoas | Six themes of pragmatism (Bernstein) | Factorized model $q(\theta) \approx \prod q(\theta_i)$ |
+| **Architecture** | Four Zoas | Six themes of pragmatism (Bernstein) | Illustrative analogy with factorized inference |
 
 : Triadic Synthesis Atlas: Nine Blake–Pragmatism–Active Inference correspondences. {#tbl:nine_correspondences}
 
@@ -68,16 +59,16 @@ The triadic synthesis diagram illustrates the three-way conceptual mapping struc
 
 #### 1. The Doors as Markov Blanket: The Topography of Perception
 
-The paper compares Blake's "doors of perception" with the Markov blanket because both prompt questions about how a boundary mediates interaction. As the author has argued elsewhere, the Doors of Perception function as the threshold of prediction—the selectively permeable epistemic boundary across which the organism-environment transaction occurs.[@friedman2026] The "cleansing" of these doors corresponds formally to the optimization of this boundary, reducing the friction (prediction error) between the internal generative model and external sensory states.
+The manuscript compares Blake's “doors of perception” with the Markov blanket because both prompt questions about how a boundary mediates interaction [@friedman2026]. In the model, the blanket specifies conditional independence. Revising beliefs in response to observations supplies the analogy for “cleansing” the doors.
 
 #### 2. Inquiry as Free Energy Minimization: The Engine of Belief Updating
 
-Peirce's account of inquiry—the struggle from doubt to settled belief—maps directly onto the Active Inference cycle:[@peirce1877]
+Peirce's account of inquiry—the struggle from doubt to settled belief—offers a way to read the Active Inference cycle:[@peirce1877]
 
-1. **Doubt** = Elevated free energy; the model fails to predict sensory evidence.
-2. **Inquiry** = Free energy minimization via belief updating (perception) and intervention (action).
-3. **Settled belief** = Reduced free energy; the model accounts for available evidence.
-4. **Self-correction** = The model remains fallible; new evidence re-elevates free energy, restarting the cycle.
+1. **Doubt.** Unexpected observations can unsettle a belief.
+2. **Inquiry.** An agent can revise beliefs under current evidence and choose interventions that yield new evidence.
+3. **Settled belief.** A revised account can explain the observations that prompted inquiry.
+4. **Self-correction.** New evidence may reopen inquiry.
 
 Peirce's four methods of fixing belief correspond to different strategies for minimizing free energy:
 
@@ -102,36 +93,34 @@ The deepest structural correspondence between Peirce and active inference lies i
 
 This yields a Peircean reading of free energy minimization: prediction error is the trigger for abduction; the generative model is the space of candidate habits and hypotheses; and free energy minimization is the selection and stabilization of habits that improve skillful coping with the environment.[@beni2021] Beni's work on understanding and explanation within active inference further ties the FEP to Peirce's emphasis on explanatory virtues: model inversion—the process of inferring latent causes from sensory data—is itself a form of Inference to the Best Explanation (IBE), the explanationist norm that Peirce championed under the name "abduction."[@beni2021]
 
-#### 4. The Zoas as Factorized Generative Model: Components of Cognitive Architecture
+#### 4. The Four Zoas as an Analogy for Factorization
 
-The Four Zoas map onto components of the generative model:
+Each Zoa suggests a role found in a generative model or its inference procedure:
 
-| Zoa | Cognitive Faculty | Model Component |
+| Zoa | Cognitive Faculty | Model Analogue |
 |-----|------------------|----------------|
 | **Urizen** | Reason & Law | Likelihood $p(o\mid\theta)$ |
-| **Luvah** | Passion & Love | Precision weighting $\pi{}$ |
+| **Luvah** | Passion & Love | Precision weighting |
 | **Urthona/Los** | Imagination | Prior $p(\theta)$ |
-| **Tharmas** | Instinct & Senses | Sensory states $s$ |
+| **Tharmas** | Instinct & Senses | Sensory observations |
 
-: The Four Zoas as Factorized Generative Model: Blake's psychological architecture formalized as independent optimization streams that must be integrated to achieve genuine fourfold vision. {#tbl:four_zoas}
+: Interpretive correspondences between the Four Zoas and parts of an inference problem. {#tbl:four_zoas}
 
-The Fall of Albion—the fragmentation of the Zoas—is formalized as the transition from integrated variational inference to a **mean-field approximation**:
+A generic mean-field approximation replaces a joint posterior over latent groups $\theta_i$ with a product of variational factors:
 \begin{equation}\label{eq:factorized_model}
-q(\theta) \approx q(\theta_U) \cdot q(\theta_L) \cdot q(\theta_V) \cdot q(\theta_T)
+q(\theta) = \prod_i q_i(\theta_i).
 \end{equation}
-This factorization enables computational tractability but introduces the "coordination problem"—exactly Blake's diagnosis of the fallen state, where reason, passion, imagination, and sensation optimize independently rather than jointly.
-
-**Resurrection** (Building Jerusalem) is the re-establishment of the joint distribution: the Zoas returning to coordinated inference, with precision weighting (Luvah) appropriately balancing the contributions of each faculty.
+In this example, $q$ approximates the posterior and the factorization omits dependencies between the groups. The likelihood, prior, precision weighting, and observations in the table have different mathematical roles and do not define the $\theta_i$. The Fall and the restoration of fourfold vision provide literary images for fragmentation and coordination. No model of either transition is specified here.
 
 #### 5. Mathematical Formulation of the Envelope: Formalizing the Blanket
 
-Blake's "doors of perception" map onto the **Markov blanket**—the statistical boundary partitioning internal states $\mu{}$ from external states $\eta{}$. The blanket $B = \{s, a\}$ consists of sensory states (inputs) and active states (outputs):
+Blake's "doors of perception" map onto the **Markov blanket**—the statistical boundary partitioning internal states $\mu{}$ from external states $\eta{}$. The blanket states $b=(s,a)$ consist of sensory states (inputs) and active states (outputs):
 
 \begin{equation}\label{eq:markov_blanket}
 \eta \perp \mu \mid b: \quad p(\eta, \mu | b) = p(\eta | b) \cdot p(\mu | b)
 \end{equation}
 
-"Cleansing the doors" = optimizing the Markov blanket's capacity for informative exchange between agent and environment. A "dirty" door—Newton's Sleep—is one where the blanket passes impoverished signals (high prior precision suppresses sensory evidence). A "cleansed" door allows the full richness of environmental structure to inform the generative model.
+The blanket describes a conditional-independence structure. Within a model that has such a structure, changes in how an agent weighs prior beliefs and sensory observations can affect belief updating. Blake's imagery gives us a way to discuss attention to evidence without assigning an objective to the boundary itself.
 
 #### 6. The Pragmatic Community as Multi-Agent Active Inference
 
@@ -139,20 +128,15 @@ Peirce's community of inquirers and Dewey's democratic community find their form
 
 - Each agent maintains its own generative model $p_i(o, \theta)$
 - Shared generative models emerge through **Thinking Through Other Minds (TTOM)**—what Veissière, Constant, Ramstead, Friston, and Kirmayer formalize as the variational capacity to model other agents' beliefs and intentions[@veissiere2020]
-- Belief agreement can be represented in a model by $D_{KL}(q_i(\theta) \| q_j(\theta)) \to 0$ as inquiry proceeds
+- When two agents use compatible latent variables, $D_{KL}(q_i(\theta) \| q_j(\theta))$ can describe disagreement between their posteriors. Whether that disagreement decreases depends on how the agents update and share evidence.
 
 Blake's "Building Jerusalem" supplies literary imagery for this model of collective coordination: the construction of shared generative models that enable the community to perceive and act in concert—not through authoritarian imposition (Urizen's method) but through the democratic coordination of diverse faculties and perspectives.
 
-#### 7. Variational Semiotics: Peirce's Signs as Mechanisms of Generative Modeling
+#### 7. Variational Semiotics and Peirce's Signs
 
-Ramstead, Friston, and Hipólito's programme of **variational semiotics** offers a striking formalization of Peirce's sign theory within the active inference framework.[@ramstead2020] Their mapping translates Peirce's semiotic triad into the mathematical components of the generative model:
+Milette-Gagnon and colleagues propose a partial formal interpretation of Peirce's sign categories [@milettegagnon2022, pp. 57–62]. In their account, likelihood mappings can play an iconic role and state transitions can play an indexical role. They also discuss how higher-level models can help explain conventional symbols and propose a role for the generative model in interpreting the relation between a sign and what it signifies.
 
-- **Icons** (signs that resemble their objects) → **A-matrices** (likelihood mappings from hidden states to sensory observations)
-- **Indices** (signs causally connected to their objects) → **B-matrices** (state transition dynamics encoding causal regularities)
-- **Symbols** (signs related to objects by convention) → **Shared higher-order models** (cultural priors that coordinate interpretation across agents)
-- **Interpretants** (the effect of the sign on the interpreter) → **Generative models** themselves (the structured beliefs through which signs acquire meaning)
-
-This variational semiotics programme reveals that Peirce's theory of signs was already, in its deep structure, a theory of generative modeling—a set of claims about how organisms maintain structured probabilistic models of their environment and coordinate those models through shared sign systems. The pragmatist maxim—"consider what effects, that might conceivably have practical bearings, we conceive the object of our conception to have"—becomes, under this formalization, a statement about the counterfactual depth of the generative model: meaning *is* the space of predicted consequences.[@peirce1878]
+These proposals give us a contemporary vocabulary for exploring how expectations shape interpretation. Peirce's pragmatic maxim concerns the conceivable practical effects of a concept [@peirce1878]. Its comparison with model predictions is an interpretation developed here.
 
 ### From Enactivism to Pragmatic Active Inference: Grounding the Models
 
@@ -176,4 +160,4 @@ The "enduring memes" of pragmatism—those transmissible intellectual patterns t
 | "No God's-eye view" | Rorty | "I will not Reason & Compare" | No model transcends its blanket |
 | "Democracy as a way of life" | Dewey | Universal Brotherhood of Eden | Shared generative models |
 
-: The Enduring Memes: A Triple Convergence aligning Blake's poetic figures, Pragmatist theories of action, and Active Inference formalisms across six core dimensions of inquiry. {#tbl:enduring_memes}
+: The Enduring Memes: A Triple Convergence aligning Blake's poetic figures, Pragmatist theories of action, and Active Inference formalisms across seven themes of inquiry. {#tbl:enduring_memes}
