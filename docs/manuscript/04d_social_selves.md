@@ -1,9 +1,9 @@
 ## Convergence 4: Social Selves and Collectives—Mead's Generalized Other and Blake's Albion, and the Thirteen Angels Who Descend {#sec:c4}
 
 > "It is by means of reflexiveness—the turning back of the experience of the individual upon himself—that the whole social process is thus brought into the experience of the individuals involved in it."
-> — George Herbert Mead, *Mind, Self and Society*, p. 134[@mead1934]
+> — George Herbert Mead, *Mind, Self and Society* [@mead1934, p. 134]
 
-Boston’s Angel casts aside his robe and scepter in sight of Albion’s Guardian. The thirteen Angels follow him and descend to America (Am12.1–7; Erdman 55) [@blake_america; @erdman1988].
+Boston’s Angel casts aside his robe and scepter in sight of Albion’s Guardian. The thirteen Angels follow him and descend to America (Am11.15–27 and Am12.1–7; Erdman 55) [@blake_america; @erdman1988].
 
 ### The Social Constitution of the Self in Philosophy
 
@@ -20,16 +20,16 @@ The exchange between the I and the me enters Mead’s account of selfhood. The *
 
 #### Blake's Albion: The Universal Man
 
-Blake's mythology presents a strikingly parallel architecture. **Albion** is the "Universal Man"—not a single individual but the collective human identity that encompasses all persons. Albion's four Zoas are simultaneously faculties within each individual and social roles within the collective body:
+This essay reads **Albion** as a figure for humanity as a whole. The table proposes ways to compare the Zoas with individual capacities and their expression in social life.
 
-| Component | Individual Level | Social Level |
+| Zoa | Individual capacity in this reading | Social comparison |
 |-----------|-----------------|-------------|
 | **Urizen** | Personal reason | Scientific institutions, law |
 | **Luvah** | Personal passion | Religious and artistic communities |
 | **Urthona/Los** | Personal imagination | Prophetic and creative traditions |
 | **Tharmas** | Personal sensation | Material labor, the body politic |
 
-The "Fall of Albion" is simultaneously a psychological fragmentation (the Zoas losing coordination within the individual) and a *social* fragmentation (the breakdown of communal life into isolated, competing institutions). Conversely, "Building Jerusalem" is both personal reintegration and social reconstruction.
+In this reading, Albion’s fall gives personal and social fragmentation a shared image. Building Jerusalem offers a corresponding image of individual reintegration and communal rebuilding.
 
 #### The Convergence in *America a Prophecy*
 
@@ -49,13 +49,13 @@ The [Mead–Blake comparison](#tbl:mead_blake) summarizes these proposed paralle
 
 ![*The Angels Descend.* The Thirteen Angels descend to join Washington, Paine, and Warren. *America a Prophecy*, Am12.1–7, Erdman 55; AI-generated illustration.](figures/angels_descend.png){#fig:angels_descend}
 
-: The Mead-Blake Shared Structure {#tbl:mead_blake}
+: The chapter’s proposed comparisons between Mead and Blake. {#tbl:mead_blake}
 
-| Mead | Blake | Shared Structure |
+| Mead | Blake | Point of comparison |
 |------|-------|-----------------|
-| Self constituted through Others | Self as aspect of Albion | No pre-social self |
+| Self constituted through others | Individual life read in relation to Albion | Selfhood understood through relationships |
 | "Generalized other" | The collective Zoas | Internalized community |
-| "I" / "me" dialectic | Los (creative response) / Spectre (internalized roles) | Creativity within structure |
+| "I" / "me" dialectic | Los puts his Spectre to work building Golgonooza (J10.14–19; Erdman 153) [@blake_jerusalem; @erdman1988] | Creative responses to constraints |
 | Symbolic interactionism | Prophetic communication | Meaning as social practice |
 | Novel "I" response | Angels rending robes | Spontaneous creative rupture |
 | New "me" formation | Standing with Washington | Reconstituted solidarity |
@@ -76,9 +76,9 @@ Dewey describes democracy as a personal way of life in his 1939 essay [*Creative
 
 #### Blake's Jerusalem
 
-In this essay’s reading of Blake’s *Jerusalem*, the restoration of Albion gives poetic form to the work of rebuilding a community. It is the basis for comparing Blake’s imagery with Dewey’s account of shared experience.
+In this essay’s reading of Blake’s *Jerusalem*, the restoration of Albion gives poetic form to the work of rebuilding a community (J96.35–43; Erdman 256) [@blake_jerusalem; @erdman1988]. It is the basis for comparing Blake’s imagery with Dewey’s account of shared experience.
 
-Los’s work at the furnace gives that rebuilding a material image. The parallel with pragmatist inquiry concerns how a group can change the circumstances in which it acts.
+Los’s work at the furnace gives that rebuilding a material image (J9.33–35; Erdman 152) [@blake_jerusalem; @erdman1988]. The parallel with pragmatist inquiry concerns how a group can change the circumstances in which it acts.
 
 ### Addams, West, and Blake's Prophetic Social Praxis
 
@@ -90,12 +90,12 @@ The comparison with building Jerusalem is this essay’s. Both settings let us a
 
 #### Cornel West: Prophetic Pragmatism
 
-West's **prophetic pragmatism** — "tragic action with revolutionary intent, usually reformist consequences, and always visionary outlook" — draws together the threads of pragmatist social philosophy, African-American political thought, and Christian prophecy.[@west1989; @west1993]
+West describes the practice of **prophetic pragmatism** as "tragic action with revolutionary intent, usually reformist consequences, and always visionary outlook" [@west1989, p. 229]. His account draws together pragmatist social philosophy, African-American political thought, and Christian prophecy [@west1989; @west1993].
 
 The comparison with Blake concerns themes that recur in the two authors’ work.
 
-1. **Refuse the separation of philosophy from politics**: Blake's prophecies are always simultaneously about perception and about power; West's pragmatism is always tied to social justice.
-2. **Draw on religious vocabulary for secular ends**: Blake's "Jerusalem" and West's "prophetic" are not otherworldly but transformative—visions of what communal life *could become*.
+1. **Connect thought with political life.** The comparison puts West’s concern for social justice alongside Blake’s images of people acting together in *America*.
+2. **Use prophetic language to imagine changes in shared life.** The chapter compares Blake’s image of Jerusalem with West’s account of prophetic practice.
 3. **Attend to people excluded from institutional life.** West foregrounds questions of race, class, and gender. Blake gives the female spirits a scene of release in *America* (Am15.23–26; Erdman 57) [@blake_america; @erdman1988].
 
 #### Du Bois, Locke, and the Pragmatism of the Marginalized
