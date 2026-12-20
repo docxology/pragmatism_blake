@@ -64,11 +64,15 @@ Manuscript image references such as `figures/…` resolve against `output/` at r
 
 ### Shaking Mental Chains
 
-- **File**: `figures/shaking_mental_chains.png`
-- **Type**: AI-generated illustration
-- **Source**: *America a Prophecy*, revolutionary imagery
-- **Content**: Liberation from mental bondage — Orc shattering his chains
-- **Used in**: `04a_convergence_inquiry.md`
+- **File**: [`figures/shaking_mental_chains.png`](../figures/shaking_mental_chains.png)
+- **Type**: AI-generated project illustration
+- **Textual reference**: William Blake, [*America a Prophecy*](https://blake.lib.asu.edu/html/america_a_prophecy.html), Am13.1–5, Erdman p. 56.
+- **Content**: The golden chains visualize the poem’s image of the governors shaking their mental chains and fleeing to the sea. The golden chains are an artistic addition.
+- **Archive**: The same PNG appears in the [v1 and v2 deposit archives](rendering.md#publication-versions) as both a source figure and a render asset.
+- **License**: The [repository license](../LICENSE) applies CC BY 4.0 to project-authored figures.
+- **Used in**: [Active inquiry](manuscript/04a_convergence_inquiry.md)
+
+The project records identify the illustration as AI-generated. Its generator, prompt, and input materials are undocumented.
 
 ### Five Gates Consumed
 
