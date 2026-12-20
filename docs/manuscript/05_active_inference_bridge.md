@@ -132,11 +132,11 @@ These proposals give us a contemporary vocabulary for exploring how expectations
 
 ### From Enactivism to Pragmatic Active Inference: Grounding the Models
 
-The convergence we have traced is not merely a retrospective reconstruction; it reflects a living trajectory in contemporary cognitive science. The **pragmatic turn** in philosophy of mind—named and documented by Engel, Friston, and Kragic—marks the shift from representationalist to action-oriented cognitive science, with active inference as its formal backbone.[@engel2016] Gallagher's *Enactivist Interventions* situates active inference and predictive processing as candidates for the mechanistic backdrop to pragmatist theories of perception, action, and social understanding—while cautioning that internalist readings of predictive processing risk betraying the classical pragmatists' emphasis on embodied, situated practice.[@gallagher2017] Clark's foundational review of predictive brains and situated agents provides the computational neuroscience connecting these philosophical traditions to empirical research on neural prediction and active sensing.[@clark2013]
+In the introduction to their collection on the pragmatic turn, Engel, Friston, and Kragic describe a shift toward action-oriented accounts of cognition [@engel2016, introduction]. Gallagher examines predictive-coding accounts of perception and develops an enactivist alternative [@gallagher2017, ch. 6]. Clark’s review proposes an account that relates prediction to both perception and action [@clark2013, p. 181].
 
 In *Synechism 2.0*, Pietarinen and Shumilina revisit Peirce’s doctrine of continuity as a guide for research on agency and development across scales. Their review discusses the free energy principle as one modeling approach [@pietarinen2025, p. 8]. They present synechism as a principle that can guide how researchers frame questions [@pietarinen2025, p. 12]. This chapter reads it alongside Blake’s chorus, “For every thing that lives is Holy” (*The Marriage of Heaven and Hell*, plate 27) [@blake_mhh; @erdman1988, p. 45]. The comparison is literary and concerns continuity across forms of life.
 
-The pragmatist–enactivist–active inference pipeline thus runs from Peirce's Pragmatic Maxim and doubt–belief dynamics, through Dewey's transactional theory of experience, through Merleau-Ponty's phenomenology of perception, through Varela, Thompson, and Rosch's enactivism, to the contemporary FEP—with Blake’s visionary writing supplying this chapter’s literary comparison.
+This chapter compares Peirce’s inquiry and Dewey’s account of experience with selected contemporary models of perception and action. Blake’s poetry supplies the literary comparison.
 
 ### The Enduring Memes: A Triple Convergence of Thought
 
