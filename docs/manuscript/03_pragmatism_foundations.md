@@ -183,10 +183,10 @@ The following themes organize this manuscript’s reading of pragmatism, informe
 | Era | Selected Figures | Central Concerns |
 |------|------------------|------------------|
 | **Classical First Generation (1870s–1910)** | Peirce, James, Wright | Inquiry, practical meaning, and evolutionary explanation [@peirce1877; @james1907; @wright1877] |
-| **Classical Second Generation (1900s–1940s)** | Dewey, Mead, Addams, Du Bois, Locke | Education, social selves, social ethics, and race [@dewey1916; @mead1934; @addams1902; @dubois1903; @locke1925] |
+| **Classical Second Generation (1900s–1940s)** | Dewey, Mead, Addams, Du Bois, Locke | Education, social selves, social ethics, and race [@dewey1916; @mead1934; @addams1902; @dubois1903; @locke1925, pp. 15–16] |
 | **Transitional (1930s–1970s)** | C. I. Lewis, Quine | The pragmatic a priori, knowledge, and confirmation [@lewis1929; @quine1951] |
 | **Neopragmatism (1970s–2000)** | Rorty, Putnam, Brandom, Habermas | Representation, fact and value, inferentialism, and language [@rorty1979; @putnam2002; @brandom1994; @habermas1998] |
-| **New Pragmatism (1990s–present)** | Haack, Misak, West, Sullivan | Inquiry, truth, democratic criticism, and embodied habits [@haack1993; @misak2013; @west1993; @sullivan2001] |
+| **New Pragmatism (1990s–present)** | Haack, Misak, West, Sullivan | Inquiry, truth, democratic criticism, and embodied habits [@haack1993; @misak2013; @west1993; @sullivan2001, ch. 5] |
 
 : Five overlapping periods and selected works in American pragmatism and its later reception. {#tbl:genealogy_pragmatism}
 
