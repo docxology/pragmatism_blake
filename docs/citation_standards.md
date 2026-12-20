@@ -1,105 +1,72 @@
-# Citation Standards
+# Citation standards
 
-## Blake Primary Texts
-
-All Blake quotations must cite the **Erdman edition** with both plate number and page number:
-
-```markdown
-"If the doors of perception were cleansed..." 
-(*Marriage*, Plate 14; Erdman 39).[@blake_mhh][@erdman1988]
-```
-
-**Format**: `(Plate N; Erdman P)` followed by `[@blake_xxx][@erdman1988]`
-
-### Specific Works
-
-| Work | BibTeX Key | Example |
-|------|-----------|---------|
-| *America a Prophecy* | `blake_america` | `(Plate 9; Erdman 53)[@blake_america][@erdman1988]` |
-| *Marriage of Heaven and Hell* | `blake_mhh` | `(*Marriage*, Plate 14; Erdman 39)[@blake_mhh][@erdman1988]` |
-| *Songs of Innocence and of Experience* | `blake_songs` | `(*Songs*; Erdman 7)[@blake_songs][@erdman1988]` |
-| *Visions of the Daughters of Albion* | `blake_visions` | `(Plate 3; Erdman 48)[@blake_visions][@erdman1988]` |
-| *Jerusalem* | — | `(*Jerusalem*, Plate 10; Erdman 153)[@erdman1988]` |
-| Letters | — | `(letter to Butts, 22 Nov 1802; Erdman 722)[@erdman1988]` |
-| Annotations | — | `(annotations to Reynolds; Erdman 648)[@erdman1988]` |
-
-### Why Dual Citations?
-
-The `[@blake_america]` key identifies the *work*; the `[@erdman1988]` key identifies the *edition*. Both are needed because:
-
-1. Line/plate numbering varies between editions
-2. Readers need to know which textual authority is being cited
-3. The Erdman edition is the only MLA-approved critical edition
-
----
-
-## Pragmatist Sources
-
-Pragmatist citations follow standard author-date convention via BibTeX:
+Use Pandoc citations in the authored Markdown under [`manuscript/`](manuscript/README.md).
+Every cited key must exist in [`references.bib`](manuscript/references.bib).
+Put a page, chapter, or other locator after the key in its citation group.
+Use semicolons to separate references within a group.
 
 ```markdown
-Peirce's "Method of Science" for fixing belief[@peirce1877]
+William James introduces the formulation in Lecture II [@james1907, p. 76].
+For the subsequent discussion, see [@dewey1929, ch. 8; @dewey1938, pp. 104–105].
 ```
 
-No special formatting required beyond the `[@key]` pandoc-citeproc notation.
+For quotations, check the wording and locator against the edition identified by
+the key. A paraphrase should still give readers a way to find the relevant
+passage. Use separate keys when citing different works or editions by the
+same author.
 
----
+## Blake primary texts
 
-## Active Inference Sources
+Cite the work and the Erdman edition together when both keys are available.
+Put plate and line identifiers in the text or attribution and the edition's
+page number either in the attribution or with the edition key in the citation.
+When the bibliography contains only the edition key, identify the work in the text.
 
 ```markdown
-the Free Energy Principle (Friston, 2006; 2010)[@friston2006][@friston2010]
-Parr, Pezzulo, and Friston's *Active Inference* (2022)[@parr2022]
+— William Blake, *The Marriage of Heaven and Hell* (plate 14)
+  [@blake_mhh; @erdman1988, p. 39].
+
+— William Blake, *America a Prophecy*, Am14.34–35
+  [@blake_america; @erdman1988, p. 56].
+
+— William Blake, *Jerusalem*, J10.20–21 (Erdman 153)
+  [@blake_jerusalem; @erdman1988].
 ```
 
----
+Use [the *America a Prophecy* transcription](manuscript/07_america_prophecy_text.md)
+as a separate witness. This supplement names its Blackmask source. When
+quoting Erdman, verify the spelling and punctuation in the Erdman edition. A work key
+identifies the text. The edition key identifies the pagination and the witness
+used for the quotation.
 
-## Secondary Scholarship
+## Pragmatist sources and secondary scholarship
 
-For extended engagement with a scholar's argument, name the author and work in text before the citation:
+Name the author and work in the prose when discussing an argument at length.
+Use locators for the particular passage or argument under discussion. Where a
+work has a customary reference system, include it alongside the edition used
+where relevant.
 
 ```markdown
-David V. Erdman's *Blake: Prophet Against Empire* (1954; 3rd rev. ed. 1977) 
-established that Blake was...[@erdman1954]
+Peirce discusses the method of science in “The Fixation of Belief”
+[@peirce1877, § V, CP 5.384].
 ```
 
-For brief references, use inline citation only:
+When comparing Blake's work with a pragmatist or Active Inference text, cite
+each source for its own claim and identify the comparison as the manuscript's
+interpretation. Use the [model chapter](manuscript/05_active_inference_bridge.md)
+for the manuscript's modeling definitions.
 
-```markdown
-...as Thompson demonstrated.[@thompson1993]
-```
+## Manuscript cross-references
 
----
-
-## Cross-References
-
-### Figures
-
-```markdown
-See @fig:correspondence_heatmap.
-![Caption](figures/correspondence_heatmap.png){#fig:correspondence_heatmap}
-```
-
-### Tables
-
-```markdown
-See @tbl:fourfold_vision.
-: Caption text. {#tbl:fourfold_vision}
-```
-
-### Sections
+Use the authored label when referring to a section, figure, or table.
 
 ```markdown
 See [Section 2](#sec:blake).
-# Heading {#sec:blake}
+See @fig:correspondence_heatmap.
+See @tbl:fourfold_vision.
 ```
 
----
-
-## Common Errors to Avoid
-
-1. **Missing Erdman page number**: Every Blake quotation needs `(Erdman N)`
-2. **Wrong plate number**: Verify against `assets/america_blake_plaintext.md` and Erdman edition
-3. **Orphaned citation key**: Every `[@key]` must have a matching entry in `references.bib`
-4. **Duplicate text**: Check that quotes are not accidentally repeated across sections
-5. **Misattributed source**: Verify that the citation key matches the *actual source* of the claim, not just a related work
+The [rendering guide](rendering.md) describes how to build the manuscript.
+Check the combined PDF and the relevant section HTML for resolved citations
+and links. Chapter links should point to the destination page and fragment
+in the finished HTML.

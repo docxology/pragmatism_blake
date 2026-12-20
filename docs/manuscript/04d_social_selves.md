@@ -66,7 +66,7 @@ The convergence between Blake's social vision and pragmatism deepens when we con
 
 #### Peirce's Community of Inquiry
 
-Peirce grounded the very concept of objective truth in the social practices of the community: "The opinion which is fated to be ultimately agreed to by all who investigate, is what we mean by the truth, and the object represented in this opinion is the real."[@peirce1878] For Peirce, truth is never the private property of an isolated Cartesian intellect; it is a profound social achievement—the convergent, asymptotic limit reached by an indefinitely extended community subjecting every hypothesis to rigorous, public, experimental criticism.
+Peirce grounded the very concept of objective truth in the social practices of the community: "The opinion which is fated to be ultimately agreed to by all who investigate, is what we mean by the truth, and the object represented in this opinion is the real." [@peirce1878, p. 300] For Peirce, truth is never the private property of an isolated Cartesian intellect; it is a profound social achievement—the convergent, asymptotic limit reached by an indefinitely extended community subjecting every hypothesis to rigorous, public, experimental criticism.
 
 Blake depicts the Americans gathering amid the fire (Am14.32–35; Erdman 56) [@blake_america; @erdman1988]. Their gathering gives this chapter an image of collective action alongside Peirce’s argument about a community of inquiry.
 

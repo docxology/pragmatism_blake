@@ -22,6 +22,10 @@ prepared section tree and handles page breaks, Pandoc cross-references,
 bibliography processing, and XeLaTeX. The combined build can take several
 minutes because XeLaTeX processes the full-resolution plates on multiple passes.
 
+Follow the [citation standards](citation_standards.md) when adding locators
+and cross-references. Review both the combined PDF and the section HTML
+after the render completes.
+
 The native analysis outputs identify the matrix values as author estimates and
 the geometry values as a transcription of a cited table. Figure records give a
 source location and alternative text for each manuscript image.
