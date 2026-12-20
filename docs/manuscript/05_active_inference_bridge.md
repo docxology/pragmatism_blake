@@ -14,11 +14,17 @@ For observations $y$ and a specified generative model $m$, variational **free en
 \begin{equation}\label{eq:free_energy}
 F = -\ln p(y|m) + D_{KL}(q(x) \| p(x|y,m))
 \end{equation}
-where:
+The examples use the following notation.
 
-- $p(y|m)$ is the marginal likelihood (model evidence)
-- $q(x)$ is the approximate posterior (the agent's beliefs)
-- $D_{KL}(q(x) \| p(x\mid y,m))$ is the Kullback–Leibler divergence from the approximate posterior $q(x)$ to the model posterior $p(x\mid y,m)$
+| Notation | Meaning |
+|---|---|
+| $m$, $x$, $y$ | Specified generative model, latent state, and observed data in the free-energy identity |
+| $p(y\mid m)$, $p(x\mid y,m)$ | Marginal likelihood of the observations and the model posterior over the latent state |
+| $q(x)$, $D_{KL}$, $F$ | Approximate posterior, directional divergence, and variational free energy |
+| $\pi$, $G(\pi)$ | Candidate sequence of actions over future time steps and its expected free energy in a discrete-state planning model [@ramstead2020, §2.5, fig. 3] |
+| $o$, $\theta$, $q_i(\theta_i)$ | Observations and latent variables in the later examples, with $i$ indexing a latent group in the factorization |
+| $b=(s,a)$, $\mu$, $\eta$ | Blanket composed of sensory and active states, with internal and external states denoted by $\mu$ and $\eta$ [@parr2022, p. 43, box 3.1] |
+| $q_j^{\mathrm{agent}}(\theta)$ | Posterior for agent $j$ in the separate example of comparing agents' beliefs |
 
 For fixed observations and a fixed model, updating $q(x)$ to minimize $F$ reduces the divergence from the model posterior. In discrete-state models with planning, policy selection instead favors policies $\pi$ with lower expected free energy $G(\pi)$, evaluated over possible future observations. The model uses $G$ to evaluate policies based on predicted consequences [@ramstead2020, §2.5]. We use the distinction between revising beliefs and choosing interventions to compare Active Inference with the pragmatist rejection of the spectator theory.
 
@@ -120,7 +126,7 @@ The blanket describes a conditional-independence structure. Within a model that 
 
 Veissière and colleagues use *thinking through other minds* for the process of inferring what others expect and how to behave in a social setting. Their account emphasizes the expectations people encounter through shared practices [@veissiere2020, abstract]. The chapter compares this proposal with Peirce’s community of inquirers and Dewey’s account of democratic participation. The comparison concerns how a social setting shapes inquiry.
 
-In an illustrative model with compatible latent variables, $D_{KL}(q_i(\theta) \| q_j(\theta))$ measures a directional discrepancy between two posteriors. Whether that discrepancy decreases depends on the updating and information sharing in the model.
+In an illustrative model with compatible latent variables, $D_{KL}(q_j^{\mathrm{agent}}(\theta) \| q_k^{\mathrm{agent}}(\theta))$ measures a directional discrepancy between the posteriors of agents $j$ and $k$. Whether that discrepancy decreases depends on the updating and information sharing in the model.
 
 The chapter reads Blake’s building of Jerusalem as an image of shared work. The image raises a question about how people can coordinate while bringing different capacities and perspectives to a task.
 
@@ -132,7 +138,7 @@ These proposals give us a contemporary vocabulary for exploring how expectations
 
 ### From Enactivism to Pragmatic Active Inference: Grounding the Models
 
-In the introduction to their collection on the pragmatic turn, Engel, Friston, and Kragic describe a shift toward action-oriented accounts of cognition [@engel2016, introduction]. Gallagher examines predictive-coding accounts of perception and develops an enactivist alternative [@gallagher2017, ch. 6]. Clark’s review proposes an account that relates prediction to both perception and action [@clark2013, p. 181].
+In the introduction to their collection on the pragmatic turn, Engel, Friston, and Kragic describe a shift toward action-oriented accounts of cognition [@engel2016, p. 2]. Gallagher examines predictive-coding accounts of perception and develops an enactivist alternative [@gallagher2017, ch. 6]. Clark’s review proposes an account that relates prediction to both perception and action [@clark2013, p. 181].
 
 In *Synechism 2.0*, Pietarinen and Shumilina revisit Peirce’s doctrine of continuity as a guide for research on agency and development across scales. Their review discusses the free energy principle as one modeling approach [@pietarinen2025, p. 8]. They present synechism as a principle that can guide how researchers frame questions [@pietarinen2025, p. 12]. This chapter reads it alongside Blake’s chorus, “For every thing that lives is Holy” (*The Marriage of Heaven and Hell*, plate 27) [@blake_mhh; @erdman1988, p. 45]. The comparison is literary and concerns continuity across forms of life.
 
