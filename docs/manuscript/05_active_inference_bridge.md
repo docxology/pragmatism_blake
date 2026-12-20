@@ -20,7 +20,7 @@ The examples use the following notation.
 |---|---|
 | $m$, $x$, $y$ | Specified generative model, latent state, and observed data in the free-energy identity |
 | $p(y\mid m)$, $p(x\mid y,m)$ | Marginal likelihood of the observations and the model posterior over the latent state |
-| $q(x)$, $D_{KL}$, $F$ | Approximate posterior, directional divergence, and variational free energy |
+| $q(x)$, $D_{KL}$, $F$ | Approximate posterior, directional Kullback–Leibler divergence, and variational free energy |
 | $\pi$, $G(\pi)$ | Candidate sequence of actions over future time steps and its expected free energy in a discrete-state planning model [@ramstead2020, §2.5, fig. 3] |
 | $o$, $\theta$, $q_i(\theta_i)$ | Observations and latent variables in the later examples, with $i$ indexing a latent group in the factorization |
 | $b=(s,a)$, $\mu$, $\eta$ | Blanket composed of sensory and active states, with internal and external states denoted by $\mu$ and $\eta$ [@parr2022, p. 43, box 3.1] |
