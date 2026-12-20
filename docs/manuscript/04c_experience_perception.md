@@ -16,7 +16,7 @@ In *Experience and Nature*, Dewey describes experience through “what men do an
 
 Martin Jay invokes Blake in the opening of *Songs of Experience*. His separate discussions of aesthetic experience and the American pragmatists place Dewey and James within a longer debate over what counts as experience. This history gives the comparison a context [@jay2005, introduction and chs. 4 and 7].
 
-1. **Perception is active.** James describes attention as selective and guided by interest [@james1890, vol. 1, p. 402]. Dewey describes observation as directed by a question [@dewey1910, p. 193].
+1. **Perception is active.** James describes attention as selective and guided by interest [@james1890, vol. 1, p. 402]. Dewey describes observation as an active search prompted by a problem [@dewey1910_how, p. 193].
 2. **Organism and environment are studied together.** Dewey's live creature depends on and acts within its surroundings [@dewey1934_lw, pp. 19–20].
 3. **Inquiry changes the situation.** In Dewey's experimental account, directed action helps produce the conditions under which inquiry can settle a question [@dewey1929, ch. 8].
 
