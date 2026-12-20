@@ -32,7 +32,21 @@ source location and alternative text for each manuscript image.
 
 The pinned renderer builds the PDF title page from the [publication settings](manuscript/config.yaml). Keep `paper.subtitle` in plain text. `paper.cover.image` names the tracked illuminated title plate, and `paper.cover.alt` describes the image.
 
-The source-built PDF prints `publication.doi` (`10.5281/zenodo.18807971`). The March 12, 2026 deposit is registered as `10.5281/zenodo.18984939`, which [CITATION.cff](../CITATION.cff) lists as the published version. The archived PDF also prints `10.5281/zenodo.18807971` on its title page.
+## Publication versions
+
+| Zenodo record | Deposit date | DOI |
+| --- | --- | --- |
+| First archived version (v1) | March 5, 2026 | [10.5281/zenodo.18807971](https://doi.org/10.5281/zenodo.18807971) |
+| March 12 archived version (v2) | March 12, 2026 | [10.5281/zenodo.18984939](https://doi.org/10.5281/zenodo.18984939) |
+| Concept record for all versions | | [10.5281/zenodo.18807970](https://doi.org/10.5281/zenodo.18807970) |
+
+Cite the version-specific record for the deposit you used. [CITATION.cff](../CITATION.cff)
+points to v2. Use the concept DOI when referring to the publication across versions.
+
+Both deposited PDFs print the v1 DOI on their title pages, including the PDF
+in the March 12 deposit. A fresh source build also prints the v1 DOI from
+`publication.doi`. With `paper.date` empty, the pinned build uses the XeLaTeX
+date fallback. Use the deposit date in the table when citing an archived version.
 
 ## Troubleshooting
 
