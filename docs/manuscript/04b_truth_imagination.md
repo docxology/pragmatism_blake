@@ -1,79 +1,82 @@
 ## Convergence 2: Truth as Living Process—Jamesian Verification and Blakean Consequence {#sec:c2}
 
-> "The true is the name of whatever proves itself to be good in the way of belief, and good, too, for definite assignable reasons."
-> — William James, *Pragmatism* [1907: 42][@james1907]
+> "The true is the name of whatever proves itself to be good in the way of belief, and good, too, for definite, assignable reasons."
+> — William James, *Pragmatism*, Lecture II [@james1907, p. 76]
 
-> "What is now proved was once only imagined."
-> — William Blake, *The Marriage of Heaven and Hell*, Plate 8 [Erdman 36][@blake_mhh; @erdman1988]
+> "What is now proved was once, only imagin'd."
+> — William Blake, *The Marriage of Heaven and Hell*, plate 8 [@blake_mhh; @erdman1988, p. 36]
 
 ### The Scandal of Pragmatic Truth in Philosophy
 
-### Truth "Happens" to an Idea: The Cash-Value of Generative Modeling
+James's account of truth drew objections from Bertrand Russell and G. E. Moore. Russell distinguishes the usefulness of believing a proposition from the facts the proposition asserts, and a criterion for recognizing truth from a definition of truth [@russell1910essays, pp. 136–144]. Moore separates the proposed connections between truth, verification, and usefulness. His counterexamples challenge the claim that every true idea can be verified [@moore1922studies, pp. 97–103].
 
-James's pragmatic theory of truth—that truth is not correspondence to a fixed reality but something that *happens* to an idea in the course of experience—scandalized his contemporaries. Russell accused James of making truth subjective; Moore charged him with confusing truth and verification. Yet a century later, the pragmatic theory of truth has proven remarkably durable, and its structural kinship with Blake's epistemology illuminates both traditions.
+### Truth "Happens" to an Idea {#truth-happens-to-an-idea-the-cash-value-of-generative-modeling}
+
+In Lecture VI of *Pragmatism*, James begins with the idea that truth consists in agreement with reality and asks what that agreement involves. He describes verification as a process through which an idea becomes true in experience [@james1907, lecture VI].
 
 ### Blake's Pragmatic Reversal: "What is now proved was once, only imagin'd"
 
-Blake's Proverb of Hell—"What is now proved was once only imagined"—is, in compressed form, a pragmatic theory of truth. Unpack its logic:
+Blake's proverb distinguishes what is imagined from what is later proved [@erdman1988, p. 36]. The essay reads that sequence alongside pragmatist accounts of inquiry:
 
-1. **Truth has a temporal structure**: What is "now proved" was not always proved. Truth is achieved, not given.
-2. **Imagination precedes verification**: The creative hypothesis (the imagined) must exist *before* it can be tested and established as fact.
-3. **The boundary between imagination and truth is permeable**: Today's wildest speculation may become tomorrow's established knowledge.
+1. **Proof takes time.** A possibility can be entertained before there is evidence for it.
+2. **Imagination precedes testing.** Inquiry begins with a possibility that can guide further investigation.
+3. **Testing can change the status of a conjecture.** Something once imagined may later have evidence in its favor.
 
-This is remarkably close to Peirce's theory of **abduction** as the source of all explanatory content in science, and to James's insistence that truth is something that ideas *become* through their consequences in experience.[@peirce_cp; @james1907]
+Peirce calls the formation of an explanatory hypothesis **abduction** [@peirce_cp, CP 5.171]. James examines what happens as ideas are verified in experience [@james1907, lecture VI]. The comparison with Blake's proverb turns on the passage from imagining a possibility to finding out what can be established through inquiry.
 
-Blake's axiom is not merely a philosophical claim—it is a claim about **temporal structure**. Truth is not a static property but a *lived trajectory*: from imagination (hypothesis, conjecture, vision) through practice (experimentation, labor, prophecy) to proof (verification, warranted assertibility, settled belief). The trajectory is irreversible only in its direction of travel; its content is always open to revision.
+In the proverb, the imagined possibility and the eventual proof have distinct places in time. This essay uses that distinction to ask what kind of work carries a possibility into experience.
 
-*America a Prophecy* (1793) enacts this temporal structure as narrative.[@blake_america] The poem's central reversal—the moment when the plagues that Albion's Angel cast upon the American colonies recoil upon England itself—is Blake's most dramatic image of imaginative truth becoming historical reality:
+*America a Prophecy* gives the comparison a narrative form [@blake_america]. The threatened loss of America gives way to collective action and the recoil of the plagues:
 
-> "Then had America been lost, o'erwhelm'd by the Atlantic; / And Earth had lost another portion of the Infinite; / But all rush together in the night in wrath and raging fire. / The red fires rag'd! The plagues recoil'd!"
-> — *America a Prophecy*, lines 98–101
+> But all rush together in the night in wrath and raging fire \
+> The red fires rag'd! the plagues recoil'd! …
+> — *America a Prophecy*, Am14.34–35 [@erdman1988, p. 56]
 
-What was "only imagined"—the revolutionary vision of Orc, the possibility of liberation from Urizen's "law-built Heaven"—becomes proved through the collective action of the Americans. The plagues (the instruments of authoritarian suppression) recoil because they encounter agents who actively engage with reality rather than passively submitting to it. This is James's pragmatic truth made mythological: the idea that "works" is the idea that transforms the situation in which it operates.
+The essay reads the reversal as an image of what collective action can do to a situation that had seemed settled. The poem dramatizes a possibility through the actions of its characters. James's account addresses how an idea can be tested in experience.
 
 ### James's Living Truth and Blake's Dynamic Vision
 
-James described truth as "expedient in the way of our thinking... expedient in the long run and on the whole."[@james1907] To understand this properly, we must distinguish three claims:
+James describes truth as expedient in thinking over the long run and across experience as a whole. He adds that later experiences may overturn judgments that had served well so far [@james1907, lecture VI]. Three points guide the comparison:
 
-| Claim | James | Blake |
+| Point of comparison | James | Reading of Blake |
 |-------|-------|-------|
-| **Truth is dynamic** | Ideas *become* true through verification | "What is now proved was once only imagined" |
-| **Truth is instrumental** | True ideas "carry us prosperously" through experience | Imagination is the instrument of perception |
-| **Truth is plural** | Different truths serve different contexts | Fourfold Vision: multiple valid modes of seeing |
+| **Change over time** | Verification takes place in experience | The proverb distinguishes imagination from later proof |
+| **Ideas guide activity** | The instrumental account connects different parts of experience | Imagination guides how the world is seen |
+| **Limits of a settled view** | Later experience can call present beliefs into question | Fourfold Vision gives the essay an image of a wider view |
 
-The deepest convergence is the **refusal to separate truth from activity**. For James, a true idea is one that "works"—not in a vulgar sense of personal convenience, but in the sense that it successfully mediates between different parts of experience, linking them "satisfactorily, working securely, saving labor."[@james1907] For Blake, imagination is not fantasy but the active mode by which the mind engages reality—and what it produces, when the engagement is genuine, is *vision* that transforms both the seer and the seen.
+In Lecture II, James presents Schiller and Dewey's instrumental account through examples of ideas that connect different parts of experience and make it easier to move between them [@james1907, p. 58]. This essay reads Blake's account of imagination alongside that active engagement with experience.
 
 ### The Will to Believe and the Will to Create
 
-James's "The Will to Believe" (1896) defends the right to adopt beliefs that outstrip current evidence when facing a **genuine option**—living, forced, and momentous.[@james1907] Blake's prophetic project is, in essence, a colossal exercise of the Will to Believe: the commitment to a vision of human potential (Fourfold Vision, the reintegration of Albion) that cannot be verified in advance but which, if genuinely pursued, may transform the conditions of its own verification.
+In "The Will to Believe," first published in 1896, James calls an option **genuine** when it is living, forced, and momentous. His defense applies when such a choice cannot by its nature be decided on intellectual grounds [@james1897, secs. I and IV]. The essay compares the commitment James describes with Blake's prophetic commitment to the possibility of Albion's reintegration.
 
-Both thinkers recognize two competing cognitive norms:
+James distinguishes two intellectual obligations [@james1897, sec. VII]:
 
-- **Avoid error** (Urizen's caution, Newton's prudence)
-- **Obtain truth** (Los's creative risk, the prophetic gamble)
+- **Avoid error.** Withhold assent when accepting a claim would risk a mistake.
+- **Seek truth.** Consider what might be lost by withholding assent indefinitely.
 
-James argues that an exclusive emphasis on error-avoidance—"better go without belief forever than believe a lie"—cripples inquiry by ensuring we never test genuinely novel hypotheses.[@james1907] Blake dramatizes the same insight: Urizen's demand for absolute certainty produces "the Net of Religion" that traps humanity in mechanical repetition.
+James argues against indefinitely suspending judgment in every case. He also says that most scientific questions can wait for objective evidence, while an investigator's interest can help discovery [@james1897, secs. VII–VIII]. In *The Book of Urizen*, a web stretches out from Urizen's sorrows and becomes "The Net of Religion" (BU25.15–22) [@blake_urizen; @erdman1988, p. 82]. This essay reads the web as an image of the constraints that caution can impose.
 
 ### Dewey's Warranted Assertibility and Blake's Anti-Newtonian Critique
 
-Dewey preferred **"warranted assertibility"** to "truth" because the latter term carries the metaphysical baggage of correspondence—the assumption that beliefs must "match" a mind-independent reality.[@dewey1938] Blake would agree: the very concept of "correspondence" presupposes the Lockean picture of the mind as a mirror—precisely the epistemology Blake spent his career demolishing.
+Dewey prefers **"warranted assertibility"** to the terms *belief* and *knowledge* because the term points to the inquiry that warrants an assertion [@dewey1938, pp. 7–9]. In his reply to Russell, he describes his account of correspondence in operational terms, as a solution answering the requirements of a problem [@dewey1941assertibility, pp. 169–170, 178–179].
 
-For Dewey, a belief is warranted when it successfully resolves the **indeterminate situation** that prompted inquiry. The criteria are practical: Does the belief reorganize the elements of the situation into a "unified whole"? Does it enable further productive action?[@dewey1920] For Blake, the equivalent criterion is *vision*: Does the mode of seeing illuminate or contract? Does it reveal "the World in a Grain of Sand" or reduce the grain to mere inert matter?
+Dewey describes inquiry as transforming an indeterminate situation so its elements form a "unified whole" [@dewey1938, pp. 104–105]. Blake opens *Auguries of Innocence* with "To see a World in a Grain of Sand" [@erdman1988, p. 490]. The poem gives the essay an image of how a change in perception can change what a situation offers.
 
 ### The Entanglement of Fact, Value, and Thick Concepts
 
-Putnam's argument for the **collapse of the fact/value dichotomy** provides another bridge to Blake.[@putnam2002] Putnam showed that "thick" ethical concepts like "cruel" or "courageous" blend descriptive and evaluative elements inseparably. Science itself presupposes values—coherence, simplicity, explanatory scope—that are not derivable from "pure" facts.
+Putnam argues that thick ethical concepts such as "cruel" and "courageous" can describe and evaluate at once [@putnam2002, pp. 38–39, 73–74]. He also argues that scientific inquiry relies on judgments of coherence and simplicity [@putnam2002, pp. 31–32].
 
-Blake never recognized the fact/value dichotomy in the first place. In *The Marriage of Heaven and Hell*, he deliberately fuses contraries: "Without Contraries is no progression. Attraction and Repulsion, Reason and Energy, Love and Hate, are necessary to Human existence." The Marriage is, in Putnam's terms, a demonstration that the supposedly sharp boundary between fact (Heaven/Reason) and value (Hell/Energy) is an artifact of single-vision philosophy.
+In *The Marriage of Heaven and Hell*, Blake writes, "Without Contraries is no progression," naming Reason and Energy among the pairs necessary to human existence (plate 3) [@blake_mhh; @erdman1988, p. 34]. Read alongside Putnam, Blake's pairing suggests a question for the essay: how do the qualities people perceive and the values they bring to that perception inform one another?
 
-### Imagination as the Agent's Generative Model
+### Imagination and Generative Models {#imagination-as-the-agents-generative-model}
 
-The deepest link between pragmatic truth and Blakean imagination becomes visible when we understand imagination not as *fantasy* but as **generative modeling**: the construction of internal representations that predict, interpret, and guide interaction with the environment. In Active Inference terms, the generative model $p(o, \theta)$ is the agent's working theory of the world—and Blake's claim that "Imagination is Human Existence itself" translates directly into the claim that the self *is* its generative model.
+In *Milton*, Blake calls imagination "the Human Existence itself" (M32.32) [@erdman1988, p. 132]. The essay compares how imagination can shape expectations with how a generative model links expectations to observations. The chapter on Active Inference develops the modeling framework.
 
-This reframes the pragmatic theory of truth: a true belief is one that improves the generative model's predictive and adaptive capacity. James's "cash value" metaphor finds formal expression in the reduction of variational free energy—the degree to which the organism's model matches the statistical structure of its environment. And Blake's hierarchy of vision becomes a hierarchy of model complexity: single vision (impoverished model), fourfold vision (rich, integrated model).
+James uses "cash-value" to ask what practical difference an idea makes in experience [@james1907, lecture VI]. That question guides the comparison here. Model predictions give a concrete example of expectations that can be tested against observations, while Blake's account of vision concerns what people are able to perceive and imagine.
 
 ### Regulative Hope and Blake's Eschatological Vision
 
-Peirce's concept of truth as the opinion "fated to be ultimately agreed to by all who investigate" is not a prediction but a **regulative hope**: the ideal horizon toward which inquiry asymptotically tends.[@peirce1877] This regulative structure finds a striking parallel in Blake's eschatological vision. The conclusion of *America a Prophecy* does not depict achieved utopia but the *promise* of reintegration—Urizen's temporary freeze delays but cannot prevent the revolution's consummation "when France receiv'd the Demon's light" (Plate 16; Erdman 57).[@blake_america; @erdman1988] For both Peirce and Blake, truth is not a state to be *possessed* but a process to be *pursued*: the community of inquirers converges toward it without ever arriving, just as Blake's prophetic narrative points toward a Jerusalem that remains always under construction. This shared commitment to truth as infinite task rather than finite achievement—regulative hope in Peirce, prophetic vision in Blake—distinguishes both from the static correspondence theories they oppose.
+In "How to Make Our Ideas Clear," Peirce calls truth the opinion "fated to be ultimately agreed to by all who investigate" [@peirce1878, p. 300]. The passage describes the result toward which inquiry tends if it continues. In *America a Prophecy*, Urizen's snows hide the red Demon before the poem anticipates France receiving the Demon's light (Am16.9–15) [@erdman1988, p. 57]. The final lines show fire spreading around the heavens and human dwellings (Am16.22–23) [@erdman1988, p. 58]. The essay reads that ending alongside Peirce's account as an image of how a future possibility can give present action its direction.
 
 If truth is a process rather than a state, then the medium through which that process unfolds—*experience* itself—demands closer examination. The next convergence turns from the temporal structure of truth to the transactional structure of experience, where Dewey's organism-environment unity meets Blake's Doors of Perception.
