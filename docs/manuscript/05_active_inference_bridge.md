@@ -40,6 +40,8 @@ The [Orc and Urizen illustration](#fig:orc_urizen) pairs these readings.
 
 ![*Orc and Urizen.* An AI-generated illustration contrasting Orc's red flames with Urizen's stores of ice and snow. The juxtaposition illustrates a proposed comparison between model revision and rigid expectations.](figures/orc_urizen_dynamics.png){#fig:orc_urizen}
 
+The [March 5 deposit](https://zenodo.org/records/18807971) and the [March 12 deposit](https://zenodo.org/records/18984939) each contain byte-identical copies of this PNG in the archived source and output figure directories. The generation tool, prompt, input assets, and image-specific reuse terms remain unverified.
+
 ### Nine Interpretive Correspondences
 
 The three vertices in the [triadic diagram](#fig:triadic_bridge) organize proposed comparisons among Blake's imagery, pragmatist accounts of inquiry, and models of perception and action. The diagram presents six convergence themes. The nine topics in the [atlas](#tbl:nine_correspondences) organize the comparisons made in this chapter.

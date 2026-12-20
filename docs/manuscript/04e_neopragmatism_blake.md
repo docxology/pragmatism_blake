@@ -1,7 +1,6 @@
 ## Convergence 5: Anti-Representationalism—Rorty, Brandom, Putnam, and Blake's Refusal to "Reason and Compare" {#sec:c5}
 
-> "Our vocabularies have no more of a representational relation to an intrinsic nature of things than does the anteater's snout or the bowerbird's skill at weaving."
-> — Richard Rorty, *Truth and Progress*, p. 48[@rorty1998]
+Richard Rorty compares the human capacities that let us coordinate our actions to the anteater’s snout and the bowerbird’s weaving. The analogy treats those capacities as ways of acting in the world without assuming they reveal its intrinsic nature [@rorty1998, ch. 2, pp. 47–48].
 
 > "I will not Reason & Compare: my business is to Create."
 > — William Blake, *Jerusalem*, Plate 10 [Erdman 153][@erdman1988]
