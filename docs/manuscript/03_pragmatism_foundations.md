@@ -141,6 +141,8 @@ In *The Philosophy of the Act*, Mead describes impulse, perception, manipulation
 
 In “Two Dogmas of Empiricism,” Quine criticizes the analytic–synthetic distinction and the idea that independent sensory evidence confirms each statement in isolation. He writes that statements about the external world meet experience “only as a corporate body” [@quine1951, § 5]. Its sense of mutual dependence can be compared with Peirce’s cable metaphor. The two images serve distinct arguments about confirmation and philosophical reasoning.
 
+In “Ontological Relativity,” Quine recalls hearing Dewey lecture on art as experience at Harvard in spring 1931 and identifies Dewey’s naturalism as a philosophical commitment they shared [@quine1968, p. 185].
+
 ### C.I. Lewis (1883–1964): The Pragmatic A Priori
 
 Lewis uses the **pragmatic a priori** to explain how concepts classify experience and can be adopted for their practical adequacy [@lewis1923, pp. 169–170; @lewis1929]. The comparison with Blake is literary. Los names a demand to make his own system in *Jerusalem* (plate 10, lines 20–21; Erdman 153) [@blake_jerusalem; @erdman1988]. Lewis addresses conceptual choice in inquiry, and the poem dramatizes the pressure to see through a system imposed by someone else.
