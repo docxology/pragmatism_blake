@@ -16,7 +16,7 @@ In Lecture VI of *Pragmatism*, James begins with the idea that truth consists in
 
 ### Blake's Pragmatic Reversal: "What is now proved was once, only imagin'd"
 
-Blake's proverb distinguishes what is imagined from what is later proved [@erdman1988, p. 36]. The essay reads that sequence alongside pragmatist accounts of inquiry:
+Blake's proverb distinguishes what is imagined from what is later proved [@blake_mhh; @erdman1988, p. 36]. The essay reads that sequence alongside pragmatist accounts of inquiry:
 
 1. **Proof takes time.** A possibility can be entertained before there is evidence for it.
 2. **Imagination precedes testing.** Inquiry begins with a possibility that can guide further investigation.
@@ -30,7 +30,7 @@ In the proverb, the imagined possibility and the eventual proof have distinct pl
 
 > But all rush together in the night in wrath and raging fire \
 > The red fires rag'd! the plagues recoil'd! …
-> — *America a Prophecy*, Am14.34–35 [@erdman1988, p. 56]
+> — *America a Prophecy*, Am14.34–35 [@blake_america; @erdman1988, p. 56]
 
 The essay reads the reversal as an image of what collective action can do to a situation that had seemed settled. The poem dramatizes a possibility through the actions of its characters. James's account addresses how an idea can be tested in experience.
 
@@ -61,7 +61,7 @@ James argues against indefinitely suspending judgment in every case. He also say
 
 Dewey prefers **"warranted assertibility"** to the terms *belief* and *knowledge* because the term points to the inquiry that warrants an assertion [@dewey1938, pp. 7–9]. In his reply to Russell, he describes his account of correspondence in operational terms, as a solution answering the requirements of a problem [@dewey1941assertibility, pp. 169–170, 178–179].
 
-Dewey describes inquiry as transforming an indeterminate situation so its elements form a "unified whole" [@dewey1938, pp. 104–105]. Blake opens *Auguries of Innocence* with "To see a World in a Grain of Sand" [@erdman1988, p. 490]. The poem gives the essay an image of how a change in perception can change what a situation offers.
+Dewey describes inquiry as transforming an indeterminate situation so its elements form a "unified whole" [@dewey1938, pp. 104–105]. Blake opens *Auguries of Innocence* with "To see a World in a Grain of Sand" (line 1) [@blake_auguries; @erdman1988, p. 490]. The poem gives the essay an image of how a change in perception can change what a situation offers.
 
 ### The Entanglement of Fact, Value, and Thick Concepts
 
@@ -77,6 +77,6 @@ James uses "cash-value" to ask what practical difference an idea makes in experi
 
 ### Regulative Hope and Blake's Eschatological Vision
 
-In "How to Make Our Ideas Clear," Peirce calls truth the opinion "fated to be ultimately agreed to by all who investigate" [@peirce1878, p. 300]. The passage describes the result toward which inquiry tends if it continues. In *America a Prophecy*, Urizen's snows hide the red Demon before the poem anticipates France receiving the Demon's light (Am16.9–15) [@erdman1988, p. 57]. The final lines show fire spreading around the heavens and human dwellings (Am16.22–23) [@erdman1988, p. 58]. The essay reads that ending alongside Peirce's account as an image of how a future possibility can give present action its direction.
+In "How to Make Our Ideas Clear," Peirce calls truth the opinion "fated to be ultimately agreed to by all who investigate" [@peirce1878, p. 300]. The passage describes the result toward which inquiry tends if it continues. In *America a Prophecy*, Urizen's snows hide the red Demon before the poem anticipates France receiving the Demon's light (Am16.9–15) [@blake_america; @erdman1988, p. 57]. The final lines show fire spreading around the heavens and human dwellings (Am16.22–23) [@blake_america; @erdman1988, p. 58]. The essay reads that ending alongside Peirce's account as an image of how a future possibility can give present action its direction.
 
 If truth is a process rather than a state, then the medium through which that process unfolds—*experience* itself—demands closer examination. The next convergence turns from the temporal structure of truth to the transactional structure of experience, where Dewey's organism-environment unity meets Blake's Doors of Perception.
