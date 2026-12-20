@@ -56,9 +56,11 @@ The three vertices in the [triadic diagram](#fig:triadic_bridge) organize propos
 | **Space** | "World in a Grain of Sand" | Radical empiricism—relations as experienced (James) | Generative models at multiple scales |
 | **Action** | Cleansing the Doors | Method of Science / experimental inquiry (Peirce, Dewey) | Policy selection using expected free energy $G(\pi)$ |
 | **Collectives** | Building Jerusalem | Community of inquirers (Peirce) / Democracy (Dewey) | Thinking through other minds |
-| **Architecture** | Four Zoas | Six themes of pragmatism (Bernstein) | Illustrative analogy with factorized inference |
+| **Architecture** | Four Zoas | Themes selected in the foundations chapter | Illustrative analogy with factorized inference |
 
 : Triadic Synthesis Atlas: Nine Blake–Pragmatism–Active Inference correspondences. {#tbl:nine_correspondences}
+
+The manuscript’s six themes overlap with the five in Bernstein’s account of the pragmatic ethos, which include contingency [@frega2014bernstein, pp. 3–4]. The correspondence heatmap and the generated score file `correspondence_scores.json` retain `Six Themes (Bernstein)` as the label for one pragmatism column of the author’s ratings.
 
 ### Detailed Mappings of the Triadic Synthesis
 
