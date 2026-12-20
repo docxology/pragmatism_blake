@@ -42,14 +42,14 @@ The triadic synthesis diagram illustrates the three-way conceptual mapping struc
 
 | Theme | Blake | Pragmatism | Active Inference |
 |-------|-------|-----------|-----------------|
-| **Boundary** | Doors of Perception | Organism-environment transaction (Dewey) | Markov Blanket $B = \{s, a\}$ |
+| **Boundary** | Doors of Perception | Organism-environment transaction (Dewey) | Markov blanket $b=(s,a)$ |
 | **Vision** | Fourfold Vision | Pluralism and fallibilism (James, Peirce) | Hierarchical depth of generative model |
-| **States** | Newton's Sleep | Dogmatism / Tenacity (Peirce) | Prior dominance: $\pi_{prior} \gg \pi_{sensory}$ |
+| **States** | Newton's Sleep | Dogmatism / Tenacity (Peirce) | Greater weight on prior expectations than on sensory evidence |
 | **Imagination** | "Human Existence itself" | Ideas as tools (James, Dewey) | Generative model $p(o, \theta)$ |
 | **Time** | "Eternity in an Hour" | Temporal horizon of inquiry (Peirce) | Planning over multiple time horizons |
 | **Space** | "World in a Grain of Sand" | Radical empiricism—relations as experienced (James) | Generative models at multiple scales |
 | **Action** | Cleansing the Doors | Method of Science / experimental inquiry (Peirce, Dewey) | Policy selection using expected free energy $G(\pi)$ |
-| **Collectives** | Building Jerusalem | Community of inquirers (Peirce) / Democracy (Dewey) | Shared generative models / TTOM |
+| **Collectives** | Building Jerusalem | Community of inquirers (Peirce) / Democracy (Dewey) | Thinking through other minds |
 | **Architecture** | Four Zoas | Six themes of pragmatism (Bernstein) | Illustrative analogy with factorized inference |
 
 : Triadic Synthesis Atlas: Nine Blake–Pragmatism–Active Inference correspondences. {#tbl:nine_correspondences}
@@ -60,35 +60,26 @@ The triadic synthesis diagram illustrates the three-way conceptual mapping struc
 
 The manuscript compares Blake's “doors of perception” with the Markov blanket because both prompt questions about how a boundary mediates interaction [@friedman2026]. In the model, the blanket specifies conditional independence. Revising beliefs in response to observations supplies the analogy for “cleansing” the doors.
 
-#### 2. Inquiry as Free Energy Minimization: The Engine of Belief Updating
+#### 2. Inquiry and the Fixation of Belief {#inquiry-as-free-energy-minimization-the-engine-of-belief-updating}
 
-Peirce's account of inquiry—the struggle from doubt to settled belief—offers a way to read the Active Inference cycle:[@peirce1877]
+Peirce describes inquiry as the effort to settle a genuine doubt [@peirce1877, sec. IV]. This chapter compares that process with how a modeled agent revises expectations after an unexpected observation. The comparison concerns how inquiry begins and how evidence can change a belief.
 
-1. **Doubt.** Unexpected observations can unsettle a belief.
-2. **Inquiry.** An agent can revise beliefs under current evidence and choose interventions that yield new evidence.
-3. **Settled belief.** A revised account can explain the observations that prompted inquiry.
-4. **Self-correction.** New evidence may reopen inquiry.
+Peirce distinguishes four ways of settling belief [@peirce1877, sec. V]. The last column asks how each account might inform a comparison with belief revision.
 
-Peirce's four methods of fixing belief correspond to different strategies for minimizing free energy:
+| Peirce’s method | How it settles belief | Question for the comparison |
+|----------------|-----------------------|-----------------------------|
+| **Tenacity** | A person holds to a chosen belief and avoids contrary views. | What happens when contrary observations are set aside? |
+| **Authority** | An institution maintains a doctrine and suppresses competing views. | How can a community’s rules shape which evidence people consider? |
+| **A priori** | People adopt views that seem reasonable to them. | How might expectations persist when agreement rests on shared preferences? |
+| **Science** | Inquiry tests beliefs against a reality independent of what any investigator thinks. | How can further observations lead investigators to revise a belief? |
 
-| Peirce's Method | FE Strategy | Failure Mode |
-|----------------|-------------|-------------|
-| **Tenacity** | Inflate prior precision; ignore evidence | Prediction error accumulates |
-| **Authority** | Adopt shared priors uncritically | Fragile to novel environments |
-| **A Priori** | Select priors for internal coherence | No empirical grounding |
-| **Science** | Update via error-corrected perception and action | Self-correcting |
-
-: Free Energy Strategies for Fixing Belief: Peirce's four methods mapped onto Active Inference strategies for managing precision and reducing model-evidence divergence. {#tbl:fe_strategies}
+: Peirce’s methods of fixing belief and questions they raise for the chapter’s comparison. {#tbl:fe_strategies}
 
 Pietarinen and Beni propose using Peirce’s skill score to assess forecasts of rare events [@beni2024, sec. 6.2]. The score compares forecasts with observed outcomes. They bring this account of forecasting skill and abductive inquiry into a pragmatist account of rationality informed by the free energy principle [@beni2024, secs. 6.3 and 7]. The variational objective above concerns inference under a specified generative model. The comparison here concerns how forecasters use and assess predictions in a particular context.
 
-#### 3. Abduction as Active Inference: Hypothesis Testing in the Active Organism
+#### 3. Peircean Abduction and Active Inference {#abduction-as-active-inference-hypothesis-testing-in-the-active-organism}
 
-The deepest structural correspondence between Peirce and active inference lies in the logic of **abduction**. Peirce's mature theory of inquiry distinguishes three inferential modes—abduction (hypothesis generation in response to surprise), deduction (deriving testable consequences), and induction (experimentally checking and fixing belief)—which together constitute the self-correcting cycle of scientific inquiry.[@peirce1878] Pietarinen and Beni demonstrate that this triadic cycle maps directly onto the architecture of active inference:[@pietarinen2021]
-
-1. **Abduction** = The generative model produces candidate hypotheses (latent causes) to explain away prediction error. Surprise—elevated free energy—is the trigger for abductive inference, just as Peirce's "real doubt" initiates inquiry.
-2. **Deduction** = The model derives expected sensory consequences from each hypothesis, computing predicted observations under the generative model $p(o \mid \theta)$.
-3. **Induction** = Belief updating via variational inference—comparing predictions against actual sensory evidence and adjusting posterior beliefs $q(\theta)$ accordingly.
+In his 1903 Harvard lectures, Peirce distinguishes three roles in inquiry. Abduction proposes an explanation, deduction draws out its testable consequences, and induction checks those consequences against experience [@peirce_cp, CP 5.171–172]. Pietarinen and Beni propose an account of Peircean abduction informed by Active Inference [@pietarinen2021]. Their proposal gives us a way to compare the role of expectations and observations in the two accounts.
 
 This chapter compares revising expectations in response to observations with Peirce’s account of considering candidate explanations. In a separate study, Parr and Pezzulo use inference to the best explanation to frame how a modeled agent might infer the reasons for its past choices [@parr_pezzulo2021, p. 2].
 
@@ -111,9 +102,9 @@ q(\theta) = \prod_i q_i(\theta_i).
 \end{equation}
 In this example, $q$ approximates the posterior and the factorization omits dependencies between the groups. The likelihood, prior, precision weighting, and observations in the table have different mathematical roles and do not define the $\theta_i$. The Fall and the restoration of fourfold vision provide literary images for fragmentation and coordination. No model of either transition is specified here.
 
-#### 5. Mathematical Formulation of the Envelope: Formalizing the Blanket
+#### 5. The Markov Blanket
 
-Blake's "doors of perception" map onto the **Markov blanket**—the statistical boundary partitioning internal states $\mu{}$ from external states $\eta{}$. The blanket states $b=(s,a)$ consist of sensory states (inputs) and active states (outputs):
+This chapter compares Blake’s “doors of perception” with the statistical boundary described by a **Markov blanket**. In Parr, Pezzulo, and Friston’s example, sensory and active states form the blanket $b=(s,a)$. Given those states, internal states $\mu{}$ and external states $\eta{}$ are conditionally independent [@parr2022, p. 43, box 3.1].
 
 \begin{equation}\label{eq:markov_blanket}
 \eta \perp \mu \mid b: \quad p(\eta, \mu | b) = p(\eta | b) \cdot p(\mu | b)
@@ -121,15 +112,13 @@ Blake's "doors of perception" map onto the **Markov blanket**—the statistical 
 
 The blanket describes a conditional-independence structure. Within a model that has such a structure, changes in how an agent weighs prior beliefs and sensory observations can affect belief updating. Blake's imagery gives us a way to discuss attention to evidence without assigning an objective to the boundary itself.
 
-#### 6. The Pragmatic Community as Multi-Agent Active Inference
+#### 6. Inquiry and Shared Expectations
 
-Peirce's community of inquirers and Dewey's democratic community find their formal expression in **multi-agent Active Inference**. In this framework, multiple agents share **cultural priors** $\theta_{shared}$ that enable coordinated sense-making:[@veissiere2020]
+Veissière and colleagues use *thinking through other minds* for the process of inferring what others expect and how to behave in a social setting. Their account emphasizes the expectations people encounter through shared practices [@veissiere2020, abstract]. The chapter compares this proposal with Peirce’s community of inquirers and Dewey’s account of democratic participation. The comparison concerns how a social setting shapes inquiry.
 
-- Each agent maintains its own generative model $p_i(o, \theta)$
-- Shared generative models emerge through **Thinking Through Other Minds (TTOM)**—what Veissière, Constant, Ramstead, Friston, and Kirmayer formalize as the variational capacity to model other agents' beliefs and intentions[@veissiere2020]
-- When two agents use compatible latent variables, $D_{KL}(q_i(\theta) \| q_j(\theta))$ can describe disagreement between their posteriors. Whether that disagreement decreases depends on how the agents update and share evidence.
+In an illustrative model with compatible latent variables, $D_{KL}(q_i(\theta) \| q_j(\theta))$ measures a directional discrepancy between two posteriors. Whether that discrepancy decreases depends on the updating and information sharing in the model.
 
-Blake's "Building Jerusalem" supplies literary imagery for this model of collective coordination: the construction of shared generative models that enable the community to perceive and act in concert—not through authoritarian imposition (Urizen's method) but through the democratic coordination of diverse faculties and perspectives.
+The chapter reads Blake’s building of Jerusalem as an image of shared work. The image raises a question about how people can coordinate while bringing different capacities and perspectives to a task.
 
 #### 7. Variational Semiotics and Peirce's Signs
 
@@ -147,16 +136,16 @@ The pragmatist–enactivist–active inference pipeline thus runs from Peirce's 
 
 ### The Enduring Memes: A Triple Convergence of Thought
 
-The "enduring memes" of pragmatism—those transmissible intellectual patterns that have spread across disciplines—take on new significance in the triple framework:
+The seven rows bring documented pragmatist positions into conversation with Blake’s literary images. The final column gives proposed comparisons with Active Inference.
 
-| Meme | Pragmatist Origin | Blake | Active Inference |
-|---------|----------------|-------|-----------------|
-| "Ideas are tools, not mirrors" | James, Dewey | "My business is to Create" | Generative models as instruments |
-| Practical consequences of belief | James | Imagining before proof (*The Marriage of Heaven and Hell*, plate 8) [@blake_mhh; @erdman1988, p. 36] | Forecasting skill as a proposed comparison [@beni2024, sec. 6.2] |
-| "The end of inquiry" | Peirce | Building Jerusalem | Multi-agent convergence |
-| "Learning by doing" | Dewey | Illuminated printing | Perception-action loop |
-| "The cable, not the chain" | Peirce | The Four Zoas' integration | Distributed inference |
-| "No God's-eye view" | Rorty | "I will not Reason & Compare" | No model transcends its blanket |
-| "Democracy as a way of life" | Dewey | Universal Brotherhood of Eden | Shared generative models |
+| Theme | Historical source | Blake | Proposed Active Inference comparison |
+|-------|-------------------|-------|--------------------------------------|
+| Theories as instruments | James [@james1907, lecture II] | Los takes creation as his task (*Jerusalem*, plate 10, lines 20–21) [@blake_jerusalem; @erdman1988, p. 153] | Generative models as instruments |
+| Practical consequences of belief | Peirce [@peirce1878, sec. II] and James [@james1907, lecture II] | Imagining before proof (*The Marriage of Heaven and Hell*, plate 8) [@blake_mhh; @erdman1988, p. 36] | Forecasting skill as a proposed comparison [@beni2024, sec. 6.2] |
+| Eventual agreement in inquiry | Peirce [@peirce1878, sec. IV] | Building Jerusalem | How agreement among modeled agents might develop |
+| Learning through action and its consequences | Dewey [@dewey1916, ch. 11] | Illuminated printing | Perception and action as a cycle |
+| Mutually supporting lines of reasoning | Peirce’s cable image [@peirce1868, p. 141] | The Four Zoas’ integration | Distributed inference |
+| Critique of the mind as a mirror | Rorty [@rorty1979, p. 12] | Los challenges reasoning and comparison (*Jerusalem*, plate 10, line 21) [@blake_jerusalem; @erdman1988, p. 153] | The perspective afforded by a particular model |
+| Democracy as an ideal for community life | Dewey [@dewey1927, ch. 5] | Universal Brotherhood of Eden | How modeled agents might coordinate |
 
-: The Enduring Memes: A Triple Convergence aligning Blake's poetic figures, Pragmatist theories of action, and Active Inference formalisms across seven themes of inquiry. {#tbl:enduring_memes}
+: Seven pragmatist themes with literary and modeling comparisons. {#tbl:enduring_memes}
