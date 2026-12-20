@@ -30,15 +30,15 @@ Blake's *America a Prophecy* (1793) can be read alongside a model of free energy
 
 **Urizen and rigid expectations.** Albion's Angel sends out plagues, which recoil before Urizen appears (*America*, plate 14, lines 18–20 and 35; Erdman 56). Urizen later opens his stores of ice and snow (*America*, plate 16, lines 9–10; Erdman 57) [@blake_america; @erdman1988]. This second image suggests a model that gives prior beliefs greater weight than incoming observations.
 
+The illustration in @fig:orc_urizen pairs these readings.
+
 ![*Orc and Urizen.* An AI-generated illustration contrasting Orc's red flames with Urizen's stores of ice and snow. The juxtaposition illustrates a proposed comparison between model revision and rigid expectations.](figures/orc_urizen_dynamics.png){#fig:orc_urizen}
 
 ### Nine Interpretive Correspondences
 
-Building on the Blake–Active Inference synthesis, we can now place pragmatism as the third vertex of a triangular correspondence:
+The three vertices in @fig:triadic_bridge organize proposed comparisons among Blake's imagery, pragmatist accounts of inquiry, and models of perception and action. The diagram presents six convergence themes. The nine topics in @tbl:nine_correspondences organize the comparisons made in this chapter.
 
-The triadic synthesis diagram illustrates the three-way conceptual mapping structuring this manuscript. Blake's dynamic, mythological vocabulary (e.g., "Cleansing the Doors of Perception") maps onto Pragmatism's action-oriented epistemology (e.g., "Inquiry as Active Engagement"), which in turn maps onto the formal mathematical constructs of Active Inference (e.g., "Free Energy Minimization"). The diagram organizes proposed parallels among prophetic poetry, democratic philosophy, and Bayesian neuroscience.
-
-![*The Triadic Synthesis: Blake × Pragmatism × Active Inference.* Three-way conceptual mapping showing proposed connections across Blake's prophetic vocabulary, the pragmatist tradition of action-oriented epistemology, and the formal mathematics of Active Inference. Six convergence nodes mediate the triangle. Edge annotations detail specific correspondences: Doors $\leftrightarrow$ Transaction, Imagination $\leftrightarrow$ Tools, Inquiry $\leftrightarrow$ Free Energy Minimization, Markov Blanket $\leftrightarrow$ Doors of Perception, among others.](figures/triadic_bridge.png){#fig:triadic_bridge}
+![*The Triadic Synthesis: Blake × Pragmatism × Active Inference.* Six themes connect the three vertices. The symbols are visual shorthand for proposed readings. The project generates this diagram with `generate_triadic_bridge()` in `src/figures.py`. Project-authored figure, CC BY 4.0.](figures/triadic_bridge.png){#fig:triadic_bridge}
 
 | Theme | Blake | Pragmatism | Active Inference |
 |-------|-------|-----------|-----------------|
@@ -56,6 +56,10 @@ The triadic synthesis diagram illustrates the three-way conceptual mapping struc
 
 ### Detailed Mappings of the Triadic Synthesis
 
+The seven discussions below develop selected comparisons from the atlas. Sections 1 and 5 take up the boundary in sequence. The first reads Blake's image, and the fifth gives the model's conditional-independence statement. The discussions of belief, policy selection, shared expectations, and factorization address the States, Action, Collectives, and Architecture rows.
+
+Four additional rows identify questions for the reading. Vision asks how a reading can retain different perspectives, as in [the discussion of fourfold vision](#sec:blake-fourfold). Hierarchical depth concerns levels of a model and leaves the number of perspectives open. Imagination connects [the discussion of truth and invention](#sec:c2) with a model's expectations about possible observations. Time concerns how far ahead a model evaluates the consequences of action. Space concerns the scale at which a model describes [relations and experience](#sec:c3).
+
 #### 1. The Doors as Markov Blanket: The Topography of Perception
 
 The manuscript compares Blake's “doors of perception” with the Markov blanket because both prompt questions about how a boundary mediates interaction [@friedman2026]. In the model, the blanket specifies conditional independence. Revising beliefs in response to observations supplies the analogy for “cleansing” the doors.
@@ -64,7 +68,7 @@ The manuscript compares Blake's “doors of perception” with the Markov blanke
 
 Peirce describes inquiry as the effort to settle a genuine doubt [@peirce1877, sec. IV]. This chapter compares that process with how a modeled agent revises expectations after an unexpected observation. The comparison concerns how inquiry begins and how evidence can change a belief.
 
-Peirce distinguishes four ways of settling belief [@peirce1877, sec. V]. The last column asks how each account might inform a comparison with belief revision.
+Peirce distinguishes four ways of settling belief [@peirce1877, sec. V]. The last column of @tbl:fe_strategies asks how each account might inform a comparison with belief revision.
 
 | Peirce’s method | How it settles belief | Question for the comparison |
 |----------------|-----------------------|-----------------------------|
@@ -85,7 +89,7 @@ This chapter compares revising expectations in response to observations with Pei
 
 #### 4. The Four Zoas as an Analogy for Factorization
 
-Each Zoa suggests a role found in a generative model or its inference procedure:
+The literary comparison in @tbl:four_zoas places each Zoa beside a role in a generative model or its inference procedure.
 
 | Zoa | Cognitive Faculty | Model Analogue |
 |-----|------------------|----------------|
@@ -136,7 +140,7 @@ The pragmatist–enactivist–active inference pipeline thus runs from Peirce's 
 
 ### The Enduring Memes: A Triple Convergence of Thought
 
-The seven rows bring documented pragmatist positions into conversation with Blake’s literary images. The final column gives proposed comparisons with Active Inference.
+The seven rows of @tbl:enduring_memes bring documented pragmatist positions into conversation with Blake’s literary images. The final column gives proposed comparisons with Active Inference.
 
 | Theme | Historical source | Blake | Proposed Active Inference comparison |
 |-------|-------------------|-------|--------------------------------------|
