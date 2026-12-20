@@ -1,7 +1,6 @@
 # Active Inference as a Framework for Reading Blake and Pragmatism {#sec:aif}
 
-> "The agent does not passively record sensory impressions; rather, it is ceaselessly engaged in prediction, and through action upon the world, in the verification or falsification of those predictions."
-> — Parr, Pezzulo, and Friston, *Active Inference* [2022][@parr2022]
+Parr, Pezzulo, and Friston describe perception as inference from observations. They explain how action can help an agent gather observations that test its expectations [@parr2022, p. 200].
 
 ### The Triadic Synthesis: Connecting Blake, Pragmatism, and Friston
 
@@ -91,7 +90,7 @@ The deepest structural correspondence between Peirce and active inference lies i
 2. **Deduction** = The model derives expected sensory consequences from each hypothesis, computing predicted observations under the generative model $p(o \mid \theta)$.
 3. **Induction** = Belief updating via variational inference—comparing predictions against actual sensory evidence and adjusting posterior beliefs $q(\theta)$ accordingly.
 
-This yields a Peircean reading of free energy minimization: prediction error is the trigger for abduction; the generative model is the space of candidate habits and hypotheses; and free energy minimization is the selection and stabilization of habits that improve skillful coping with the environment.[@beni2021] Beni's work on understanding and explanation within active inference further ties the FEP to Peirce's emphasis on explanatory virtues: model inversion—the process of inferring latent causes from sensory data—is itself a form of Inference to the Best Explanation (IBE), the explanationist norm that Peirce championed under the name "abduction."[@beni2021]
+This chapter compares revising expectations in response to observations with Peirce’s account of considering candidate explanations. In a separate study, Parr and Pezzulo use inference to the best explanation to frame how a modeled agent might infer the reasons for its past choices [@parr_pezzulo2021, p. 2].
 
 #### 4. The Four Zoas as an Analogy for Factorization
 
