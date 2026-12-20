@@ -25,10 +25,10 @@ A remarkable structural parallel emerges when we align Peirce's four methods of 
 | **A Priori** — follow intellectual taste | **Threefold Vision** — Beulah's imaginative repose | Internally coherent but subjectively grounded |
 | **Science** — test beliefs through experiment | **Fourfold Vision** — supreme delight | Open, self-correcting, integrative |
 
-The parallel is not merely formal. In both systems:
+Two points frame this comparison:
 
-- The **first level** represents cognitive closure—the refusal to admit new information. Peirce warns that "social contact will undermine isolated belief"; Blake shows that single vision produces the "dark Satanic Mills" of industrial materialism.[@peirce1877]
-- The **fourth level** represents the achievement of a self-correcting, pluralistic engagement with reality. For Peirce, the Method of Science is self-correcting because it submits hypotheses to experimental test. For Blake, Fourfold Vision integrates all cognitive faculties—reason, passion, imagination, sensation—into coordinated perception.
+- Peirce argues that encountering people who think differently can shake the confidence of someone who holds a belief by tenacity [@peirce1877, sec. V]. The preface to Blake's *Milton* asks whether Jerusalem was built among the “dark Satanic Mills” (Mpreface.8) [@erdman1988, p. 95]. This essay associates the mills with the restrictions of single vision and reads them as an image of industrial materialism.
+- For Peirce, the Method of Science is self-correcting because it submits hypotheses to experimental test. This essay reads Fourfold Vision as an image of reason, passion, imagination, and sensation working together.
 
 ### The Prophetic and Pragmatic Interventions: Shaking the Mental Chains
 
@@ -90,18 +90,18 @@ Boston's Angel is asking Peirce's question: by what authority are certain modes 
 
 The speech deserves careful parsing. "pity is become a trade"—pity has been commodified, its authentic emotional force exploited for institutional profit. "generosity a science / That men get rich by"—generosity has been systematized into a technique of accumulation. "the sandy desert is giv'n to the strong"—the rhetoric of freedom masks a regime of dispossession. This is Blake anticipating not just Peirce but Marx, Dewey, and the entire critical tradition: the insight that epistemological structures (what counts as "knowledge," who gets to "experience") are inseparable from structures of power.
 
-### Inquiry as Organism-Environment Transaction and Adaptation
+### Doubt, Coordination, and Blake's Images of Disruption {#inquiry-as-organism-environment-transaction-and-adaptation}
 
-The convergence deepens when we consider the *biological* framing that both traditions share. Peirce's account of doubt as an "irritation" that provokes inquiry is essentially biological—the organism encounters a disruption in its habitual functioning and must act to restore equilibrium.[@peirce1877; @dewey1896]
+Peirce identifies the “irritation of doubt” as the immediate motive for inquiry, the struggle to settle belief [@peirce1877, sec. IV]. Dewey describes sensory stimulus and motor response as phases of an activity that maintains or reconstitutes a coordination [@dewey1896]. The comparison here turns on what happens when an established pattern of belief or activity is disturbed.
 
-Blake's mythology tells the same story at a cosmic scale: the "Fall of Albion" is the disruption of cognitive equilibrium, and the narrative of the prophetic books is the long labor of inquiry (performed by Los, the Imagination) to restore integrated functioning. *America*'s central action is this biological drama compressed into a single revolutionary event: the "irritation" of tyrannical governance provokes the colonial organism to break habitual patterns ("mental chains") and engage in the active, self-correcting process that both Peirce and Blake recognize as genuine inquiry.
+In this essay's reading of Blake, Albion's fall disrupts an established order and Los's work gives poetic form to the labor of rebuilding it. In *America*, the image of shaking “mental chains” gives the comparison a political setting: the upheaval calls inherited patterns of obedience into question.
 
-The pragmatist claim that inquiry is a natural process—continuous with biological adaptation, not a supernatural faculty—is precisely Blake's claim that Imagination is "Human Existence itself," not a supernatural gift but the fundamental mode of human being.
+In *Milton*, Blake calls imagination “the Human Existence itself” while distinguishing it from the states of memory and reason (M32.30–38) [@erdman1988, p. 132]. The comparison with naturalistic inquiry concerns the role of imagination in how people understand and respond to experience.
 
 ### Fallibilism, Fourfold Vision, and the Refusal of Monopoly
 
-Peirce's fallibilism—the thesis that any claim can be revised—provides an unexpected bridge to Blake's epistemology. Blake's Fourfold Vision is not a state of achieved certainty but a *mode of engagement*: the willingness to see the world through multiple, coordinated lenses. The moment any single lens claims exclusive authority (Urizen's "I am God, said he, and all other gods... must worship me"—*The Book of Urizen*), the system falls into single vision.
+Peirce's fallibilism, the view that beliefs are open to revision, gives this essay a way to read Blake's Fourfold Vision as a willingness to see from several perspectives. The contrasting image comes from *The Book of Urizen*, where Urizen declares “One King, one God, one Law” (BU4.40) [@blake_urizen; @erdman1988, p. 72]. The essay reads the declaration as a claim to exclusive authority.
 
-Fallibilism, in Blake's terms, is the refusal of Urizenic monopoly. It is the commitment to keeping all four Zoas in dialogue—reason *and* passion *and* imagination *and* sensation—rather than allowing any one to suppress the others. The "contrite fallibilist," as Peirce called himself, is the Blakean prophet who knows that vision is always provisional, always subject to deeper cleansing.[@peirce1877; @dewey1934]
+Peirce writes that his philosophy grew out of “contrite fallibilism” [@peirce_cp, CP 1.14]. Read alongside Blake's image of exclusive authority, Peirce's phrase helps articulate the essay's account of vision as open to revision.
 
-*America*'s closing image confirms this reading. After the plagues recoil and the five gates are consumed, the poem does not declare final victory. Instead, Urizen pours forth "storèd snows" to delay the revolution—"Angels and weak men twelve years should govern o'er the strong; / And then their end should come, when France receiv'd the Demon's light" (*America*, lines 141–142). The revolution is not complete; it is a *moment* in an ongoing process of inquiry. The fallibilist knows that no single act of liberation settles the question permanently. The cable must be continually rewoven, the doors perpetually re-cleansed.
+Near the end of *America*, the plagues recoil (Am14.35) [@erdman1988, p. 56]. Urizen then pours out his snow and hides the red Demon in cloud and mist. The poem gives the angels and weak men twelve years of rule before their end, when France receives the Demon's light (Am16.9–15) [@erdman1988, p. 57]. Only then do the five gates burn (Am16.22–23) [@erdman1988, p. 58]. In this essay's fallibilist reading, the burning gates are one turn in a struggle that continues beyond any single break with authority.
