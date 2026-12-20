@@ -6,7 +6,7 @@ Parr, Pezzulo, and Friston describe perception as inference from observations. T
 
 We compare Blake's visionary writing and American pragmatism across inquiry, truth, experience, social selfhood, anti-representationalism, and synergetics. Active Inference offers mathematical models of perception, action, and social learning that can sharpen some of those comparisons. The equations describe probabilistic agents with specified observations, beliefs, and generative models. The correspondences with Blake's texts and pragmatist arguments are readings developed in this manuscript.
 
-The literature offers related proposals. Pietarinen and Beni explore Active Inference as a model for Peircean abduction [@pietarinen2021]. Gallagher connects classical pragmatism to enactivism and predictive processing [@gallagher2022]. Bruineberg, Kiverstein, and Rietveld develop an enactive interpretation of Active Inference [@bruineberg2018]. *The Pragmatic Turn* places action-oriented accounts in a wider conversation in cognitive science [@engel2016]. This section brings Blake into that conversation.
+The literature offers related proposals. Pietarinen and Beni explore Active Inference as a model for Peircean abduction [@pietarinen2021]. Gallagher discusses connections between pragmatism and enactive cognition and distinguishes pragmatist from internalist versions of predictive processing [@gallagher2022, pp. 239, 246–247]. Bruineberg, Kiverstein, and Rietveld develop an enactive interpretation of Active Inference [@bruineberg2018]. *The Pragmatic Turn* places action-oriented accounts in a wider conversation in cognitive science [@engel2016]. This section brings Blake into that conversation.
 
 ### The Free Energy Principle: A Primer on Action and Belief
 
