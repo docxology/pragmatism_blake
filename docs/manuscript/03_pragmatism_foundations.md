@@ -24,7 +24,7 @@ In “The Influence of Darwin on Philosophy,” Dewey argues that explaining how
 
 Godfrey-Smith’s *Complexity and the Function of Mind in Nature* makes a distinct proposal about the relation between environmental complexity and the evolution of intelligence. The book considers earlier accounts by Dewey and Spencer [@godfreysmith1996]. The later [Active Inference discussion](#sec:aif) sets out the particular models considered in this manuscript. The comparison here concerns how an organism’s surroundings matter to its activities. In Blake’s poem the governors rush to the sea in anguish and fall at Washington’s feet (*America*, plate 13, lines 1–5; Erdman 56) [@blake_america; @erdman1988]. The scene offers a literary image of established authority losing its footing.
 
-## Neopragmatism: The Social Self and the Linguistic Turn {#sec:pragmatism-later}
+## Peirce’s Diagrammatic Logic {#sec:pragmatism-later}
 
 Peirce’s **Existential Graphs** offer a diagrammatic approach to inference. In the Alpha system, inscriptions share a sheet of assertion and enclosing cuts express negation. Beta extends the notation to quantification and relations with lines of identity [@peirce_cp, vol. 4, ¶¶ 398–399, 414–416; @pietarinen2006].
 
@@ -40,7 +40,7 @@ Peirce’s work on belief, logic, and signs supplies several starting points for
 
 The 1878 essay presents the maxim as a rule for clarifying a conception through its conceivable practical bearings [@peirce1878, § II, CP 5.402]. Peirce’s later “Issues of Pragmaticism” spells out the bearing of a symbol on possible rational conduct under different circumstances [@peirce1905_issues, CP 5.438].
 
-### Truth as "What Works": The Cash-Value of Ideas in Experience
+### Truth and the Outcome of Inquiry {#truth-as-what-works-the-cash-value-of-ideas-in-experience}
 
 In “How to Make Our Ideas Clear,” Peirce connects truth to the opinion investigators would ultimately agree on and calls the object represented by that opinion real [@peirce1878, § IV, CP 5.407]. This account places truth in relation to the possible outcome of inquiry. It distinguishes the opinion reached under continued investigation from the convictions individuals or communities presently hold.
 
@@ -127,7 +127,7 @@ In *Logic*, Dewey uses **warranted assertibility** to emphasize the conditions i
 
 ## The Second Generation
 
-### From Mead's Social Behaviorism to Brandom's Inferentialism
+### Mead’s Social Account of Selfhood {#from-meads-social-behaviorism-to-brandoms-inferentialism}
 
 Mead explains how a self develops through social interaction. The **generalized other** is the organized attitude of a group through which a person can take their own conduct as an object of reflection. The **I** is the individual’s response to those attitudes and the **me** is the organized set of attitudes to which they respond [@mead1934, §§ 20, 22]. The [social selves chapter](#sec:c4) develops the comparison with Blake’s Albion and the Four Zoas.
 
