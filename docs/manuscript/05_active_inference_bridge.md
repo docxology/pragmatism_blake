@@ -30,13 +30,13 @@ Blake's *America a Prophecy* (1793) can be read alongside a model of free energy
 
 **Urizen and rigid expectations.** Albion's Angel sends out plagues, which recoil before Urizen appears (*America*, plate 14, lines 18–20 and 35; Erdman 56). Urizen later opens his stores of ice and snow (*America*, plate 16, lines 9–10; Erdman 57) [@blake_america; @erdman1988]. This second image suggests a model that gives prior beliefs greater weight than incoming observations.
 
-The illustration in @fig:orc_urizen pairs these readings.
+The [Orc and Urizen illustration](#fig:orc_urizen) pairs these readings.
 
 ![*Orc and Urizen.* An AI-generated illustration contrasting Orc's red flames with Urizen's stores of ice and snow. The juxtaposition illustrates a proposed comparison between model revision and rigid expectations.](figures/orc_urizen_dynamics.png){#fig:orc_urizen}
 
 ### Nine Interpretive Correspondences
 
-The three vertices in @fig:triadic_bridge organize proposed comparisons among Blake's imagery, pragmatist accounts of inquiry, and models of perception and action. The diagram presents six convergence themes. The nine topics in @tbl:nine_correspondences organize the comparisons made in this chapter.
+The three vertices in the [triadic diagram](#fig:triadic_bridge) organize proposed comparisons among Blake's imagery, pragmatist accounts of inquiry, and models of perception and action. The diagram presents six convergence themes. The nine topics in the [atlas](#tbl:nine_correspondences) organize the comparisons made in this chapter.
 
 ![*The Triadic Synthesis: Blake × Pragmatism × Active Inference.* Six themes connect the three vertices. The symbols are visual shorthand for proposed readings. The project generates this diagram with `generate_triadic_bridge()` in `src/figures.py`. Project-authored figure, CC BY 4.0.](figures/triadic_bridge.png){#fig:triadic_bridge}
 
@@ -68,7 +68,7 @@ The manuscript compares Blake's “doors of perception” with the Markov blanke
 
 Peirce describes inquiry as the effort to settle a genuine doubt [@peirce1877, sec. IV]. This chapter compares that process with how a modeled agent revises expectations after an unexpected observation. The comparison concerns how inquiry begins and how evidence can change a belief.
 
-Peirce distinguishes four ways of settling belief [@peirce1877, sec. V]. The last column of @tbl:fe_strategies asks how each account might inform a comparison with belief revision.
+Peirce distinguishes four ways of settling belief [@peirce1877, sec. V]. The last column of the [belief-fixing methods table](#tbl:fe_strategies) asks how each account might inform a comparison with belief revision.
 
 | Peirce’s method | How it settles belief | Question for the comparison |
 |----------------|-----------------------|-----------------------------|
@@ -89,7 +89,7 @@ This chapter compares revising expectations in response to observations with Pei
 
 #### 4. The Four Zoas as an Analogy for Factorization
 
-The literary comparison in @tbl:four_zoas places each Zoa beside a role in a generative model or its inference procedure.
+The [Four Zoas table](#tbl:four_zoas) places each Zoa beside a role in a generative model or its inference procedure.
 
 | Zoa | Cognitive Faculty | Model Analogue |
 |-----|------------------|----------------|
@@ -140,7 +140,7 @@ The pragmatist–enactivist–active inference pipeline thus runs from Peirce's 
 
 ### The Enduring Memes: A Triple Convergence of Thought
 
-The seven rows of @tbl:enduring_memes bring documented pragmatist positions into conversation with Blake’s literary images. The final column gives proposed comparisons with Active Inference.
+The [seven themes](#tbl:enduring_memes) bring documented pragmatist positions into conversation with Blake’s literary images. The final column gives proposed comparisons with Active Inference.
 
 | Theme | Historical source | Blake | Proposed Active Inference comparison |
 |-------|-------------------|-------|--------------------------------------|
