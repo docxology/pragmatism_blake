@@ -30,9 +30,9 @@ For fixed observations and a fixed model, updating $q(x)$ to minimize $F$ reduce
 
 #### *America a Prophecy* as a Case Study in Free Energy Dynamics
 
-Blake's *America a Prophecy* (1793) can be read alongside a model of free energy dynamics.[@blake_america] The poem's central conflict—between Orc (revolutionary energy) and Urizen (repressive reason)—provides material for an Active Inference reading:
+In Blake's *America a Prophecy* (1793), Albion's Angel confronts Orc (plate 7, lines 1–7). Orc replies by denouncing Urizen's commands (plate 8, lines 1–5) [@blake_america; @erdman1988, pp. 53–54]. Urizen appears on the closing plate (plate 16, lines 1–10) [@erdman1988, p. 57]. The chapter pairs Orc and Urizen in an Active Inference reading of model revision and rigid expectations.
 
-**Orc and model revision.** Orc's red flames suggest the disruption that can prompt a revision of settled expectations. The poem provides an analogy for encountering evidence an existing model handles poorly.
+**Orc and model revision.** Orc's red flames sweep around the shores (plate 14, lines 25–27) [@erdman1988, p. 56]. The image suggests how a disruption can prompt a revision of settled expectations. The poem provides an analogy for encountering evidence an existing model handles poorly.
 
 **Urizen and rigid expectations.** Albion's Angel sends out plagues, which recoil before Urizen appears (*America*, plate 14, lines 18–20 and 35; Erdman 56). Urizen later opens his stores of ice and snow (*America*, plate 16, lines 9–10; Erdman 57) [@blake_america; @erdman1988]. This second image suggests a model that gives prior beliefs greater weight than incoming observations.
 
