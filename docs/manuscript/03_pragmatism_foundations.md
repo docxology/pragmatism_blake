@@ -165,7 +165,7 @@ Brandom’s **inferentialist semantics** explains conceptual content through the
 
 ### Cornel West: Prophetic Pragmatism
 
-West’s **prophetic pragmatism** brings pragmatist attention to practice to bear on social criticism, power, and the prospects for democratic transformation. West examines the tradition’s political and cultural commitments in *The American Evasion of Philosophy* and connects his own project to religious and critical traditions [@west1989; @west1993].
+West’s **prophetic pragmatism** brings pragmatist attention to practice to bear on social criticism, power, and the prospects for democratic transformation. West examines the tradition’s political and cultural commitments in *The American Evasion of Philosophy* and connects his own project to religious and critical traditions [@west1989; @west1993]. In his 2023 afterword to *Prophetic Leadership and Visionary Hope*, West acknowledges Emerson’s influence on his prophetic pragmatism and credits Herman Melville and Anton Chekhov with shaping it more strongly [@west2023afterword, p. 197].
 
 ## Core Themes
 
