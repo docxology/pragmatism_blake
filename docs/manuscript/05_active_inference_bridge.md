@@ -50,15 +50,15 @@ The three vertices in the [triadic diagram](#fig:triadic_bridge) organize propos
 
 | Theme | Blake | Pragmatism | Active Inference |
 |-------|-------|-----------|-----------------|
-| **Boundary** | Doors of Perception | Organism-environment transaction (Dewey) | Markov blanket $b=(s,a)$ |
-| **Vision** | Fourfold Vision | Pluralism and fallibilism (James, Peirce) | Hierarchical depth of generative model |
-| **States** | Newton's Sleep | Dogmatism / Tenacity (Peirce) | Greater weight on prior expectations than on sensory evidence |
-| **Imagination** | "Human Existence itself" | Ideas as tools (James, Dewey) | Generative model $p(o, \theta)$ |
-| **Time** | "Eternity in an Hour" | Temporal horizon of inquiry (Peirce) | Planning over multiple time horizons |
-| **Space** | "World in a Grain of Sand" | Radical empiricism—relations as experienced (James) | Generative models at multiple scales |
-| **Action** | Cleansing the Doors | Method of Science / experimental inquiry (Peirce, Dewey) | Policy selection using expected free energy $G(\pi)$ |
-| **Collectives** | Building Jerusalem | Community of inquirers (Peirce) / Democracy (Dewey) | Thinking through other minds |
-| **Architecture** | Four Zoas | Themes selected in the foundations chapter | Illustrative analogy with factorized inference |
+| **Boundary** | Doors of perception (*The Marriage of Heaven and Hell*, plate 14) [@blake_mhh; @erdman1988, p. 39] | Organism-environment transaction (Dewey) | Markov blanket $b=(s,a)$ |
+| **Vision** | Fourfold vision (letter to Thomas Butts, 22 November 1802, verse lines 83–86) [@erdman1988, p. 722] | Pluralism and fallibilism (James, Peirce) | Hierarchical depth of generative model |
+| **States** | Newton’s Sleep (same letter, verse line 88) [@erdman1988, p. 722] | Dogmatism / Tenacity (Peirce) | Greater weight on prior expectations than on sensory evidence |
+| **Imagination** | “Human Existence itself” (*Milton*, M32.32) [@erdman1988, p. 132] | Ideas as tools (James, Dewey) | Generative model $p(o, \theta)$ |
+| **Time** | “Eternity in an hour” (*Auguries of Innocence*, line 4) [@blake_auguries; @erdman1988, p. 490] | Inquiry and eventual agreement (Peirce) [@peirce1878, § IV] | Planning over multiple time horizons |
+| **Space** | “World in a Grain of Sand” (*Auguries of Innocence*, line 1) [@blake_auguries; @erdman1988, p. 490] | Radical empiricism—relations as experienced (James) | Generative models at multiple scales |
+| **Action** | Cleansing the doors (*The Marriage of Heaven and Hell*, plate 14) [@blake_mhh; @erdman1988, p. 39] | Method of Science / experimental inquiry (Peirce, Dewey) | Policy selection using expected free energy $G(\pi)$ |
+| **Collectives** | Building Jerusalem (*Milton*, preface, lines 15–16) [@erdman1988, p. 96] | Community of inquirers (Peirce) / Democracy (Dewey) | Thinking through other minds |
+| **Architecture** | The four Mighty Ones (*The Four Zoas*, Night I) [@erdman1988, p. 300] | Themes selected in the foundations chapter | Illustrative analogy with factorized inference |
 
 : Triadic Synthesis Atlas: Nine Blake–Pragmatism–Active Inference correspondences. {#tbl:nine_correspondences}
 
@@ -156,10 +156,10 @@ The [seven themes](#tbl:enduring_memes) bring documented pragmatist positions in
 |-------|-------------------|-------|--------------------------------------|
 | Theories as instruments | James [@james1907, lecture II] | Los takes creation as his task (*Jerusalem*, plate 10, lines 20–21) [@blake_jerusalem; @erdman1988, p. 153] | Generative models as instruments |
 | Practical consequences of belief | Peirce [@peirce1878, sec. II] and James [@james1907, lecture II] | Imagining before proof (*The Marriage of Heaven and Hell*, plate 8) [@blake_mhh; @erdman1988, p. 36] | Forecasting skill as a proposed comparison [@beni2024, sec. 6.2] |
-| Eventual agreement in inquiry | Peirce [@peirce1878, sec. IV] | Building Jerusalem | How agreement among modeled agents might develop |
+| Eventual agreement in inquiry | Peirce [@peirce1878, sec. IV] | Building Jerusalem (*Milton*, preface, lines 15–16) [@erdman1988, p. 96] | How agreement among modeled agents might develop |
 | Learning through action and its consequences | Dewey [@dewey1916, ch. 11] | Illuminated printing | Perception and action as a cycle |
-| Mutually supporting lines of reasoning | Peirce’s cable image [@peirce1868, p. 141] | The Four Zoas’ integration | Distributed inference |
+| Mutually supporting lines of reasoning | Peirce’s cable image [@peirce1868, p. 141] | The four Zoas rise into Albion’s bosom (*Jerusalem*, plate 96, lines 41–43) [@blake_jerusalem; @erdman1988, p. 256] | Distributed inference |
 | Critique of the mind as a mirror | Rorty [@rorty1979, p. 12] | Los challenges reasoning and comparison (*Jerusalem*, plate 10, line 21) [@blake_jerusalem; @erdman1988, p. 153] | The perspective afforded by a particular model |
-| Democracy as an ideal for community life | Dewey [@dewey1927, ch. 5] | Universal Brotherhood of Eden | How modeled agents might coordinate |
+| Democracy as an ideal for community life | Dewey [@dewey1927, ch. 5] | “Universal Brotherhood of Eden” (*The Four Zoas*, Night I) [@erdman1988, p. 300] | How modeled agents might coordinate |
 
 : Seven pragmatist themes with literary and modeling comparisons. {#tbl:enduring_memes}
