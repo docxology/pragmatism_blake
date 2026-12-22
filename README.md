@@ -67,7 +67,7 @@ Blake and the pragmatists—Peirce, James, Dewey, and the neopragmatists—share
 | `04d` | Social Selves and Collectives | Mead's social self ↔ Blake's Albion |
 | `04e` | Neopragmatism and Blake | Rorty, Brandom, Putnam ↔ Blake's system-making |
 | `04f` | Synergetics & Operationalism | Fuller, Bridgman, Urner ↔ Blake's method |
-| `05` | Active Inference Bridge | Probabilistic models as an interpretive framework |
+| `05` | [Active Inference Bridge](docs/manuscript/05_active_inference_bridge.md) | Probabilistic models as an interpretive framework |
 | `06` | Conclusion | Summary, implications, future directions |
 | `07` | America Prophecy Text | Full plaintext of *America a Prophecy* |
 
@@ -98,4 +98,5 @@ graph TD
 
 - [Project documentation](docs/README.md)
 - [Manuscript sources](docs/manuscript/README.md)
+- [Bridge illustration and archive custody](docs/figures.md#orc-urizen-dynamics)
 - [Agent guidance](AGENTS.md)
