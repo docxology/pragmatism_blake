@@ -8,6 +8,7 @@
 | `correspondence_matrix.md` | The correspondence between Blake's terms and the pragmatist ones |
 | `america_guide.md` | The guide to the American-pragmatism side of the synthesis |
 | `figures.md`, `rendering.md` | What the figures are, and how the manuscript is rendered |
+| [`api/`](api/README.md) | The package exports, script and file interfaces, and the handoff to Template |
 | `contributing.md` | How to work in this repository |
 
 ## Rules
