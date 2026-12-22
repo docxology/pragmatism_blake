@@ -194,9 +194,9 @@ def _build_genealogy_graph() -> tuple[
         # First gen internal
         ("C. Wright", "Peirce"), ("C. Wright", "James"),
         ("Peirce", "James"),
-        # First->Second gen
+        # Links within and between the classical generations
         ("Peirce", "Dewey"), ("James", "Dewey"),
-        ("James", "Mead"), ("James", "Addams"),
+        ("James", "Mead"), ("Addams", "James"),
         ("Dewey", "Mead"), ("Dewey", "Addams"),
         # Second->Transitional/Neo
         ("Dewey", "Quine"), ("Dewey", "Rorty"),
@@ -302,18 +302,21 @@ def generate_genealogy_pedigree(output_dir: Path) -> Path:
             color="#EEEEEE", linewidth=0.8, zorder=0,
         )
 
+    # Match edge clipping to the size of the drawn nodes.
+    node_size = 1100
+
     # Normal edges (solid, gray)
     nx.draw_networkx_edges(
-        G, pos, edgelist=normal_edges, ax=ax,
+        G, pos, edgelist=normal_edges, ax=ax, node_size=node_size,
         edge_color="#BBBBBB", arrows=True,
-        arrowsize=12, width=1.0, alpha=0.6,
+        arrowsize=12, width=1.0, alpha=0.6, min_target_margin=20,
         connectionstyle="arc3,rad=0.05",
     )
     # Blake edges (dashed, red)
     nx.draw_networkx_edges(
-        G, pos, edgelist=blake_edges, ax=ax,
+        G, pos, edgelist=blake_edges, ax=ax, node_size=node_size,
         edge_color="#C41E3A", arrows=True,
-        arrowsize=14, width=2.0, alpha=0.8,
+        arrowsize=14, width=2.0, alpha=0.8, min_target_margin=20,
         style="dashed",
         connectionstyle="arc3,rad=0.1",
     )
@@ -341,7 +344,7 @@ def generate_genealogy_pedigree(output_dir: Path) -> Path:
     # Nodes
     nx.draw_networkx_nodes(
         G, pos, ax=ax, node_color=node_colors,
-        node_size=1100, edgecolors="white", linewidths=2.5,
+        node_size=node_size, edgecolors="white", linewidths=2.5,
     )
     # Labels
     nx.draw_networkx_labels(
@@ -370,16 +373,16 @@ def generate_genealogy_pedigree(output_dir: Path) -> Path:
         mpatches.Patch(color="#228B22", label="Active Inference"),
         Line2D(
             [0], [0], color="#BBBBBB", linewidth=1.5,
-            label="Historical influence",
+            label="Proposed historical relationships",
         ),
         Line2D(
             [0], [0], color="#C41E3A", linewidth=2,
             linestyle="dashed", label="Structural convergence",
         ),
     ]
-    ax.legend(
-        handles=legend_items, loc="lower left", fontsize=14,
-        framealpha=0.9, facecolor="#FFFFFF", ncol=2,
+    fig.legend(
+        handles=legend_items, loc="lower center", bbox_to_anchor=(0.5, 0.08),
+        fontsize=14, framealpha=0.9, facecolor="#FFFFFF", ncol=3,
     )
 
     ax.set_title(
@@ -391,7 +394,7 @@ def generate_genealogy_pedigree(output_dir: Path) -> Path:
     # Footnote explaining edge semantics
     fig.text(
         0.50, 0.01,
-        "Solid arrows = documented historical influence.\n"
+        "Solid grey arrows = proposed historical relationships.\n"
         "Dashed red arrows = structural convergence\n"
         "identified in this study (not historical causation). "
         "Labels (C1\u2013C4, AIF) indicate convergence dimensions.",
@@ -400,7 +403,7 @@ def generate_genealogy_pedigree(output_dir: Path) -> Path:
     )
 
     ax.axis("off")
-    plt.tight_layout()
+    fig.tight_layout(rect=(0, 0.21, 1, 1))
 
     path = output_dir / "genealogy_pedigree.png"
     fig.savefig(
