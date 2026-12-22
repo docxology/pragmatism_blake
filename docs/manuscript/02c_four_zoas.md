@@ -50,7 +50,7 @@ The Fall, in formal terms, is the transition from *integrated inference* to a *m
 
 Urizen emerges "leprous" from "his holy shrine" to pour "storèd snows" upon the Atlantic. This illustration visualizes the cognitive pathology Blake terms "Newton's Sleep": the forceful imposition of frozen, rigid priors (the snows and ice) attempting to suppress the energetic prediction errors (Orc's fires) burning below.
 
-![*Urizen Descends.* Urizen pours storèd snows upon the Atlantic. *America a Prophecy*, Plate 15–16; Erdman 56–57.](figures/urizen_descends.png){#fig:urizen_descends}
+![*Urizen Descends.* Urizen pours snow over the Atlantic. *America a Prophecy*, Am16.3–11, Erdman p. 57.](figures/urizen_descends.png){#fig:urizen_descends}
 
 ### Building Jerusalem: Apocalyptic Re-Integration of the Factorized Model
 
