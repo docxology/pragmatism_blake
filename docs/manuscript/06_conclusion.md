@@ -15,7 +15,7 @@ This manuscript traces six structural convergences between William Blake’s vis
 
 2. **[Truth as Living Process](#sec:c2)**: The manuscript reads Blake’s “What is now proved was once, only imagin’d” [@blake_mhh; @erdman1988, p. 36] alongside James’s account of how ideas are tested in experience. The recoil of the plagues amid the fires in *America* illustrates how an action can transform its circumstances [@blake_america; @erdman1988, p. 56].
 
-3. **[Experience as Transaction](#sec:c3)**: Dewey's transactional experience and Blake's Doors of Perception both reject the inner theater. Boston’s Angel asks who keeps the generous from experience [@blake_america; @erdman1988, p. 55]. The burning of the five gates offers a literary image of restoring that engagement [@blake_america; @erdman1988, p. 58].
+3. **[Experience as Transaction](#sec:c3)**: The manuscript compares Dewey’s criticism of the spectator theory of knowledge [@dewey1929, ch. 1] with Blake’s image of looking out from a self-enclosed cavern in *The Marriage of Heaven and Hell* (plate 14) [@blake_mhh; @erdman1988, p. 39]. Boston’s Angel asks who keeps the generous from experience [@blake_america; @erdman1988, p. 55]. The burning of the five gates offers a literary image of restoring that engagement [@blake_america; @erdman1988, p. 58].
 
 4. **[Social Selves and Collectives](#sec:c4)**: Mead's social self and Blake's Albion both ground identity in community. The Thirteen Angels descend to stand beside Washington, Paine and Warren [@blake_america; @erdman1988, p. 55]. The episode offers a comparison with Mead’s account of how a person responds to a community’s shared attitudes.
 
