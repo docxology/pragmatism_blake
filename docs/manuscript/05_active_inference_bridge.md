@@ -72,7 +72,7 @@ Four additional rows identify questions for the reading. Vision asks how a readi
 
 #### 1. The Doors as Markov Blanket: The Topography of Perception
 
-The manuscript compares Blake's “doors of perception” with the Markov blanket because both prompt questions about how a boundary mediates interaction [@friedman2026]. In the model, the blanket specifies conditional independence. Revising beliefs in response to observations supplies the analogy for “cleansing” the doors.
+The manuscript compares Blake's “doors of perception” with the Markov blanket because both prompt questions about how a boundary mediates interaction [@friedman2026, p. 20]. In the model, the blanket specifies conditional independence. Revising beliefs in response to observations supplies the analogy for “cleansing” the doors.
 
 #### 2. Inquiry and the Fixation of Belief {#inquiry-as-free-energy-minimization-the-engine-of-belief-updating}
 
