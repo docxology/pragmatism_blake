@@ -42,8 +42,8 @@ Manuscript image references such as `figures/…` resolve against `output/` at r
 - **File**: `output/figures/genealogy_pedigree.png`
 - **Generator**: `generate_genealogy_pedigree()`
 - **Type**: Directed graph (networkx)
-- **Content**: Top-down pedigree of intellectual lineages: Blake era → Classical Pragmatism → Neopragmatism → Active Inference, with Synergetics lineage alongside
-- **Used in**: `03_pragmatism_foundations.md`
+- **Content**: Six tiers organize the reading guide. Solid grey arrows mark proposed historical relationships. The kind and strength of evidence vary by pair. Dashed red arrows mark the manuscript’s interpretive comparisons with Blake.
+- **Used in**: [The Genealogy of Pragmatism](manuscript/03_pragmatism_foundations.md#the-genealogy-of-pragmatism)
 
 ### Triadic Bridge Diagram
 
