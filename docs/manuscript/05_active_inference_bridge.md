@@ -157,7 +157,7 @@ The [seven themes](#tbl:enduring_memes) bring documented pragmatist positions in
 | Theories as instruments | James [@james1907, lecture II] | Los takes creation as his task (*Jerusalem*, plate 10, lines 20–21) [@blake_jerusalem; @erdman1988, p. 153] | Generative models as instruments |
 | Practical consequences of belief | Peirce [@peirce1878, sec. II] and James [@james1907, lecture II] | Imagining before proof (*The Marriage of Heaven and Hell*, plate 8) [@blake_mhh; @erdman1988, p. 36] | Forecasting skill as a proposed comparison [@beni2024, sec. 6.2] |
 | Eventual agreement in inquiry | Peirce [@peirce1878, sec. IV] | Building Jerusalem (*Milton*, preface, lines 15–16) [@erdman1988, p. 96] | How agreement among modeled agents might develop |
-| Learning through action and its consequences | Dewey [@dewey1916, ch. 11] | Illuminated printing | Perception and action as a cycle |
+| Learning through action and its consequences | Dewey [@dewey1916, ch. 11] | Blake’s 1793 prospectus for illuminated printing [@blake1793prospectus, pp. 692–693] | Perception and action as a cycle |
 | Mutually supporting lines of reasoning | Peirce’s cable image [@peirce1868, p. 141] | The four Zoas rise into Albion’s bosom (*Jerusalem*, plate 96, lines 41–43) [@blake_jerusalem; @erdman1988, p. 256] | Distributed inference |
 | Critique of the mind as a mirror | Rorty [@rorty1979, p. 12] | Los challenges reasoning and comparison (*Jerusalem*, plate 10, line 21) [@blake_jerusalem; @erdman1988, p. 153] | The perspective afforded by a particular model |
 | Democracy as an ideal for community life | Dewey [@dewey1927, ch. 5] | “Universal Brotherhood of Eden” (*The Four Zoas*, Night I) [@erdman1988, p. 300] | How modeled agents might coordinate |

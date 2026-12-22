@@ -47,7 +47,7 @@ Dewey treats the continuity and interaction of experiences as central to their e
 
 #### For Aesthetics and the Practice of Making
 
-In *Art as Experience*, Dewey connects making and appreciation through the relation between doing and undergoing [@dewey1934, ch. 3]. Blake’s practice of developing text and image together offers a comparison for that account. This manuscript uses the comparison to ask how making a work changes what the maker and reader can perceive.
+In *Art as Experience*, Dewey connects making and appreciation through the relation between doing and undergoing [@dewey1934, ch. 3]. In his 1793 prospectus, Blake presents his printing method as bringing together painter and poet and lists *America a Prophecy* among the works offered in illuminated printing [@blake1793prospectus, pp. 692–693]. Read alongside Dewey, Blake’s account raises a question about how making a work changes what its maker and readers can perceive.
 
 #### For Artificial Intelligence and the Design of Active Agents
 
