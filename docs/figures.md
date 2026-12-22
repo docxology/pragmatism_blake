@@ -14,11 +14,11 @@ Manuscript image references such as `figures/…` resolve against `output/` at r
 
 ### Shores of Revolution
 
-- **File**: `figures/shores_of_revolution.png`
+- **File**: [`figures/shores_of_revolution.png`](../figures/shores_of_revolution.png)
 - **Type**: AI-generated illustration
-- **Source**: *America a Prophecy*, Plate 5, lines 4–9
-- **Content**: Washington, Paine, and Warren as "terrible men" confronting the storm of Urizenic law
-- **Used in**: `01_introduction.md`
+- **Textual reference**: [*America a Prophecy*](https://blake.lib.asu.edu/html/america_a_prophecy.html#Am9.9;E54), Am9.9–11, Erdman p. 54.
+- **Content**: Washington, Paine, and Warren on the stormy shore.
+- **Used in**: [Introduction](manuscript/01_introduction.md)
 
 ### Correspondence Heatmap
 
@@ -31,11 +31,11 @@ Manuscript image references such as `figures/…` resolve against `output/` at r
 
 ### Urizen Descends
 
-- **File**: `figures/urizen_descends.png`
+- **File**: [`figures/urizen_descends.png`](../figures/urizen_descends.png)
 - **Type**: AI-generated illustration
-- **Source**: *America a Prophecy*, Plates 15–16
-- **Content**: Urizen descending "leprous" to pour "storèd snows" on the Atlantic
-- **Used in**: `02c_four_zoas.md`
+- **Textual reference**: [*America a Prophecy*](https://blake.lib.asu.edu/html/america_a_prophecy.html#Am16.3;E57), Am16.3–11, Erdman p. 57.
+- **Content**: Urizen descends and pours out snow over the Atlantic.
+- **Used in**: [The Four Zoas](manuscript/02c_four_zoas.md)
 
 ### Intellectual Genealogy Pedigree
 
@@ -76,26 +76,26 @@ The project records identify the illustration as AI-generated. Its generator, pr
 
 ### Five Gates Consumed
 
-- **File**: `figures/five_gates_consumed.png`
+- **File**: [`figures/five_gates_consumed.png`](../figures/five_gates_consumed.png)
 - **Type**: AI-generated illustration
-- **Source**: *America a Prophecy*, Plates 17–18
-- **Content**: The five gates of law-built Heaven consumed by Orcian fire
-- **Used in**: `04c_experience_perception.md`
+- **Textual reference**: [*America a Prophecy*](https://blake.lib.asu.edu/html/america_a_prophecy.html#Am16.22;E58), Am16.19–23, Erdman p. 58.
+- **Content**: The five gates of the kings’ heaven burn.
+- **Used in**: [Experience and perception](manuscript/04c_experience_perception.md)
 
 ### Angels Descend
 
-- **File**: `figures/angels_descend.png`
+- **File**: [`figures/angels_descend.png`](../figures/angels_descend.png)
 - **Type**: AI-generated illustration
-- **Source**: *America a Prophecy*, Plates 9–10
-- **Content**: The thirteen colonial angels descending, rending their robes
-- **Used in**: `04d_social_selves.md`
+- **Textual reference**: [*America a Prophecy*](https://blake.lib.asu.edu/html/america_a_prophecy.html#Am12.1;E55), Am12.1–7, Erdman p. 55.
+- **Content**: The Thirteen Angels cast off their robes and scepters and descend to stand beside Washington, Paine, and Warren.
+- **Used in**: [Social selves](manuscript/04d_social_selves.md)
 
 ### Orc-Urizen Dynamics
 
 - **File**: [`figures/orc_urizen_dynamics.png`](../figures/orc_urizen_dynamics.png)
 - **Type**: AI-generated illustration
-- **Source**: *America a Prophecy*, cosmic duality
-- **Content**: Visual dialectic of revolutionary energy (Orc) vs. rational law (Urizen)
+- **Textual references**: In *America a Prophecy*, [Orc’s red flames](https://blake.lib.asu.edu/html/america_a_prophecy.html#Am14.25;E56) appear at Am14.25–27 (Erdman p. 56), and [Urizen’s snow and ice](https://blake.lib.asu.edu/html/america_a_prophecy.html#Am16.9;E57) at Am16.9–10 (Erdman p. 57).
+- **Content**: The illustration juxtaposes the two motifs for the chapter’s comparison.
 - **Used in**: [Active Inference bridge](manuscript/05_active_inference_bridge.md)
 
 The [March 5, 2026 deposit](https://zenodo.org/records/18807971) and the
