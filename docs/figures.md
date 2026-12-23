@@ -45,6 +45,22 @@ Manuscript image references such as `figures/…` resolve against `output/` at r
 - **Content**: Six tiers organize the reading guide. Solid grey arrows mark proposed historical relationships. The kind and strength of evidence vary by pair. Dashed red arrows mark the manuscript’s interpretive comparisons with Blake.
 - **Used in**: [The Genealogy of Pragmatism](manuscript/03_pragmatism_foundations.md#the-genealogy-of-pragmatism)
 
+The solid grey arrows group historical proposals. The dashed links show the
+manuscript’s interpretive comparisons with Blake. The source records
+distinguish mentorship, published reception, and institutional connections.
+For the Addams–James connection, the letters document James’s
+reception of Addams’s writings.
+
+| Pair | What the evidence establishes | Source |
+| --- | --- | --- |
+| Kant and James | James reconstructs and criticizes the Kantian account of space perception. | [James, *The Principles of Psychology*, vol. II, chapter XX, pp. 274–275](https://www.gutenberg.org/files/57634/57634-h/57634-h.htm) |
+| Darwin and Peirce | Peirce evaluates Darwin’s account and gives variation by chance a place in his own account of evolution. | [Peirce, *Evolutionary Love*, CP 6.297 and 6.302–6.304](https://www.cspeirce.com/menu/library/bycsp/evolove/evolove.htm) |
+| Addams and James | James acknowledges learning from Addams’s work in two letters addressed to her. | [September 17, 1902, pp. 2–3](https://digital.janeaddams.ramapo.edu/items/show/1118) and [December 13, 1909, p. 2](https://digital.janeaddams.ramapo.edu/items/show/3295) |
+| Dewey and Fuller | Dewey served on the Black Mountain College Advisory Council. Fuller taught at the 1948 summer session and directed the 1949 session. Their documented affiliations establish an institutional connection. | [1943–44 college announcements](https://collection.ashevilleart.org/objects-1/info/6589?page=1&sort=9) and [Black Mountain College Museum on Fuller](https://www.blackmountaincollege.org/buckminster-fuller/) |
+| Quine and Rorty | Rorty uses Quine’s critique of necessity, alongside Sellars’s critique of givenness, in his argument about privileged representations. | [Rorty, *Philosophy and the Mirror of Nature*, chapter IV](https://sites.pitt.edu/~rbrandom/Courses/Antirepresentationalism%20%282020%29/Texts/Rorty%20PMN.pdf#page=187) and [Rorty’s 2006 interview](https://www.pdcnet.org/collection/fshow?file_type=pdf&id=ypr_2006_0002_0091_0094&pdfname=ypr_2006_0002_0091_0094.pdf#page=1) |
+| Mead and West | West recalls reading Mead in a Harvard pragmatism course. | [West’s 1995 *Radical Philosophy* interview, p. 29](https://www.radicalphilosophyarchive.com/issue-files/rp71_interview_west.pdf#page=3) |
+| Rorty and Brandom | Brandom identifies Rorty as his doctoral adviser and credits him with introducing him to a broad understanding of pragmatism. | [Brandom, *Some Strands of Wittgenstein’s Normative Pragmatism*, p. 81](https://sites.pitt.edu/~rbrandom/Texts/Wittgenstein%20Disputatio.pdf#page=1) |
+
 ### Triadic Bridge Diagram
 
 - **File**: `output/figures/triadic_bridge.png`
