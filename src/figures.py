@@ -87,13 +87,19 @@ def generate_mosaic(
         except Exception as e:
             logger.warning("  Failed to load %s: %s", pf.name, e)
 
+    if not images:
+        logger.warning(
+            "No readable images found in %s; skipping mosaic", pages_dir
+        )
+        return None
+
     if len(images) < expected:
         logger.warning(
             "Only %d images loaded, expected %d",
             len(images), expected,
         )
         # Adjust grid to fit what we have
-        cols = min(cols, len(images))
+        cols = max(1, min(cols, len(images)))
         rows = (len(images) + cols - 1) // cols
 
     # Determine uniform cell size (use median aspect ratio)
@@ -124,6 +130,7 @@ def generate_mosaic(
     for r_img in resized:
         r_img.close()
 
+    output_dir.mkdir(parents=True, exist_ok=True)
     path = output_dir / "america_illuminated_mosaic.png"
     mosaic.save(path, "PNG", optimize=True)
     mosaic.close()

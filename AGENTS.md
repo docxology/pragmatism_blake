@@ -37,19 +37,23 @@ pragmatism_blake/
 ├── scripts/
 │   ├── build_manuscript.py   # Manuscript assembly
 │   ├── generate_figures.py   # Publication figure generation
+│   ├── prepare_render.py     # Publication preparation and resolved manuscript
 │   └── update_headings.py    # Heading consistency enforcement
 ├── src/
 │   ├── __init__.py
-│   ├── analysis.py           # Correspondence matrix, citation counting
+│   ├── analysis.py           # Correspondence matrix, citation analysis, word counts
 │   ├── figures.py            # All figure generation (heatmap, genealogy, triad, mosaic)
 │   ├── headings.py           # Heading update logic
-│   └── manuscript.py         # SECTIONS list, assembly, validation
+│   ├── manuscript.py         # Assembly, validation, and content metrics
+│   ├── publication.py        # Publication preparation and provenance outputs
+│   └── sections.py           # Canonical ordering of manuscript sections
 ├── tests/
-│   ├── test_analysis.py      # 30 tests: matrix, correspondences, citations, words
-│   ├── test_figures.py       # 9 tests: each figure type + generate_all
-│   ├── test_headings.py      # 7 tests: heading mapping and update logic
-│   ├── test_manuscript.py    # 60 tests: existence, structure, quality, cross-refs
-│   └── test_manuscript_module.py  # 12 tests: validate, count, assemble, write
+│   ├── test_analysis.py      # Matrix, correspondences, citations, words
+│   ├── test_figures.py       # Each figure type + generate_all
+│   ├── test_headings.py      # Heading mapping and update logic
+│   ├── test_manuscript.py    # Existence, structure, quality, cross-refs
+│   ├── test_manuscript_module.py  # Validate, count, assemble, write
+│   └── test_publication.py   # Publication preparation and provenance outputs
 ├── docs/                     # Project documentation
 ├── assets/                   # Static resources (illuminated plates)
 ├── figures/                  # Committed illustration plates (PNG)

@@ -7,11 +7,13 @@ counting citations, and analyzing manuscript section structure.
 
 import re
 from pathlib import Path
-from typing import Optional
+from typing import Iterator, Optional, Sequence
 
 import numpy as np
 
 from infrastructure.core.logging.utils import get_logger
+
+from .sections import SECTIONS
 
 logger = get_logger(__name__)
 
@@ -129,8 +131,23 @@ def get_strongest_correspondence(blake_theme: str) -> tuple[str, float]:
 # Citation Analysis — Pandoc [@key] Format
 # ============================================================================
 
-# Regex for Pandoc-style citations: [@citekey] or [@citekey, p. 42]
-_PANDOC_CITE_RE = re.compile(r'\[@([\w_]+)(?:,\s*[^]]*)?\]')
+# Pandoc citation groups: bracketed runs containing at least one @ citation.
+_PANDOC_CITE_GROUP_RE = re.compile(r'\[([^\[\]]*@[^\[\]]*)\]')
+
+# A citation key inside a group. Pandoc suppresses author names with a
+# leading hyphen, as in [-@key].
+_PANDOC_CITE_KEY_RE = re.compile(r'(?<![\w@])-?@([\w][\w:.#$%&+?<>~/-]*)')
+
+
+def _iter_pandoc_citation_keys(text: str) -> Iterator[str]:
+    """Yield every Pandoc citation key in text in encounter order.
+
+    Handles single citations (``[@key]``), grouped citations
+    (``[@a; @b]``), locators (``[@key, p. 42]``), and author-suppressed
+    citations (``[-@key]``).
+    """
+    for group in _PANDOC_CITE_GROUP_RE.finditer(text):
+        yield from _PANDOC_CITE_KEY_RE.findall(group.group(1))
 
 
 def count_pandoc_citations(text: str) -> dict[str, int]:
@@ -143,9 +160,8 @@ def count_pandoc_citations(text: str) -> dict[str, int]:
     Returns:
         Dictionary mapping citation keys to their occurrence counts.
     """
-    refs = _PANDOC_CITE_RE.findall(text)
     counts: dict[str, int] = {}
-    for ref in refs:
+    for ref in _iter_pandoc_citation_keys(text):
         counts[ref] = counts.get(ref, 0) + 1
     return counts
 
@@ -160,23 +176,62 @@ def get_unique_citations(text: str) -> set[str]:
     Returns:
         Set of unique citation key strings.
     """
-    return set(_PANDOC_CITE_RE.findall(text))
+    return set(_iter_pandoc_citation_keys(text))
 
 
-def get_all_citation_keys(manuscript_dir: Path) -> set[str]:
+# Markdown files that live alongside the sections but are never authored chapters.
+_NON_SECTION_MARKDOWN = frozenset({"README.md", "AGENTS.md", "preamble.md"})
+
+
+def _iter_section_files(
+    manuscript_dir: Path,
+    sections: Optional[Sequence[str]] = None,
+) -> Iterator[Path]:
+    """Yield the Markdown files that belong to the manuscript.
+
+    When ``sections`` is given, only those files are considered. Otherwise the
+    canonical section list is used when any of those files exist in the
+    directory; for ad-hoc directories (such as tests) numbered Markdown files
+    stand in for sections while prose documents are still skipped.
     """
-    Collect every unique ``[@key]`` citation across all manuscript sections.
+    if sections is not None:
+        names = list(sections)
+    else:
+        canonical = [
+            name for name in SECTIONS if (manuscript_dir / name).is_file()
+        ]
+        if canonical:
+            names = canonical
+        else:
+            names = sorted(
+                path.name for path in manuscript_dir.glob("*.md")
+                if path.name not in _NON_SECTION_MARKDOWN
+                and not path.name.startswith(".")
+                and path.name[0].isdigit()
+            )
+    for name in names:
+        path = manuscript_dir / name
+        if path.is_file():
+            yield path
+
+
+def get_all_citation_keys(
+    manuscript_dir: Path,
+    sections: Optional[Sequence[str]] = None,
+) -> set[str]:
+    """
+    Collect every unique ``[@key]`` citation across the manuscript sections.
 
     Args:
         manuscript_dir: Path to the manuscript directory.
+        sections: Optional explicit list of section filenames. Defaults to the
+            canonical manuscript sections that exist in ``manuscript_dir``.
 
     Returns:
         Set of all unique citation keys used in the manuscript.
     """
     all_keys: set[str] = set()
-    for md_file in sorted(manuscript_dir.glob("*.md")):
-        if md_file.name in ("config.yaml", "preamble.md"):
-            continue
+    for md_file in _iter_section_files(manuscript_dir, sections):
         text = md_file.read_text(encoding="utf-8")
         all_keys.update(get_unique_citations(text))
     logger.info("Found %d unique citation keys across manuscript", len(all_keys))  # noqa: E501
@@ -186,6 +241,7 @@ def get_all_citation_keys(manuscript_dir: Path) -> set[str]:
 def validate_citations_against_bib(
     manuscript_dir: Path,
     bib_path: Optional[Path] = None,
+    sections: Optional[Sequence[str]] = None,
 ) -> tuple[set[str], set[str]]:
     """
     Cross-check manuscript ``[@key]`` citations against ``references.bib``.
@@ -194,6 +250,8 @@ def validate_citations_against_bib(
         manuscript_dir: Path to the manuscript directory.
         bib_path: Path to the BibTeX file. Defaults to
             ``manuscript_dir / "references.bib"``.
+        sections: Optional explicit list of section filenames. Defaults to the
+            canonical manuscript sections that exist in ``manuscript_dir``.
 
     Returns:
         Tuple of (missing_from_bib, unused_in_manuscript).
@@ -210,7 +268,7 @@ def validate_citations_against_bib(
     else:
         logger.warning("BibTeX file not found: %s", bib_path)
 
-    ms_keys = get_all_citation_keys(manuscript_dir)
+    ms_keys = get_all_citation_keys(manuscript_dir, sections)
 
     missing = ms_keys - bib_keys
     unused = bib_keys - ms_keys
@@ -225,20 +283,23 @@ def validate_citations_against_bib(
     return missing, unused
 
 
-def count_citations_by_section(manuscript_dir: Path) -> dict[str, int]:
+def count_citations_by_section(
+    manuscript_dir: Path,
+    sections: Optional[Sequence[str]] = None,
+) -> dict[str, int]:
     """
     Count unique Pandoc citations ``[@key]`` in each manuscript section.
 
     Args:
         manuscript_dir: Path to the manuscript directory.
+        sections: Optional explicit list of section filenames. Defaults to the
+            canonical manuscript sections that exist in ``manuscript_dir``.
 
     Returns:
         Dictionary mapping section filenames to unique citation counts.
     """
     results = {}
-    for md_file in sorted(manuscript_dir.glob("*.md")):
-        if md_file.name in ("config.yaml", "preamble.md"):
-            continue
+    for md_file in _iter_section_files(manuscript_dir, sections):
         text = md_file.read_text(encoding="utf-8")
         unique = get_unique_citations(text)
         results[md_file.name] = len(unique)
@@ -267,20 +328,23 @@ def count_words(text: str) -> int:
     return len(clean.split())
 
 
-def word_counts_by_section(manuscript_dir: Path) -> dict[str, int]:
+def word_counts_by_section(
+    manuscript_dir: Path,
+    sections: Optional[Sequence[str]] = None,
+) -> dict[str, int]:
     """
     Calculate word counts for each manuscript section.
 
     Args:
         manuscript_dir: Path to the manuscript directory.
+        sections: Optional explicit list of section filenames. Defaults to the
+            canonical manuscript sections that exist in ``manuscript_dir``.
 
     Returns:
         Dictionary mapping section filenames to word counts.
     """
     results = {}
-    for md_file in sorted(manuscript_dir.glob("*.md")):
-        if md_file.name in ("config.yaml", "preamble.md"):
-            continue
+    for md_file in _iter_section_files(manuscript_dir, sections):
         text = md_file.read_text(encoding="utf-8")
         wc = count_words(text)
         results[md_file.name] = wc
@@ -288,17 +352,22 @@ def word_counts_by_section(manuscript_dir: Path) -> dict[str, int]:
     return results
 
 
-def total_word_count(manuscript_dir: Path) -> int:
+def total_word_count(
+    manuscript_dir: Path,
+    sections: Optional[Sequence[str]] = None,
+) -> int:
     """
     Calculate total word count across all manuscript sections.
 
     Args:
         manuscript_dir: Path to the manuscript directory.
+        sections: Optional explicit list of section filenames. Defaults to the
+            canonical manuscript sections that exist in ``manuscript_dir``.
 
     Returns:
         Total word count.
     """
-    counts = word_counts_by_section(manuscript_dir)
+    counts = word_counts_by_section(manuscript_dir, sections)
     total = sum(counts.values())
     logger.info("Total manuscript word count: %d", total)
     return total

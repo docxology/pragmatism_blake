@@ -147,3 +147,36 @@ class TestCrossReferences:
     def test_preamble_exists(self):
         """Manuscript preamble.md must exist."""
         assert (MANUSCRIPT_DIR / "preamble.md").exists()
+
+
+# ============================================================================
+# Documentation Contract Tests
+# ============================================================================
+
+class TestDocumentationContracts:
+    """Verify the maintained docs match the files they describe."""
+
+    def test_bibliography_count_matches_references(self):
+        """The documented bibliography count should match references.bib."""
+        bib_text = (MANUSCRIPT_DIR / "references.bib").read_text(
+            encoding="utf-8"
+        )
+        entry_count = len(re.findall(r'^@', bib_text, flags=re.MULTILINE))
+        guide = (PROJECT_ROOT / "docs/bibliography.md").read_text(
+            encoding="utf-8"
+        )
+        assert f"**{entry_count} BibTeX entries**" in guide
+
+    def test_architecture_lists_current_modules_and_suites(self):
+        """Architecture should name every source module, script, and test."""
+        architecture = (PROJECT_ROOT / "docs/architecture.md").read_text(
+            encoding="utf-8"
+        )
+        expected = [
+            *(p.name for p in (PROJECT_ROOT / "src").glob("*.py")
+              if p.name != "__init__.py"),
+            *(p.name for p in (PROJECT_ROOT / "scripts").glob("*.py")),
+            *(p.name for p in (PROJECT_ROOT / "tests").glob("test_*.py")),
+        ]
+        for name in expected:
+            assert name in architecture, f"{name} missing from architecture.md"

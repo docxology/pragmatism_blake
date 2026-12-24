@@ -19,22 +19,22 @@ This project follows the **template infrastructure** conventions. All contributi
 
 1. Create the markdown file in `docs/manuscript/` with a descriptive name following the numbering convention
 2. Add a `# Heading {#sec:label}` as the first line
-3. Add the filename to the `SECTIONS` list in `src/manuscript.py` (in correct order)
-4. Add the filename to the `EXPECTED_SECTIONS` list in `tests/test_manuscript.py` (mirrors `SECTIONS` from `src/manuscript.py`)
-5. Add a heading mapping to `HEADING_MAPPING` in `src/headings.py`
-6. Update the mermaid diagram in `docs/architecture.md`
-7. Run the [locked project tests](#testing).
+3. Add the filename to the `SECTIONS` list in `src/sections.py` (in correct order)
+4. Add a heading mapping to `HEADING_MAPPING` in `src/headings.py`
+5. Update the mermaid diagram in `docs/architecture.md`
+6. Run the [locked project tests](#testing).
+
+The test suite imports `SECTIONS` directly, so there is no separate expected-sections list to maintain.
 
 ### Splitting a Section
 
 When a section grows too large, split it into sub-files (e.g., `02_blake.md` → `02a`, `02b`, ...):
 
 1. Create the new sub-files
-2. Update `SECTIONS` in `src/manuscript.py`
-3. Update `EXPECTED_SECTIONS` in `tests/test_manuscript.py`
-4. Update `HEADING_MAPPING` in `src/headings.py`
-5. Delete the original file
-6. Update `docs/architecture.md` diagram
+2. Update `SECTIONS` in `src/sections.py`
+3. Update `HEADING_MAPPING` in `src/headings.py`
+4. Delete the original file
+5. Update `docs/architecture.md` diagram
 
 ---
 
@@ -68,9 +68,12 @@ Scripts in `scripts/` are **thin orchestrators**: they call functions from `src/
 
 All business logic lives in `src/`:
 
-- `analysis.py` — correspondence matrix, citation counting, word counting
+- `analysis.py` — correspondence matrix, citation analysis, word counting
 - `figures.py` — all figure generation
-- `manuscript.py` — section list, assembly, validation
+- `headings.py` — heading consistency updates
+- `manuscript.py` — manuscript assembly and validation
+- `publication.py` — publication preparation and provenance outputs
+- `sections.py` — canonical ordering of manuscript sections
 
 ### Testing
 
