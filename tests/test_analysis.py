@@ -139,6 +139,31 @@ class TestPandocCitationAnalysis:
         """Text without citations should return empty set."""
         assert get_unique_citations("No citations here.") == set()
 
+    def test_grouped_and_suppressed_citations(self):
+        """Grouped and author-suppressed citations should all be counted."""
+        text = "Text [-@peirce1877] and [@peirce1877; @james1907, p. 42]."
+        assert count_pandoc_citations(text) == {
+            "peirce1877": 2,
+            "james1907": 1,
+        }
+        assert get_unique_citations(text) == {"peirce1877", "james1907"}
+
+    def test_grouped_citations_with_locators(self):
+        """Every key in a grouped citation with locators should be extracted."""
+        text = "[@peirce1877, p. 42; @james1907, pp. 3-4]"
+        assert count_pandoc_citations(text) == {"peirce1877": 1, "james1907": 1}
+
+    def test_missing_key_second_in_group_is_reported(self, tmp_path):
+        """A missing key that appears second in a group should be reported."""
+        (tmp_path / "01_intro.md").write_text("[@peirce1877; @missing2000]")
+        bib_path = tmp_path / "references.bib"
+        bib_path.write_text(
+            "@article{peirce1877,\n  title={Fixation},\n}\n"
+        )
+        missing, unused = validate_citations_against_bib(tmp_path, bib_path)
+        assert missing == {"missing2000"}
+        assert unused == set()
+
     def test_get_all_citation_keys(self, tmp_path):
         """Should collect all unique keys across all .md files."""
         (tmp_path / "01.md").write_text("Hello[@peirce1877]")
@@ -270,3 +295,33 @@ class TestSectionLevelAnalysis:
         (tmp_path / "preamble.md").write_text("should not appear")
         counts = word_counts_by_section(tmp_path)
         assert "preamble.md" not in counts
+
+    def test_section_scans_ignore_non_section_markdown(self, tmp_path):
+        """README, AGENTS, and draft notes should not count as sections."""
+        (tmp_path / "01_introduction.md").write_text(
+            "Alpha [@peirce1877] beta"
+        )
+        (tmp_path / "README.md").write_text(
+            "Readme [@not_a_citation] words words"
+        )
+        (tmp_path / "AGENTS.md").write_text("Agent [@also_ignored]")
+        (tmp_path / "draft_notes.md").write_text("Draft [@draft_key]")
+
+        assert get_all_citation_keys(tmp_path) == {"peirce1877"}
+        assert count_citations_by_section(tmp_path) == {
+            "01_introduction.md": 1
+        }
+        counts = word_counts_by_section(tmp_path)
+        assert set(counts) == {"01_introduction.md"}
+        assert total_word_count(tmp_path) == counts["01_introduction.md"]
+
+    def test_total_word_count_matches_declared_sections(self):
+        """Total word count should equal the sum over the declared sections."""
+        from src.manuscript import SECTIONS
+
+        manuscript_dir = Path(__file__).resolve().parent.parent / "docs/manuscript"  # noqa: E501
+        counts = word_counts_by_section(manuscript_dir)
+        assert set(counts) == set(SECTIONS)
+        assert total_word_count(manuscript_dir) == sum(
+            counts[name] for name in SECTIONS
+        )

@@ -58,6 +58,48 @@ def test_generate_mosaic_with_files(tmp_path):
     assert path.exists()
 
 
+def test_generate_mosaic_returns_none_when_plates_unreadable(tmp_path):
+    """A directory of corrupt plates should degrade gracefully."""
+    assets_dir = tmp_path / "assets" / "america_pages"
+    assets_dir.mkdir(parents=True)
+    (assets_dir / "broken.png").write_bytes(b"not a png")
+
+    assert figures.generate_mosaic(tmp_path, project_root=tmp_path) is None
+
+
+def test_generate_mosaic_skips_unreadable_plates(tmp_path):
+    """A mix of valid and corrupt plates should still produce a mosaic."""
+    assets_dir = tmp_path / "assets" / "america_pages"
+    assets_dir.mkdir(parents=True)
+    Image.new("RGB", (10, 10), "red").save(assets_dir / "valid.png")
+    (assets_dir / "broken.png").write_bytes(b"not a png")
+
+    path = figures.generate_mosaic(tmp_path, project_root=tmp_path)
+    assert path is not None
+    assert path.exists()
+
+
+def test_generate_mosaic_creates_missing_output_dir(tmp_path):
+    """A nested output directory should be created before saving."""
+    assets_dir = tmp_path / "assets" / "america_pages"
+    assets_dir.mkdir(parents=True)
+    Image.new("RGB", (10, 10), "red").save(assets_dir / "page.png")
+    output_dir = tmp_path / "new" / "nested" / "figures"
+
+    path = figures.generate_mosaic(output_dir, project_root=tmp_path)
+    assert path is not None
+    assert path == output_dir / "america_illuminated_mosaic.png"
+    assert path.exists()
+
+
+def test_generate_mosaic_does_not_create_dir_without_pages(tmp_path):
+    """No source pages should return None without creating output_dir."""
+    output_dir = tmp_path / "new" / "nested" / "figures"
+
+    assert figures.generate_mosaic(output_dir, project_root=tmp_path) is None
+    assert not output_dir.exists()
+
+
 def test_generate_all_figures(tmp_path):
     assets_dir = tmp_path / "assets" / "america_pages"
     assets_dir.mkdir(parents=True)
