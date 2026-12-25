@@ -114,10 +114,13 @@ graph TD
 
 ### `src/figures.py`
 
-- `generate_correspondence_heatmap()` → dendrogram-clustered heatmap (Fig. 2)
-- `build_genealogy_graph()` / `generate_genealogy_pedigree()` → intellectual genealogy (Fig. 3)
-- `generate_triadic_bridge()` → Blake↔Pragmatism↔Active Inference bridge diagram (Fig. 5)
-- `generate_mosaic()` → composite of *America* illuminated pages (Fig. 7)
+- `generate_correspondence_heatmap()` → dendrogram-clustered heatmap (Fig. 2, `#fig:correspondence_heatmap`)
+- `_build_genealogy_graph()` / `generate_genealogy_pedigree()` → intellectual genealogy (Fig. 6, `#fig:genealogy_pedigree`)
+- `generate_triadic_bridge()` → Blake↔Pragmatism↔Active Inference bridge diagram (Fig. 11, `#fig:triadic_bridge`)
+- `generate_mosaic()` → composite of *America* illuminated pages (Fig. 1, `#fig:america_mosaic`)
+
+Figure numbers follow the assembled manuscript order in `src/sections.py`;
+use the stable `#fig:` labels when locating figures in the rendered paper.
 
 ### `src/headings.py`
 

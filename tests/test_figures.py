@@ -1,10 +1,20 @@
 """Tests for figures.py module."""
+import io
+
 import matplotlib
 matplotlib.use("Agg")  # Must be set before importing figures
+import pytest
 
 from PIL import Image
 
 from src import figures
+
+
+def _truncated_png_bytes() -> bytes:
+    """Return PNG bytes with a valid header but a truncated pixel body."""
+    buffer = io.BytesIO()
+    Image.new("RGB", (64, 64), "red").save(buffer, format="PNG")
+    return buffer.getvalue()[:60]
 
 
 def test_build_genealogy_graph():
@@ -90,6 +100,50 @@ def test_generate_mosaic_creates_missing_output_dir(tmp_path):
     assert path is not None
     assert path == output_dir / "america_illuminated_mosaic.png"
     assert path.exists()
+
+
+def test_generate_mosaic_skips_truncated_plates(tmp_path):
+    """A plate that opens but fails to decode should be skipped, not abort."""
+    assets_dir = tmp_path / "assets" / "america_pages"
+    assets_dir.mkdir(parents=True)
+    Image.new("RGB", (64, 64), "red").save(assets_dir / "valid.png")
+    (assets_dir / "truncated.png").write_bytes(_truncated_png_bytes())
+
+    path = figures.generate_mosaic(tmp_path, project_root=tmp_path)
+
+    assert path is not None
+    assert path.exists()
+    with Image.open(path) as mosaic:
+        assert mosaic.width == 600 and mosaic.height == 800
+
+
+def test_generate_mosaic_only_truncated_plates_returns_none(tmp_path):
+    """A directory of truncated plates should degrade gracefully."""
+    assets_dir = tmp_path / "assets" / "america_pages"
+    assets_dir.mkdir(parents=True)
+    (assets_dir / "truncated.png").write_bytes(_truncated_png_bytes())
+
+    assert figures.generate_mosaic(tmp_path, project_root=tmp_path) is None
+
+
+@pytest.mark.parametrize(
+    "generator,filename",
+    [
+        (figures.generate_genealogy_pedigree, "genealogy_pedigree.png"),
+        (figures.generate_correspondence_heatmap, "correspondence_heatmap.png"),
+        (figures.generate_triadic_bridge, "triadic_bridge.png"),
+    ],
+)
+def test_generators_create_missing_output_dir(tmp_path, generator, filename):
+    """Each public generator creates a missing nested output directory."""
+    output_dir = tmp_path / "new" / "nested" / "figures"
+
+    path = generator(output_dir)
+
+    assert path == output_dir / filename
+    assert path.exists()
+    with Image.open(path) as img:
+        assert img.width > 0 and img.height > 0
 
 
 def test_generate_mosaic_does_not_create_dir_without_pages(tmp_path):
