@@ -45,3 +45,21 @@ def test_prepare_publication_uses_real_source_artifacts(tmp_path):
     authored = json.loads((data / "correspondence_scores.json").read_text(encoding="utf-8"))
     assert authored["classification"] == "author_estimate"
     assert authored["scores"] == get_correspondence_matrix().tolist()
+
+
+def test_prepare_publication_reports_unregistered_figure(tmp_path):
+    for name in ("docs/manuscript", "assets", "figures", "src"):
+        shutil.copytree(PROJECT / name, tmp_path / name)
+    introduction = tmp_path / "docs/manuscript/01_introduction.md"
+    introduction.write_text(
+        introduction.read_text(encoding="utf-8")
+        + "\n![Extra](figures/extra.png){#fig:extra}\n",
+        encoding="utf-8",
+    )
+
+    with pytest.raises(ValueError) as excinfo:
+        prepare_publication(tmp_path)
+
+    message = str(excinfo.value)
+    assert "extra.png" in message
+    assert "FIGURE_SOURCES" in message

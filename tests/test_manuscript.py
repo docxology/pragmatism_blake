@@ -84,6 +84,49 @@ class TestSectionStructure:
 
 
 # ============================================================================
+# Documentation Contract Tests
+# ============================================================================
+
+FIGURE_REFERENCE = re.compile(
+    r"!\[.*?\]\(figures/[\w.-]+\)\{#(fig:[\w-]+)"
+)
+
+
+def _manuscript_figure_labels() -> list[str]:
+    labels = []
+    for section in EXPECTED_SECTIONS:
+        text = (MANUSCRIPT_DIR / section).read_text(encoding="utf-8")
+        labels.extend(FIGURE_REFERENCE.findall(text))
+    return labels
+
+
+def test_methodology_figure_order_matches_manuscript():
+    """Methodology figure numbers and labels follow assembled manuscript order."""
+    labels = _manuscript_figure_labels()
+    methodology = (PROJECT_ROOT / "docs/methodology.md").read_text(encoding="utf-8")
+    rows = re.findall(r"\| Fig\. (\d+) \|[^\n]*?#(fig:[\w-]+)", methodology)
+    documented = [(int(number), label) for number, label in rows]
+
+    assert len(documented) == len(labels)
+    assert [number for number, _ in documented] == list(range(1, len(labels) + 1))
+    assert [label for _, label in documented] == labels
+
+
+def test_architecture_documents_generated_figure_labels():
+    """Architecture docs reference the real helper names and stable labels."""
+    architecture = (PROJECT_ROOT / "docs/architecture.md").read_text(encoding="utf-8")
+    for label in (
+        "fig:america_mosaic",
+        "fig:correspondence_heatmap",
+        "fig:genealogy_pedigree",
+        "fig:triadic_bridge",
+    ):
+        assert f"#{label}" in architecture
+    assert "_build_genealogy_graph()" in architecture
+    assert "`build_genealogy_graph()`" not in architecture
+
+
+# ============================================================================
 # Content Quality Tests
 # ============================================================================
 

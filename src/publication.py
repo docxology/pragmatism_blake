@@ -82,21 +82,35 @@ def prepare_publication(project_root: Path) -> dict[str, str]:
     """Write native outputs required by the pinned renderer and return variables."""
     output = project_root / "output"
     figures = output / "figures"
-    records = []
+    matches = []
+    unregistered: set[str] = set()
     for section_path in validate_sections(project_root / "docs/manuscript"):
         for line in section_path.read_text(encoding="utf-8").splitlines():
             match = FIGURE.match(line)
             if not match:
                 continue
-            label, filename = match["label"], match["filename"]
-            source, alt_text = FIGURE_SOURCES[filename]
-            for path in (figures / filename, project_root / source):
-                if not path.exists():
-                    raise FileNotFoundError(path)
-            records.append({
-                "label": label, "filename": filename, "caption": match["caption"],
-                "metadata": {"alt_text": alt_text, "source": source},
-            })
+            if match["filename"] not in FIGURE_SOURCES:
+                unregistered.add(match["filename"])
+            matches.append(match)
+
+    if unregistered:
+        raise ValueError(
+            "Manuscript figures are not registered in src/publication.py "
+            f"FIGURE_SOURCES: {', '.join(sorted(unregistered))}. Add each "
+            "filename with its source path and alt text."
+        )
+
+    records = []
+    for match in matches:
+        label, filename = match["label"], match["filename"]
+        source, alt_text = FIGURE_SOURCES[filename]
+        for path in (figures / filename, project_root / source):
+            if not path.exists():
+                raise FileNotFoundError(path)
+        records.append({
+            "label": label, "filename": filename, "caption": match["caption"],
+            "metadata": {"alt_text": alt_text, "source": source},
+        })
     if {row["filename"] for row in records} != FIGURE_SOURCES.keys():
         raise ValueError("Figure source metadata and manuscript image references differ")
     _write_json(figures / "figure_registry.json", {"schema_version": "1.0", "figures": records})

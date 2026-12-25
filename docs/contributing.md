@@ -54,7 +54,8 @@ When a section grows too large, split it into sub-files (e.g., `02_blake.md` →
 3. Register in `generate_all_figures()` at the bottom of the file
 4. Add a test in `tests/test_figures.py`
 5. Reference in manuscript: `![Caption](figures/filename.png){#fig:label}`
-6. Document in `docs/figures.md`
+6. Add the source path and alternative text to `FIGURE_SOURCES` in [`src/publication.py`](../src/publication.py)
+7. Document in `docs/figures.md`
 
 ---
 

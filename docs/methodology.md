@@ -65,11 +65,20 @@ The figure pipeline combines programmatic charts, tracked plates, and supplied i
 
 | Figure | Type | Source |
 |--------|------|--------|
-| Fig. 1 | AI-generated illustration | Shores of Revolution |
-| Fig. 2 | Heatmap | Correspondence matrix with hierarchical clustering |
-| Fig. 3 | Network graph | Intellectual genealogy pedigree |
-| Fig. 5 | Triadic diagram | Blake ↔ Pragmatism ↔ Active Inference bridge |
-| Fig. 7 | Image mosaic | Composite of *America* illuminated plates |
+| Fig. 1 | Image mosaic | Composite of *America* illuminated plates (`#fig:america_mosaic`) |
+| Fig. 2 | Heatmap | Correspondence matrix with hierarchical clustering (`#fig:correspondence_heatmap`) |
+| Fig. 3 | AI-generated illustration | Shores of Revolution (`#fig:shores_revolution`) |
+| Fig. 4 | Illuminated plate | *America a Prophecy* frontispiece (`#fig:america_frontispiece`) |
+| Fig. 5 | AI-generated illustration | Urizen Descends (`#fig:urizen_descends`) |
+| Fig. 6 | Network graph | Intellectual genealogy pedigree (`#fig:genealogy_pedigree`) |
+| Fig. 7 | AI-generated illustration | Shaking Mental Chains (`#fig:shaking_chains`) |
+| Fig. 8 | AI-generated illustration | The Five Gates Consumed (`#fig:five_gates`) |
+| Fig. 9 | AI-generated illustration | The Angels Descend (`#fig:angels_descend`) |
+| Fig. 10 | AI-generated illustration | Orc and Urizen (`#fig:orc_urizen`) |
+| Fig. 11 | Triadic diagram | Blake ↔ Pragmatism ↔ Active Inference bridge (`#fig:triadic_bridge`) |
+| Fig. 12 | Illuminated plate | Closing plate of *America a Prophecy* (`#fig:plate_24`) |
+
+Figure numbers follow the assembled manuscript order in `src/sections.py`.
 
 ### Rendering
 

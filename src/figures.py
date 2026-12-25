@@ -75,41 +75,35 @@ def generate_mosaic(
     # Use exactly the first 20 (or however many we have, up to 20)
     page_files = page_files[:expected]
 
-    # Load images
-    images = []
+    # Decode and resize each plate; skip any that fail to decode.
+    cell_w, cell_h = 600, 800  # reasonable default for manuscript pages
+    _lanczos = getattr(Image, "Resampling", Image).LANCZOS
+    resized = []
     for pf in page_files:
         try:
-            img = Image.open(pf)
-            images.append(img)
-            logger.info(
-                "  Loaded: %s (%dx%d)", pf.name, img.width, img.height
-            )
+            with Image.open(pf) as img:
+                img.load()
+                resized.append(
+                    img.convert("RGB").resize((cell_w, cell_h), _lanczos)
+                )
+            logger.info("  Loaded: %s", pf.name)
         except Exception as e:
             logger.warning("  Failed to load %s: %s", pf.name, e)
 
-    if not images:
+    if not resized:
         logger.warning(
             "No readable images found in %s; skipping mosaic", pages_dir
         )
         return None
 
-    if len(images) < expected:
+    if len(resized) < expected:
         logger.warning(
             "Only %d images loaded, expected %d",
-            len(images), expected,
+            len(resized), expected,
         )
         # Adjust grid to fit what we have
-        cols = max(1, min(cols, len(images)))
-        rows = (len(images) + cols - 1) // cols
-
-    # Determine uniform cell size (use median aspect ratio)
-    cell_w, cell_h = 600, 800  # reasonable default for manuscript pages
-
-    # Resize all images to uniform cell size
-    _lanczos = getattr(Image, "Resampling", Image).LANCZOS
-    resized = []
-    for img in images:
-        resized.append(img.resize((cell_w, cell_h), _lanczos))
+        cols = max(1, min(cols, len(resized)))
+        rows = (len(resized) + cols - 1) // cols
 
     # Create mosaic canvas
     margin = 4  # pixels between cells
@@ -124,9 +118,6 @@ def generate_mosaic(
         y = row_idx * (cell_h + margin)
         mosaic.paste(r_img, (x, y))
 
-    # Close source images
-    for src_img in images:
-        src_img.close()
     for r_img in resized:
         r_img.close()
 
@@ -135,7 +126,8 @@ def generate_mosaic(
     mosaic.save(path, "PNG", optimize=True)
     mosaic.close()
     logger.info(
-        "Mosaic saved: %s (5x4 grid, %d pages)", path, len(images)
+        "Mosaic saved: %s (%dx%d grid, %d pages)",
+        path, cols, rows, len(resized),
     )
     return path
 
@@ -412,6 +404,7 @@ def generate_genealogy_pedigree(output_dir: Path) -> Path:
     ax.axis("off")
     fig.tight_layout(rect=(0, 0.21, 1, 1))
 
+    output_dir.mkdir(parents=True, exist_ok=True)
     path = output_dir / "genealogy_pedigree.png"
     fig.savefig(
         path, dpi=300, bbox_inches="tight",
@@ -573,6 +566,7 @@ def generate_correspondence_heatmap(output_dir: Path) -> Path:
         color="#666666", fontfamily="serif",
     )
 
+    output_dir.mkdir(parents=True, exist_ok=True)
     path = output_dir / "correspondence_heatmap.png"
     fig.savefig(
         path, dpi=300, bbox_inches="tight",
@@ -752,6 +746,7 @@ def generate_triadic_bridge(output_dir: Path) -> Path:
     ax.set_ylim(0, 1)
     ax.axis("off")
 
+    output_dir.mkdir(parents=True, exist_ok=True)
     path = output_dir / "triadic_bridge.png"
     fig.savefig(
         path, dpi=300, bbox_inches="tight",
