@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: pragmatism_blake
+Version: 1.0.0
+Summary: William Blake and American Pragmatism: A comprehensive interdisciplinary manuscript
+Author-email: Daniel Friedman <daniel@activeinference.institute>
+Requires-Python: >=3.11
+License-File: LICENSE
+Requires-Dist: matplotlib>=3.10.0
+Requires-Dist: networkx>=3.4
+Requires-Dist: numpy>=2.0.0
+Requires-Dist: scipy>=1.15.0
+Requires-Dist: Pillow>=12.0.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0.0; extra == "dev"
+Requires-Dist: pytest-cov>=5.0.0; extra == "dev"
+Requires-Dist: pytest-timeout>=2.3.0; extra == "dev"
+Dynamic: license-file
