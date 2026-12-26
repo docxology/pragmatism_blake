@@ -1,7 +1,0 @@
-__init__
-analysis
-figures
-headings
-manuscript
-publication
-sections
