@@ -94,11 +94,11 @@ def update_headings(target_dir: str | Path) -> None:
             lines = content.split('\n')
             modified = False
             for i, line in enumerate(lines):
-                # Check for an exact match or a generic heading match
-                if line.startswith(old_start) or (
-                    line.startswith(old_start[:3]) and
-                    old_start.split(":")[0] in line
-                ):
+                # Only rewrite the complete authored heading prefix. A generic
+                # prefix/title match would also catch already-normalized headings
+                # (for example "## Fourfold Vision") and strip characters that are
+                # not part of old_start.
+                if line.startswith(old_start):
                     lines[i] = new_start + line[len(old_start):]
                     modified = True
                     break
