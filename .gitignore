@@ -3,3 +3,6 @@
 __pycache__/
 .coverage
 .pytest_cache/
+
+# setuptools metadata
+*.egg-info/

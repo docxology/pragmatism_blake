@@ -85,3 +85,22 @@ class TestUpdateHeadings:
             assert filename.endswith(".md")
             assert old_start.startswith("#")
             assert new_start.startswith("#")
+
+
+    def test_already_normalized_generic_heading_is_byte_identical(self, tmp_path):
+        """An already-normalized same-title heading must not be truncated."""
+        md_file = tmp_path / "02b_fourfold_vision.md"
+        original = "## Fourfold Vision\n\nBody stays exactly as authored.\n"
+        md_file.write_text(original)
+
+        update_headings(tmp_path)
+
+        assert md_file.read_text() == original
+
+    def test_exact_numbered_heading_still_normalizes(self, tmp_path):
+        md_file = tmp_path / "02b_fourfold_vision.md"
+        md_file.write_text("## 2.2 Fourfold Vision\n\nBody.\n")
+
+        update_headings(tmp_path)
+
+        assert md_file.read_text().startswith("## Fourfold Vision\n\nBody.")
