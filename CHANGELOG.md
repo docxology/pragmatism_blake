@@ -1,11 +1,15 @@
 # Changelog
 
-All notable changes to the William Blake and American Pragmatism manuscript and software.
+All notable changes to `pragmatism_blake` are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
+[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## Unreleased
+## [Unreleased]
 
-- Preserve already-normalized headings byte-for-byte during heading normalization; only exact authored numbered prefixes are rewritten.
+## [1.0.0] - 2026-12-26
 
-## Published manuscript record
+### Added
 
-- 2026-03-12: *Before Pragmatism Had a Name: Blake's America a Prophecy Anticipates American Anticipatory Epistemology*, DOI 10.5281/zenodo.18984939 (concept DOI 10.5281/zenodo.18807970).
+- Docxology public-repository standard surfaces: `docs/`, `docs/manuscript/`,
+  `docs/api/`, `docs/guides/`, verification notes, citation metadata, tests/CI
+  baseline, and version alignment.
