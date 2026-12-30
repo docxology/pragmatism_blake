@@ -153,7 +153,7 @@ This chapter compares Peirce’s inquiry and Dewey’s account of experience wit
 The [seven themes](#tbl:enduring_memes) bring documented pragmatist positions into conversation with Blake’s literary images. The final column gives proposed comparisons with Active Inference.
 
 | Theme | Historical source | Blake | Proposed Active Inference comparison |
-|-------|-------------------|-------|--------------------------------------|
+|-----------|----------------|----------------------|----------------------|
 | Theories as instruments | James [@james1907, lecture II] | Los takes creation as his task (*Jerusalem*, plate 10, lines 20–21) [@blake_jerusalem; @erdman1988, p. 153] | Generative models as instruments |
 | Practical consequences of belief | Peirce [@peirce1878, sec. II] and James [@james1907, lecture II] | Imagining before proof (*The Marriage of Heaven and Hell*, plate 8) [@blake_mhh; @erdman1988, p. 36] | Forecasting skill as a proposed comparison [@beni2024, sec. 6.2] |
 | Eventual agreement in inquiry | Peirce [@peirce1878, sec. IV] | Building Jerusalem (*Milton*, preface, lines 15–16) [@erdman1988, p. 96] | How agreement among modeled agents might develop |

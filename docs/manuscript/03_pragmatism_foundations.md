@@ -181,7 +181,7 @@ The following themes organize this manuscript’s reading of pragmatism, informe
 ## The Genealogy of Pragmatism
 
 | Era | Selected Figures | Central Concerns |
-|------|------------------|------------------|
+|----------|-------------|-------------------|
 | **Classical First Generation (1870s–1910)** | Peirce, James, Wright | Inquiry, practical meaning, and evolutionary explanation [@peirce1877; @james1907; @wright1877] |
 | **Classical Second Generation (1900s–1940s)** | Dewey, Mead, Addams, Du Bois, Locke | Education, social selves, social ethics, and race [@dewey1916; @mead1934; @addams1902; @dubois1903; @locke1925, pp. 15–16] |
 | **Transitional (1930s–1970s)** | C. I. Lewis, Quine | The pragmatic a priori, knowledge, and confirmation [@lewis1929; @quine1951] |
