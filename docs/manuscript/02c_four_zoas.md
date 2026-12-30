@@ -8,7 +8,7 @@
 Blake's major prophetic works—*The Four Zoas* (c. 1797–1807), *Milton* (1804–c. 1811), and *Jerusalem* (1804–c. 1820)—present a mythological cognitive architecture centered on four "Mighty Ones" who constitute the Universal Man, Albion. S. Foster Damon, in *A Blake Dictionary* (1965), called this "the most comprehensive symbolic psychology before Freud."[@damon1965]
 
 | Zoa | Faculty | Element | Compass | Function |
-| --- | ------- | ------- | ------- | -------- |
+| ----- | ------ | ----- | ----- | ----------- |
 | **Urizen** | Reason & Law | Air | South | Establishes regularities and measurement |
 | **Luvah** | Passion & Love | Fire | East | Provides affective valence and energy |
 | **Los (Urthona)** | Imagination | Earth | North | Generates creative vision and prophecy |
