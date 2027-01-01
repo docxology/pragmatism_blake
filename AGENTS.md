@@ -5,6 +5,10 @@ Set `TEMPLATE_REPO_ROOT` to the pinned checkout documented in the
 [reproduction guide](README.md#reproduce-the-manuscript) before importing
 `src/`, collecting tests, or preparing the paper.
 
+Keep secrets out of the repository. Never force-push, move a release tag, or
+bypass failing checks. Rebuild generated figures and documents from source
+and review them before publishing. Never edit generated files by hand.
+
 ## Overview
 
 An interdisciplinary manuscript project synthesizing William Blake's visionary epistemology with American Pragmatism (Peirce, James, Dewey, Rorty, Brandom, Putnam), using Active Inference as a formal convergence point.

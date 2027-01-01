@@ -7,7 +7,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pragmatism_blake"
-version = "1.0.0"
+version = "2027.01.01"
+license = { file = "LICENSE" }
 description = "William Blake and American Pragmatism: A comprehensive interdisciplinary manuscript"
 authors = [
     {name = "Daniel Friedman", email = "daniel@activeinference.institute"}
@@ -20,6 +21,9 @@ dependencies = [
     "scipy>=1.15.0",
     "Pillow>=12.0.0",
 ]
+
+[project.urls]
+Repository = "https://github.com/docxology/pragmatism_blake"
 
 [project.optional-dependencies]
 dev = [

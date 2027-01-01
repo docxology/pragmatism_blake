@@ -44,9 +44,10 @@ Cite the version-specific record for the deposit you used. [CITATION.cff](../CIT
 points to v2. Use the concept DOI when referring to the publication across versions.
 
 Both deposited PDFs print the v1 DOI on their title pages, including the PDF
-in the March 12 deposit. A fresh source build also prints the v1 DOI from
-`publication.doi`. With `paper.date` empty, the pinned build uses the XeLaTeX
-date fallback. Use the deposit date in the table when citing an archived version.
+in the March 12 deposit. The unreleased source edition keeps these identifiers
+under `paper_archive` in the [configuration](manuscript/config.yaml). It has no
+assigned DOI. The date on a local build comes from XeLaTeX when `paper.date`
+is empty. Use the deposit date in the table when citing an archived version.
 
 ## Troubleshooting
 

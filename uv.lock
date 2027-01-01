@@ -887,7 +887,7 @@ wheels = [
 
 [[package]]
 name = "pragmatism-blake"
-version = "1.0.0"
+version = "2027.1.1"
 source = { editable = "." }
 dependencies = [
     { name = "matplotlib" },
