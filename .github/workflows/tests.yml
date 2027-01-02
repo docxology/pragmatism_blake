@@ -6,14 +6,16 @@ name: tests
 # not run. No secrets, no deploy, no schedule.
 on:
   push:
+    branches: [main]
+    tags: ['**']
   pull_request:
 
 permissions:
   contents: read
 
 concurrency:
-  group: tests-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: ${{ github.workflow }}-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   tests:
