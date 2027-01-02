@@ -1,9 +1,34 @@
 """Tests for headings.py module."""
+import subprocess
+import sys
 from pathlib import Path
 
 import pytest
 
 from src.headings import HEADING_MAPPING, update_headings
+
+
+@pytest.mark.parametrize("existing_file", [False, True])
+def test_headings_cli_rejects_invalid_target(tmp_path, existing_file):
+    script = Path(__file__).resolve().parents[1] / "scripts" / "update_headings.py"
+    path = tmp_path / "input"
+    if existing_file:
+        path.write_bytes(b"keep me")
+
+    result = subprocess.run(
+        [sys.executable, str(script), "--dir", str(path)],
+        capture_output=True,
+        text=True,
+        timeout=15,
+    )
+
+    assert result.returncode == 2
+    assert "--dir must point to a directory" in result.stderr
+    assert str(path) in result.stderr
+    if existing_file:
+        assert path.read_bytes() == b"keep me"
+    else:
+        assert not path.exists()
 
 
 class TestUpdateHeadings:
