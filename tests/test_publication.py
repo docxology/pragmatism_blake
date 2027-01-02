@@ -6,6 +6,7 @@ from pathlib import Path
 import shutil
 
 import pytest
+from PIL import Image
 
 from src.analysis import get_correspondence_matrix
 from src.figures import generate_all_figures
@@ -37,6 +38,13 @@ def test_prepare_publication_uses_real_source_artifacts(tmp_path):
     for row in registry["figures"]:
         assert row["metadata"]["alt_text"]
         assert (tmp_path / row["metadata"]["source"]).exists()
+        preview = tmp_path / "docs/manuscript/figures" / row["filename"]
+        with Image.open(preview) as image:
+            assert image.format == "PNG"
+            image.verify()
+        illustration = tmp_path / "figures" / row["filename"]
+        if illustration.is_file():
+            assert preview.read_bytes() == illustration.read_bytes()
 
     ledger = json.loads((data / "pragmatism_claim_ledger.json").read_text(encoding="utf-8"))
     assert {row["source_path"] for row in ledger["claims"]} == {

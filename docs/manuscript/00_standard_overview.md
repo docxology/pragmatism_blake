@@ -1,7 +1,15 @@
 # Overview
 
-**Before Pragmatism Had a Name: Blake's "America a Prophecy" Anticipates American Anticipatory Epistemology** (version 1.0.0).
+What changes when Boston's Angel refuses to obey? In William Blake's
+*America a Prophecy*, an officer of the old order must decide how to act
+once its commands lose their authority. His refusal gives the reader a
+way into a question that also occupied the American pragmatists. How can
+an established habit give way to inquiry?
 
-This static overview is the section listed under `files:` in `config.yaml` for the docxology public-repository standard check. The full interdisciplinary manuscript is preserved in the tokenized numbered sections (`00_abstract.md`, `01_introduction.md`, `02a`–`02e`, `03_pragmatism_foundations.md`, `04a`–`04f`, `05_active_inference_bridge.md`, `06_conclusion.md`, `07_america_prophecy_text.md`, `99_references.md`) and is hydrated by the repository's manuscript pipeline.
-
-See [`README.md`](https://github.com/docxology/pragmatism_blake/blob/e4b94d3e7cc969c263dfe6b28af77d8c1e54202f/docs/manuscript/README.md) for the manuscript map and bibliography.
+The comparison begins with the poem's words and images. It then follows
+three questions through the work of Peirce, James, and Dewey. What
+disturbs a settled belief? How do the consequences of an action bear on
+its meaning? How does inquiry change the situation that prompted it?
+The final comparison uses Active Inference to examine how expectations
+shape perception and action. The text of the poem follows the analysis
+so readers can test these interpretations against Blake's language.

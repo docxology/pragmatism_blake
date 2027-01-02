@@ -1,21 +1,29 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite the published paper."
 title: "Before Pragmatism Had a Name: Blake's \"America a Prophecy\" Anticipates American Anticipatory Epistemology"
-date-released: 2026-03-12
 authors:
   - family-names: Friedman
     given-names: Daniel Ari
     orcid: https://orcid.org/0000-0001-6232-9096
 repository-code: https://github.com/docxology/pragmatism_blake
-url: https://danielarifriedman.com/papers/2026_BeforePragmatism/
-doi: 10.5281/zenodo.18984939
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.18984939
-    description: Latest published version
-  - type: doi
-    value: 10.5281/zenodo.18807970
-    description: Concept DOI (all versions)
+preferred-citation:
+  type: article
+  title: "Before Pragmatism Had a Name: Blake's \"America a Prophecy\" Anticipates American Anticipatory Epistemology"
+  authors:
+    - family-names: Friedman
+      given-names: Daniel Ari
+      orcid: https://orcid.org/0000-0001-6232-9096
+  year: 2026
+  date-released: 2026-03-12
+  url: https://danielarifriedman.com/papers/2026_BeforePragmatism/
+  doi: 10.5281/zenodo.18984939
+  identifiers:
+    - type: doi
+      value: 10.5281/zenodo.18984939
+      description: March 12 paper (v2)
+    - type: doi
+      value: 10.5281/zenodo.18807970
+      description: Concept DOI (all paper versions)
 keywords:
   - William Blake
   - America a Prophecy
@@ -23,4 +31,4 @@ keywords:
   - anticipatory epistemology
   - active inference
 license: CC-BY-4.0
-version: "1.0.0"
+version: "2027.01.01"

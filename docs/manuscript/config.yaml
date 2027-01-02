@@ -1,10 +1,12 @@
 # Pragmatism & Blake Manuscript Configuration
 # Comprehensive interdisciplinary manuscript on Blake and American Pragmatism
 
+manuscript_dir: "docs/manuscript"
+
 paper:
   title: "Before Pragmatism Had a Name"
   subtitle: "Blake's “America a Prophecy” Anticipates American Anticipatory Epistemology"
-  version: "1.0"
+  version: "2027.01.01"
   date: ""
   cover:
     image: "assets/america_pages/america_page_07.png"
@@ -18,11 +20,15 @@ authors:
     corresponding: true
 
 publication:
-  doi: "10.5281/zenodo.18807971"
-  journal: "Active Inference Journal"
-  volume: ""
-  pages: ""
-  year: "2026"
+  release_status: "unreleased"
+  intended_version: "2027.01.01"
+  repository_url: "https://github.com/docxology/pragmatism_blake"
+
+# These identifiers belong to archived papers, separate from this source edition.
+paper_archive:
+  concept_doi: "10.5281/zenodo.18807970"
+  v1_doi: "10.5281/zenodo.18807971"
+  v2_doi: "10.5281/zenodo.18984939"
 
 keywords:
   - "William Blake"
