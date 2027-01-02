@@ -42,11 +42,13 @@ def main():
         description="Update markdown manuscript headings format."
     )
     parser.add_argument(
-        "--dir", type=str,
-        default=str(PROJECT_ROOT / "docs/manuscript"),
+        "--dir", type=Path,
+        default=PROJECT_ROOT / "docs/manuscript",
         help="Target directory containing manuscript markdown files"
     )
     args = parser.parse_args()
+    if not args.dir.is_dir():
+        parser.error(f"--dir must point to a directory: {args.dir}")
 
     logger.info("=" * 60)
     logger.info("PRAGMATISM-BLAKE HEADINGS UPDATE PIPELINE")
